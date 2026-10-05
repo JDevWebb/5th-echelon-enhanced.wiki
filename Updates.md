@@ -1,0 +1,42 @@
+# Updates
+
+The launcher, the client it installs into the game, and the servers are **one release, with one version number**. The launcher keeps you current by itself.
+
+## How the launcher updates
+
+- **When it checks:** when it starts, every 4 hours while it's open, and straight away when a server refuses it as outdated.
+- **What you see:** a banner at the top, *Version x is available*, with **Update now**, **What's new** (the release notes) and **Later**. The launcher downloads the new one, checks it, replaces itself and restarts.
+- **The client comes with it:** the launcher carries the matching client DLL, and replaces any other version in the game folder (once the game is closed).
+
+**Settings › About › Check for updates** checks now.
+
+### Every update is checked
+
+The launcher installs only releases from this project's GitHub releases. It checks every download against the release's published SHA-256 checksums, and the checksums against the release key's signature, so a changed release is never installed. You can check a download yourself, too: see [Antivirus Warnings › Check your download](Antivirus-Warnings#check-your-download-is-genuine).
+
+## "Update the launcher"
+
+Servers refuse launchers and clients older than they allow (by default, their own release). When that happens:
+- the Status card shows **Update the launcher**, with **Update**;
+- the message says which version the server needs.
+
+Press **Update**. If it says *"… is the latest: the server needs one that hasn't been published. Try again later."*, the server needs a release that isn't published yet: try again later, or pick another server in the meantime.
+
+## When the servers update
+
+Servers in a network update themselves: one server first, watched for a while, then the rest when they're quiet. While a release goes out, a notice under the launch bar says when **your** server updates and is back, in your own time zone, and that you can keep playing until then. If your server is already on a newer version than your launcher, it offers **Update and restart**.
+
+## Development builds
+
+A launcher whose version ends in `-dev` (or one built from source) is a development build: it **never updates itself**. If a server asks for a newer one, it says *"This is a development build: it doesn't update itself. Get the new one from whoever sent it."* Download the [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest) to get back on the update track.
+
+## Update failed?
+
+| Message | What to do |
+|---|---|
+| *GitHub didn't answer in time, or the download stalled* | Try again later, or download `launcher.exe` from the [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest) yourself and replace yours with it |
+| *release x isn't signed yet; try again later* | A release has just been published and isn't signed yet. Wait a few minutes |
+| *… doesn't match its published checksum; not installed* | The download was damaged or changed on the way. Try again; if it repeats, download it yourself and check it |
+| The update keeps disappearing, or `launcher.exe` won't start after updating | Your antivirus may be removing it: see [Antivirus Warnings](Antivirus-Warnings) |
+
+Release notes for each version are on the [releases page](https://github.com/JDevWebb/5th-echelon-enhanced/releases).

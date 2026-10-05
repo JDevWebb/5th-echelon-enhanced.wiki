@@ -1,0 +1,140 @@
+# Launcher Settings
+
+**Settings** has ten sections, listed on its left. Most players never need to change anything here: the defaults are what the setup chose for you.
+
+If another program set up your game (a community's own app, say, through `uplay.override.toml`), the launcher says so, and its server, account and network settings are read-only here: change them in that program.
+
+- [Game](#game)
+- [Network](#network)
+- [Servers and accounts](#servers-and-accounts)
+- [Identity and friends](#identity-and-friends)
+- [Save game](#save-game)
+- [5th Echelon client](#5th-echelon-client)
+- [Advanced](#advanced)
+- [Display](#display)
+- [Feedback](#feedback)
+- [About](#about)
+
+## Game
+
+<p align="center"><img src="images/settings-game.png" width="720" alt="Settings, Game: the game folder with Choose folder and Open folder; Options with the renderer, the overlay, join invites automatically, client log detail and extra command line"></p>
+
+**Game folder:** where the launcher found the game (the folder with the game's `.exe`, usually `…\src\SYSTEM`). **Choose folder…** picks another; **Open folder** opens it. With more than one copy installed, **Other installs found** lets you switch.
+
+**Options:**
+
+| Option | What it does | Default |
+|---|---|---|
+| **Renderer** | **DirectX 11 (recommended)** or **DirectX 9**. Only shown when both versions of the game are installed | DirectX 11 |
+| **In-game overlay (F5)** | The [overlay](The-In-Game-Overlay) for friends, invites and match settings | On |
+| **Join invites automatically** | Accept invites as soon as they arrive, without pressing anything | Off |
+| **Client log detail** | How much the client writes to `bl-tracing.log`: Error, Warning, Info, Debug or Trace. Raise it only when asked to, for a bug report | Info |
+| **Extra command line** | Unreal Engine options passed to the game | Empty |
+
+On Linux with Steam it notes *"Runs through Steam and Proton; Play asks Steam to start it."*, and on a CPU with more than 16 threads it shows the Steam launch options the game needs, with **Copy** (see [Linux and Steam Deck](Linux-and-Steam-Deck#cpus-with-more-than-16-threads)).
+
+## Network
+
+<p align="center"><img src="images/settings-network-test.png" width="720" alt="Settings, Network: Internet play set to Automatic with the router port option ticked; the connection test with all five steps passing; and the Network adapter card"></p>
+
+### Internet play
+
+How other players reach this PC. See [Playing Over the Internet](Playing-Over-the-Internet) for how it works.
+
+| Mode | When to use it |
+|---|---|
+| **Automatic** (default) | Almost always. The server tells the game your public address, so players connect directly; when your router can't be reached, play goes through the server's relay |
+| **Always through the server** | When direct connections fail for you even though the test passes (a firewall or a second router in front of you). All match traffic goes through the server, with a little more delay |
+| **LAN or VPN only** | Everyone is on one LAN or one VPN, and you want the game's original behaviour: it advertises only your local address |
+
+**Open the game's port on the router (UPnP / NAT-PMP)** (on by default) asks your router to forward UDP 13000 to this PC while the game runs, and removes it afterwards.
+
+### Connection test
+
+**Run the test** checks each part of the connection in turn. Run it with the game closed: the game holds ports the test needs.
+
+| Step | What it checks |
+|---|---|
+| **Config server (port 80)** | The server's configuration answers (the game always uses port 80) |
+| **API and account** | The launcher's API answers and your account signs in |
+| **Game service sign-in** | Signing in to the game service, the way the game does (UDP 21126) |
+| **How players reach this PC** | Whether other players can reach you: **Direct**, **Direct, router port opened**, or **Through the server's relay** |
+| **Internet play helper** | The server's NAT helper answers (UDP 21128–21129) |
+
+Every result, and what to do about it: [Playing Over the Internet › The connection test](Playing-Over-the-Internet#the-connection-test).
+
+### Network adapter
+
+The game uses one network adapter for matches. **Automatic (the one that reaches the server)**, the default, picks the adapter that reaches your server each time the game starts, so switching between Wi-Fi and Ethernet doesn't matter, and a VPN adapter isn't used by mistake.
+
+Pin an adapter only if your group plays over a VPN on purpose. Then **Don't start the game without this adapter** stops the game playing over the wrong network when the VPN is off.
+
+## Servers and accounts
+
+<p align="center"><img src="images/settings-accounts.png" width="720" alt="Settings, Servers and accounts: one server with its username and a hidden password, and the Rename and Remove buttons"></p>
+
+Every server you have an account on, with its name and password (**Show passwords** to see them; you never need to type them).
+
+- **Rename** gives you a new name on that server. Friends, blocks and invites carry on. Restart the game if it's running.
+- **Use** makes that server the current one.
+- **Remove** forgets the server and its saved account on this PC. The account itself stays on the server; your identity finds it again if you connect later.
+
+## Identity and friends
+
+<p align="center"><img src="images/settings-identity.png" width="720" alt="Settings, Identity and friends: your identity with Copy to move it to another PC, Import with Use this identity, and the server directory"></p>
+
+- **Your identity** and its short id. **Copy to move it to another PC** copies it as text. Anyone with that text can sign in as you on every server, so keep it private.
+- **Import:** paste an identity copied from another PC and press **Use this identity**. Do this **before** connecting to any server on the new PC. Full steps: [Moving to another PC](Your-Account-and-Identity#moving-to-another-pc).
+- **Server directory:** where the server menu's list comes from: the community network (`https://play.scbl.jdevwebb.net`) unless you joined another network. It must be an `https://` address. Most players never touch it; the **Servers** screen changes it for you.
+
+## Save game
+
+<p align="center"><img src="images/settings-save.png" width="720" alt="Settings, Save game: the save file's path and its XP, with Back up now, Import a save file, New rank 5 save and Open folder"></p>
+
+Where your save is and how much XP it has (rank 5 is 6,600 XP; it says when it's below rank 5).
+
+- **Back up now** copies it next to itself, with the time in the name.
+- **Import from Ubisoft Connect** (shown when it finds a Ubisoft Connect save) brings that save over.
+- **Import a save file…** takes a save from another PC, Ubisoft Connect's `1.save`, or one of the launcher's backups. Your current save is backed up first.
+- **New rank 5 save…** replaces your save with a new rank 5 one, after backing it up.
+- **Open folder** opens the save folder.
+
+More: [Save Games](Save-Games).
+
+## 5th Echelon client
+
+<p align="center"><img src="images/settings-client.png" width="720" alt="Settings, 5th Echelon client: Installed, the version this launcher carries, and Uninstall"></p>
+
+Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the version this launcher carries.
+
+- **Install** installs it (the setup does this for you).
+- **Uninstall…** puts the game's own DLL back, so the game no longer connects to 5th Echelon servers. See [Undoing the install](Files-and-Folders#undoing-the-install).
+
+## Advanced
+
+<p align="center"><img src="images/settings-advanced.png" width="720" alt="Settings, Advanced: the Hooks card with All hooks and a checkbox per hook, and Write the game's data version"></p>
+
+**Leave these alone unless you're debugging, or someone helping you asks.**
+
+- **Hooks:** which parts of the game the client patches, and extra logging (e.g. *Log storm udp packets*, *Log RMC messages*).
+- **Write the game's data version (bl-dataversion.txt):** for working out why two copies of the game refuse each other ("a different version of the game"). Off by default.
+
+## Display
+
+<p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: Size, with minus and plus buttons, 100 %, and Full screen (F11)"></p>
+
+Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
+
+## Feedback
+
+<p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, and Report a problem with Send feedback"></p>
+
+- **While you play: Send the game's diagnostics to the server.** The game sends the server its warnings, errors and network events (a few lines a minute at most), so the server's admins can see why a join or a connection failed.
+- **After a game: Ask me how my games went.** After a game where something went wrong, and now and then otherwise, the launcher asks how it went.
+- **Report a problem: Send feedback** sends a report now, with your logs if you agree. See [Reporting a Problem](Reporting-a-Problem).
+
+Your PC's name, your user folder and your internet address are hidden before anything is sent.
+
+## About
+
+The launcher's version, credits, **Check for updates** and a link to the releases.

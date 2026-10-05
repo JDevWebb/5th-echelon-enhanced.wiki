@@ -1,0 +1,217 @@
+# Troubleshooting
+
+Find your problem below. In nearly every case, start with these three:
+
+1. **Look at the Status card** on the launcher's Play screen and press the button under anything red. ([Status Checks](Status-Checks))
+2. **Press Fix everything**, with the game closed.
+3. **Run the connection test:** **Connection test** under the Status card. ([how to read it](Playing-Over-the-Internet#the-connection-test))
+
+If it's still wrong, [send a report from the launcher](Reporting-a-Problem) right after it happens: the server's admins see your logs next to what the server saw.
+
+**Jump to:** [The launcher](#the-launcher) · [Setting up](#setting-up) · [Starting the game](#starting-the-game) · [Signing in](#signing-in) · [Joining and hosting](#joining-and-hosting) · [Friends and invites](#friends-and-invites) · [During a match](#during-a-match) · [Saves and unlocks](#saves-and-unlocks)
+
+---
+
+## The launcher
+
+### The launcher won't start, or disappears
+
+- **Windows "protected your PC":** **More info** › **Run anyway**.
+- **It vanished after downloading, or after an update:** your antivirus quarantined it. Restore it and add an exclusion: [Antivirus Warnings](Antivirus-Warnings).
+- **"The launcher couldn't open its window":** it needs working graphics drivers. Update your graphics driver; in a virtual machine, turn on 3D acceleration.
+
+### The launcher is too small or too big
+
+Resize the window, or press <kbd>Ctrl</kbd> + / <kbd>Ctrl</kbd> − (<kbd>Ctrl</kbd> 0 resets), or use **Settings › Display**. <kbd>F11</kbd> toggles full screen.
+
+### My settings keep resetting
+
+You're probably switching between this launcher and the original 5th Echelon launcher: both keep their settings in the game's `uplay.toml`, and each resets the other's. Use only this one. See [Coming from 5th Echelon](Coming-from-5th-Echelon#use-one-launcher).
+
+---
+
+## Setting up
+
+### It can't find the game
+
+The launcher looks in Steam, Ubisoft Connect and the usual folders on every drive. If your copy is elsewhere, press **Choose folder…** and pick the folder that contains `Blacklist_game.exe` or `Blacklist_DX11_game.exe`. That's usually:
+
+```
+…\steamapps\common\Splinter Cell Blacklist\src\SYSTEM
+…\Ubisoft Game Launcher\games\Splinter Cell Blacklist\src\SYSTEM
+```
+
+*"&lt;folder&gt; doesn't contain Splinter Cell: Blacklist"* means it's the wrong folder: go into `src\SYSTEM`.
+
+GOG and Epic copies aren't detected automatically; choose their folder by hand.
+
+### "This game version isn't supported yet"
+
+The game's `.exe` isn't one the client recognises, usually because it was modified. Press **Try to identify**. If that fails:
+1. Verify the game's files: Steam › right-click the game › Properties › Installed Files › **Verify integrity of game files** (or the same in Ubisoft Connect).
+2. Check again. Still unsupported? [Open an issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) with the hash the launcher shows.
+
+### Connect fails
+
+The activity bar at the bottom says why. The usual ones:
+
+| It says | Fix |
+|---|---|
+| *"…" isn't an address this PC can find* | A typo, or your internet is down. Check the address |
+| *… doesn't answer on port …* | The server is down or restarting. Try another server, or wait a few minutes |
+| *… is N characters, and the game takes at most 27* | Use the server's IP address, or ask its operator for a shorter name |
+| *Close Splinter Cell: Blacklist first* | Quit the game, then **Try again** |
+| *uplay_r1_loader.dll is missing from the game folder* | Verify the game's files in Steam or Ubisoft Connect, then **Try again** |
+| *&lt;server&gt; can't find accounts by player identity* | The server runs an old version. Ask its operator to update it |
+
+All of them: [Error Messages](Error-Messages).
+
+---
+
+## Starting the game
+
+### "The Splinter Cell Blacklist service is not available"
+
+The game isn't using the 5th Echelon client. Check:
+- the Status card says **5th Echelon installed** (if not, press **Install** or **Fix everything**);
+- **Settings › Game** shows the copy you actually play, if you have more than one;
+- your antivirus didn't remove the DLL ([Antivirus Warnings](Antivirus-Warnings)).
+
+### The game freezes at the start (Linux, Steam Deck)
+
+On a CPU with more than 16 threads, add the Steam launch option: [CPUs with more than 16 threads](Linux-and-Steam-Deck#cpus-with-more-than-16-threads).
+
+### Play does nothing, or says "First, say whether the game may send its diagnostics"
+
+Answer the diagnostics question first (it appears once, the first time you open 0.4.2 or later). Either answer is fine. See [Getting Started](Getting-Started#5-answer-the-diagnostics-question).
+
+### The game shows an "ERROR" box when it starts
+
+| Message | Fix |
+|---|---|
+| *The server address is too long for the game* | Use the server's IP address, or a name of at most 27 characters |
+| *Original library not found* / *uplay_r1_loader.orig.dll is invalid* | The game's original DLL is missing or wrong. Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
+| *Config couldn't be loaded* | `uplay.toml` in the game folder is damaged. Press **Fix everything**; the launcher keeps a damaged file as `uplay.toml.broken` and writes a new one |
+
+---
+
+## Signing in
+
+### The overlay says "Couldn't sign in" or "Signed out by the server"
+
+Quit the game, open the launcher and press **Fix everything**, then start the game again.
+
+### The overlay says "Lost the 5th Echelon server"
+
+The server stopped answering. Usually it's restarting for an update, and the game reconnects by itself within a minute or two. If it lasts:
+- check the server shows as online in the launcher's server menu;
+- switch to another server if it doesn't;
+- check your own internet connection.
+
+### "Update the launcher"
+
+The server needs a newer version: press **Update**. See [Updates](Updates).
+
+### "Account refused" or "Couldn't check the account"
+
+- **Account refused:** press **Connect** (or **Fix everything**); your identity signs you in again.
+- **Couldn't check the account: Error when sending request:** the server is busy, or limiting sign-ins from your address after many attempts. Wait 10 minutes, then **Check again**. If it never clears on one server but works on others, ask that server's admins (your account may be suspended there).
+
+---
+
+## Joining and hosting
+
+### A friend can't join me (or I can't join them)
+
+Go through these in order:
+
+1. **Same server?** You must be on the same server. Check the server card on both PCs. A friend on another server shows in your Friends card with **Join**.
+2. **Same game data?** If the join fails with *"a different version of the game"* or *"data version mismatch"*, one of you has a mod or a changed game file. See [below](#different-version-of-the-game).
+3. **Same launcher version?** Both press **Check for updates** in Settings › About.
+4. **Is the host reachable?** On the **host's** PC, close the game and run the connection test. Look at **How players reach this PC**:
+   - **Direct** or **Through the server's relay**: fine.
+   - **Direct, router port opened …, but the server's packet still didn't arrive**: set **Settings › Network › Internet play** to **Always through the server**, then try again.
+5. **A VPN on?** A VPN that sends all traffic through it (NordVPN and the like) works but goes through the relay. Turn it off while you play if you can, and **Check again**.
+6. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
+7. **Try the other way round:** let the other player host.
+
+Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
+
+### "Different version of the game"
+
+Players whose game **data** differs can't join each other. It's almost always a mod: a loose `PEC.ini` in `src\SYSTEM` (the balaclava mod, say), or another changed file. The Status card says **Your game data is modified** when it spots it.
+
+- Steam and Ubisoft Connect copies, in any language, have the same data and play together.
+- Players who all have the same mod play together fine.
+- To play with everyone: remove the mod (or rename its file), or verify the game's files, then start the game again.
+
+### Find Teammate or Quick Match finds nobody
+
+- Matchmaking only finds players **on the same server**. The server menu shows how many are online on each; pick a busier one, or arrange a time with friends.
+- Private matches are never offered to matchmaking, by design.
+- For a game with a friend, use an invite instead.
+
+### I want more (or fewer) players in a lobby
+
+Press <kbd>F5</kbd> › **Match**, while you're in the lobby, before the match starts: **Players needed to start** and **Most players**. For example, co-op with more than two, or Spies vs Mercs with fewer than four. See [The In-Game Overlay](The-In-Game-Overlay#match).
+
+---
+
+## Friends and invites
+
+### Invites don't arrive
+
+- Both on the **same server**?
+- On friends-only servers (all community servers), only **friends** can invite: add each other first.
+- Invites last 30 seconds; send another.
+- *"Couldn't invite …. Host or join a match first"*: the inviter must be in a lobby or match.
+- A block (either way) stops invites.
+
+### I can't find my friend in Find players
+
+You need to be on the same server to find each other. Agree on a server, then search again. Once you're friends, they follow you to every server of the network.
+
+### A new friend doesn't show in the game's friend list
+
+It updates by itself within a short while; if it doesn't, go back to the game's online menu, or restart the game.
+
+### Someone has my friend's name, but isn't them
+
+The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: another player on a server outside your network. Don't accept invites from them thinking it's your friend.
+
+---
+
+## During a match
+
+### Lag
+
+- **Pick the closest server** (lowest ping) in the server menu, unless your friends are elsewhere.
+- **A VPN on?** Turn it off while you play.
+- **Relayed?** The overlay's **Server** tab says *Through the server's relay*. That adds a little delay. Turning UPnP on in your router's settings usually makes it direct.
+- **Wi-Fi?** A cable helps.
+- Remember that matches run between the players: the host's connection matters most. Let the player with the best connection host.
+
+### Dropped from a match
+
+- *Lost the 5th Echelon server* during play is usually a server restarting for an update; it reconnects by itself. The launcher's notice under the launch bar says when your server updates.
+- If it happens often, [send a report](Reporting-a-Problem) right after it happens.
+
+---
+
+## Saves and unlocks
+
+### Co-op or Spies vs Mercs is locked
+
+They need **rank 5**. Press **Raise to rank 5** (or **Set up a save**) in the Status card, or **Settings › Save game › New rank 5 save…**. See [Save Games](Save-Games).
+
+### My Ubisoft Connect progress didn't come over
+
+The setup imports your Ubisoft Connect save only if you have no 5th Echelon save yet. Use **Settings › Save game › Import from Ubisoft Connect** (or **Import a save file…** and pick its `1.save`). Your current save is backed up first.
+
+---
+
+## Still stuck?
+
+- [Error Messages](Error-Messages): look up the exact message.
+- [Reporting a Problem](Reporting-a-Problem): send your logs and open an issue.
+- The [Discords](Home#the-project), where other players can help.
