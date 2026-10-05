@@ -36,6 +36,7 @@ A launcher whose version ends in `-dev` (or one built from source) is a developm
 |---|---|
 | *GitHub didn't answer in time, or the download stalled* | Try again later, or download `launcher.exe` from the [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest) yourself and replace yours with it |
 | *release x isn't signed yet; try again later* | A release has just been published and isn't signed yet. Wait a few minutes |
+| *release x isn't signed by the project's release key as x; not installed* | The release's signature doesn't check out for that version (a release published again under another tag, say). The launcher refuses it on purpose. Keep the version you have, don't install that release by hand, and [report it](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) |
 | *… doesn't match its published checksum; not installed* | The download was damaged or changed on the way. Try again; if it repeats, download it yourself and check it |
 | The update keeps disappearing, or `launcher.exe` won't start after updating | Your antivirus may be removing it: see [Antivirus Warnings](Antivirus-Warnings) |
 

@@ -111,7 +111,7 @@ sudo bash install-server.sh               # again: updates, keeping accounts and
 sudo bash install-server.sh --uninstall   # removes it (--purge deletes the data too)
 ```
 
-Settings live in `/var/lib/5th-echelon/service.toml`; restart with `systemctl restart 5th-echelon` after changing them. `scripts/harden-host.sh` hardens the rest of the machine (SSH, fail2ban, updates). Backups to Cloudflare R2 and Backblaze B2: see `docs/backups.md` in the repository.
+Settings live in `/var/lib/5th-echelon/service.toml`; restart with `systemctl restart 5th-echelon` after changing them. `scripts/harden-host.sh` hardens the rest of the machine (SSH, fail2ban, updates). Backups to Cloudflare R2 (live, seconds behind) and Backblaze B2 (daily): [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
 
 Full guide, with every option: [docs/deploying.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/deploying.md).
 

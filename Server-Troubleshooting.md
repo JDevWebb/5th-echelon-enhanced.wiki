@@ -58,6 +58,18 @@ The server refuses launchers older than its own release by default (`[clients] m
 
 The server exits if one of its services stops, so its supervisor brings it straight back: systemd's `Restart=always` (the installer sets it), Docker's `--restart unless-stopped`, or your scheduled task. Look at the log just before the restart, and [open an issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) with the **Running your own server** form.
 
+## Failover
+
+| Problem | What to do |
+|---|---|
+| Not sure what the standby would do | `sudo /opt/5th-echelon/coordinator standby --status`: where the record points, what Cloudflare answers for the coordinator, how long this server would wait, and whether the others reach it. `journalctl -u 5th-echelon-standby` has what it did |
+| Nothing takes over in a drill | Stop both the standby and the coordinator on the coordinator's machine: the standby there otherwise restarts it. Takeover waits 3 minutes for the first in line, 6 for the second |
+| The installer stops: the name doesn't answer through Cloudflare | Proxy the coordinator's record (orange cloud) before running the installer with `--standby` |
+| Servers or launchers fail to reach the coordinator after proxying it | Turn off Bot Fight Mode, *I'm Under Attack* and any WAF rule that challenges its name: servers and launchers can't answer a challenge |
+| The coordinator came back on its old machine but doesn't run there | By design: the data moved on. Move it back with `standby --take-over` on that machine, when it's quiet |
+
+More: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
+
 ## The admin UI
 
 | Problem | What to do |

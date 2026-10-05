@@ -52,7 +52,7 @@ For example, co-op with more than two players, or Spies vs Mercs with fewer than
 | **Signed in as** | Your name there |
 | **Response time** | Your ping to it |
 | **Server** | Its version |
-| **Other players reach you** | How other games reach yours (below) |
+| **Other players reach you** | How other games reach yours (below), and your ping to the server, e.g. *· 44 ms to the server*, measured every 20 seconds |
 | **Your identity** | Your identity's short id |
 | **Game add-on** | The client's version |
 
@@ -66,6 +66,8 @@ For example, co-op with more than two players, or Spies vs Mercs with fewer than
 | **Direct, no router port open … others may not be able to join you** | Nothing forwards the port, and the relay isn't in use. If friends can't join you, set Internet play to **Always through the server** ([Settings › Network](Launcher-Settings#internet-play)) |
 | **Local address only (NAT traversal is off)** | Internet play is set to **LAN or VPN only** |
 | **Asking the server for this PC's public address...** | Still finding out; it settles in a few seconds |
+
+The ping is your game's own round trip to the server, so it's the number to quote when you report lag.
 
 **Sign in again** signs the game in to the server again, e.g. after the server restarted. It usually does this by itself.
 

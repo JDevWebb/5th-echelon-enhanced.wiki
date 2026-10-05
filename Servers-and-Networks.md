@@ -46,7 +46,9 @@ A server's name can be at most 27 characters (the game's own limit). For a longe
 
 ## When the coordinator is down
 
-If the network's coordinator can't be reached, the launcher uses the last server list it saw, and knows the community's three servers, so you can still find and join one. Friends on other servers and new name reservations wait until it's back.
+If the network's coordinator can't be reached, the launcher uses the last server list it saw, and knows the community's three servers, so you can still find and join one. Matches and sign-ins on each server carry on as normal; friends on other servers, the server list and new name reservations wait until it's back.
+
+A network can also keep a **standby coordinator** on each of its servers: when the coordinator's machine is down for a few minutes, the next server in line takes over, under the same address, so launchers and servers don't notice the move.
 
 ## When a server updates
 

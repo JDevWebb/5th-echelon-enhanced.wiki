@@ -186,6 +186,7 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 
 ### Lag
 
+- **Check your ping:** the overlay's **Server** tab (<kbd>F5</kbd>) shows your game's round trip to the server, e.g. *44 ms to the server*.
 - **Pick the closest server** (lowest ping) in the server menu, unless your friends are elsewhere.
 - **A VPN on?** Turn it off while you play.
 - **Relayed?** The overlay's **Server** tab says *Through the server's relay*. That adds a little delay. Turning UPnP on in your router's settings usually makes it direct.

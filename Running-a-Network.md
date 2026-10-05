@@ -13,6 +13,7 @@ A **network** is a group of servers that share friends through a **coordinator**
 - **Global stats and leaderboards** across the network.
 - **Automatic updates:** each signed release is rolled out to your servers, one first, then the rest.
 - **An admin UI:** players and where they are, what's being played, load, bandwidth, matches, players' reports, alerts to Discord or Slack, and the update rollout.
+- **Failover (optional):** a standby coordinator on each server, which takes over when the coordinator's machine goes down.
 
 The full reference: [docs/friends.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/friends.md) (what the coordinator knows and trusts) and [docs/operations.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md) (updates, metrics, the admin UI).
 
@@ -84,6 +85,25 @@ Servers in a network update themselves:
 
 Players' launchers show when their server updates, in their own time zone. Admins can pause, pin, halt or roll back in the admin UI. A server that doesn't install updates (`--no-auto-update`), or still runs an old release a day after a rollout, leaves the directory.
 
+## Backups and failover
+
+**Back up the databases off the machine:** write `/etc/5th-echelon/backup.env` with the bucket keys and run the installer again. Each database streams live to Cloudflare R2 (seconds behind, a week of history), with a daily archive to Backblaze B2. Guide: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
+
+**Failover** keeps the network going when the coordinator's machine is down. Each game server runs a standby coordinator; when the coordinator has been unreachable for 3 minutes, the next server in line checks the others can't reach it either, restores it from its live backup, and takes over its name. Matches and sign-ins on each server carry on throughout.
+
+It needs:
+- every server on 0.4.2 or newer, with the API over HTTPS;
+- backups (above) on every server, to the same R2 bucket;
+- the coordinator's name **proxied** through Cloudflare, with an Origin certificate on every server, and a Cloudflare API token that can edit the zone's DNS (`/etc/5th-echelon/standby.env`);
+- `--standby NAME=HOST,...` on each server, listing the group in the order they take over.
+
+```sh
+sudo /opt/5th-echelon/coordinator standby --status      # where the coordinator runs, and who'd take over
+sudo /opt/5th-echelon/coordinator standby --take-over   # move the coordinator to this server
+```
+
+A replaced server stands down when it's back; moving the coordinator home is your choice. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
+
 ## The admin UI
 
 Turned on with `--metrics-domain`, served only through Cloudflare, with an Origin CA certificate:
@@ -98,12 +118,13 @@ sudo bash install-server.sh --add-admin yourname    # prints a one-time setup li
 - **Sign-in** takes a password and a passkey or authenticator app (or a passkey alone), with recovery codes. Sessions end after 30 minutes idle.
 - **Restrictions** by address range and country, under **Security**. Locked yourself out? `sudo bash install-server.sh --admin-open-access`.
 - **Lost a second factor?** `sudo bash install-server.sh --reset-admin NAME` gives a new setup link.
+- **Your own account:** change your password, make new recovery codes, add passkeys, and end your other sessions.
 
 Step by step: [docs/operations.md › The admin UI](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#the-admin-ui).
 
 ### Players' reports
 
-Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches).
+Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period.
 
 ## Privacy
 

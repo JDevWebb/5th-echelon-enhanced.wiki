@@ -102,6 +102,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *This is a development build: it doesn't update itself.* | Download the [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest) |
 | *GitHub didn't answer in time, or the download stalled* | Try again, or download the release yourself |
 | *release &lt;v&gt; isn't signed yet; try again later* | Wait a few minutes |
+| *release &lt;v&gt; isn't signed by the project's release key as &lt;v&gt;; not installed* | The release's signature doesn't match its version: refused on purpose. Keep your version, don't install it by hand, and [report it](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) |
 | *&lt;file&gt; doesn't match its published checksum; not installed* | Try again; if it repeats, download it yourself and [check it](Antivirus-Warnings#check-your-download-is-genuine) |
 
 ## Reports
