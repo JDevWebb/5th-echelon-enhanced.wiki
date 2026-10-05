@@ -112,10 +112,11 @@ The server stopped answering. Usually it's restarting for an update, and the gam
 
 The server needs a newer version: press **Update**. See [Updates](Updates).
 
-### "Account refused" or "Couldn't check the account"
+### "Account refused", "Banned on this server" or "Couldn't check the account"
 
 - **Account refused:** press **Connect** (or **Fix everything**); your identity signs you in again.
-- **Couldn't check the account: Error when sending request:** the server is busy, or limiting sign-ins from your address after many attempts. Wait 10 minutes, then **Check again**. If it never clears on one server but works on others, ask that server's admins (your account may be suspended there).
+- **Banned on this server:** the check says for how long and why. Ask that server's admins, or play on another server.
+- **Couldn't check the account:** the detail says why. *Too many failed logins; try again later*: wait 10 minutes, then **Check again**.
 
 ---
 

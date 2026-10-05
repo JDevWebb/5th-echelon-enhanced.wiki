@@ -48,9 +48,9 @@ See [Save Games](Save-Games).
 
 ## Undoing the install
 
-**Settings › 5th Echelon client › Uninstall…** puts the game's own DLL back (it asks first: *"Put the game's own online DLL back? The game then won't connect to 5th Echelon servers."*). The game is then as it was.
+**Settings › 5th Echelon client › Uninstall…** puts the game's own DLL back, after asking. The game then plays as it did before, and won't connect to 5th Echelon servers.
 
-Uninstall puts the DLL back and nothing else. To remove everything:
+Uninstall changes only the DLL: your settings, accounts, saves and identity stay on the PC, so **Install** brings it all back. To remove everything:
 1. **Uninstall…** as above (or copy `uplay_r1_loader.orig.dll` over `uplay_r1_loader.dll` by hand).
 2. Delete the 5th Echelon files from the game folder: `uplay.toml` (and `.old`, `.broken`), `bl-tracing*.log`, and the `5th-echelon-*.json` files.
 3. Delete `launcher.exe`.

@@ -36,7 +36,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 |---|---|---|
 | *Someone here already has that name* / *Taken on this server* | | Choose another (the launcher suggests some) |
 | *That name belongs to another player on the servers sharing friends* | The name is reserved for another player across the network | Choose another |
-| *names are 1 to 32 characters* | | Shorten it (the launcher uses up to 24) |
+| *names are 1 to 32 characters* | | Shorten it |
 | *names can have letters A-Z, digits, _, - and . only* | | Remove other characters |
 | *that name is reserved* | Names like admin, moderator, server, ubisoft | Choose another |
 | *This server doesn't take new accounts* | The server's operator closed registration | Ask its operator, or play on another server |
@@ -44,13 +44,13 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *Your identity can't be read: … is encrypted for another Windows user or PC* | `identity.key` was copied as a file | Use **Copy** and **Import** in Settings › Identity and friends |
 | *that isn't an exported 5th Echelon identity* / *the identity is damaged* | The pasted text is incomplete | Copy it again in full |
 | *The signature's time is off; check this PC's clock* / *Not a valid identity signature; check this PC's clock* | Your PC's clock is wrong, and identity signatures carry the time | Windows: Settings › Time & language › Date & time › **Sync now**, with *Set time automatically* on |
-| *Couldn't look for your account* / *Couldn't create your account* / *Couldn't link … to your identity* | The server didn't answer, or refused | **Try again**. If it repeats, see [Error when sending request](#couldnt-check-the-account-error-when-sending-request) |
+| *Couldn't look for your account* / *Couldn't create your account* / *Couldn't link … to your identity* | The server didn't answer, or refused | **Try again**. The message usually says why (a ban, a rate limit) |
 | *This server can't rename accounts.* | The server is older | Ask its operator to update it |
 | *The saved password can't be read here; press Connect on the server again.* | The password was saved on another Windows user or PC | Press **Connect** |
 
-### "Couldn't check the account: Error when sending request"
+### "Banned on this server"
 
-The server refused the request without saying why to the launcher. Usually it's limiting your address after many sign-in attempts: wait 10 minutes and **Check again**. If it never clears on one server while others work, your account may be suspended there: ask that server's admins.
+*This account is banned on this server for good: &lt;reason&gt;*, or *for &lt;n&gt; more days*. Only that server's admins can lift it; ask them, or choose another server.
 
 ## The client and the game folder
 

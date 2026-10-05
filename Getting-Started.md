@@ -47,7 +47,7 @@ The bar along the bottom of the window shows each step as it happens. If somethi
 
 Choose the name other players will see and press **Create account**. You never need a password: your identity signs you in, on this server and on every other server of the network, with the same name.
 
-- Names can use the letters A–Z, digits, `_`, `-` and `.` (spaces become `_`), up to 24 characters.
+- Names can use the letters A–Z, digits, `_`, `-` and `.` (spaces become `_`), up to 32 characters.
 - Names are unique whatever their case: "Kiwi" and "kiwi" are the same name.
 - Some names are reserved (admin, moderator, server, ubisoft and the like).
 

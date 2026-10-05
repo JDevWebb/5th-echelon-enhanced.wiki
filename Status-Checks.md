@@ -47,7 +47,8 @@ When something's red, the card shows only the problems, each with its own button
 | ❌ **No account on this server yet** | | Press **Connect**: it finds yours with your identity, or makes one |
 | ❌ **Account refused** | The server refused the saved password, or the account no longer exists there | Press **Connect** to sign in again with your identity |
 | ❌ **Update the launcher** | The server needs a newer 5th Echelon than yours | Press **Update**. See [Updates](Updates) |
-| ⚠️ **Couldn't check the account** | The check failed, often because the server is busy or limiting sign-ins from your address | Wait a few minutes and **Check again**. If it lasts, see [Error Messages](Error-Messages#couldnt-check-the-account-error-when-sending-request) |
+| ❌ **Banned on this server** | The server's admins banned this account. The check says for how long, and why | Ask that server's admins about it, or press **Choose** and play on another server |
+| ⚠️ **Couldn't check the account** | The check failed; the detail says why, e.g. *Too many failed logins; try again later*, or the server didn't answer | Wait a few minutes and **Check again** |
 
 ### Network
 

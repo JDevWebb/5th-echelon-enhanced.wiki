@@ -23,7 +23,7 @@ It's kept in the launcher's folder:
 The first time you connect, you choose the name other players see.
 
 - **Characters:** letters A–Z, digits, `_`, `-` and `.`. Spaces become `_`, and other characters are dropped.
-- **Length:** up to 24 characters.
+- **Length:** up to 32 characters.
 - **Case:** names are unique whatever their case: "Kiwi" and "kiwi" are one name.
 - **Reserved:** names like admin, moderator, server, support, staff or ubisoft are refused.
 - **One player per name across a network:** within a network (such as the community network), a name belongs to whoever used it first, on any of its servers. On another server of the same network you get the same name, made for you without asking.
