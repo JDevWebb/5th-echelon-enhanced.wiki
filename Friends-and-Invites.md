@@ -11,7 +11,9 @@
 
 You both need to be on the **same server** to find each other in **Find players**. Once you're friends, it doesn't matter: friends follow you between the servers of a network.
 
-New friends show in the game's own friend list without restarting the game.
+New friends show in the game's own friend list without restarting the game. Your friends see you online as soon as you're signed in.
+
+If your game drops or you restart it, friends see only the lobby your game is in now: lobbies the old game made or joined are cleaned up when the server lets its old connection go, about a minute later.
 
 ## Inviting a friend into your match
 

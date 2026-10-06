@@ -11,7 +11,7 @@ For people running a server. Player-side problems are on [Troubleshooting](Troub
 | Windows, on its own | `server.log.json` next to `dedicated_server.exe` |
 | Docker | `docker logs -f 5th-echelon` |
 
-`sudo bash install-server.sh --status` sums up a Linux install: what's running, whether it has joined its coordinator, and the updater's last result.
+`sudo bash install-server.sh --status` sums up a Linux install: what's running, whether it has joined its coordinator, the updater's last result, and whether its programs match the signed release (**Programs**).
 
 ## The installer
 
@@ -24,6 +24,8 @@ For people running a server. Player-side problems are on [Troubleshooting](Troub
 | "this release isn't signed" | An older release; `--allow-unsigned` installs it on its checksum alone |
 | The installer refuses the domain name | A game server's name can be at most 27 characters |
 | `--status` shows the server delisted, or the updater failed | See **Updates** in the admin UI, or `cat /var/lib/5th-echelon-update/update-status.json`. The previous release is kept in `/opt/5th-echelon/previous/` |
+| `--status` says *Programs: not checked yet* after updating to 0.4.2 | Run the installer once more (`sudo bash install-server.sh`): it turns the check on, and keeps settings, accounts and keys |
+| The program check says a program doesn't match the release | The program isn't the one the release key signed. A build of your own (`--binary`) shows as unverified instead. Otherwise, find out what changed it, and run the installer again to put the signed release back |
 | SSH stopped answering after `harden-host.sh` | Wait 10 minutes (the change undoes itself unless confirmed), or use your provider's console. After moving SSH, connect with `-p` and the new port |
 
 ## Players can't connect
@@ -65,7 +67,8 @@ The server exits if one of its services stops, so its supervisor brings it strai
 | Not sure what the standby would do | `sudo /opt/5th-echelon/coordinator standby --status`: where the record points, what Cloudflare answers for the coordinator, how long this server would wait, and whether the others reach it. `journalctl -u 5th-echelon-standby` has what it did |
 | Nothing takes over in a drill | Stop both the standby and the coordinator on the coordinator's machine: the standby there otherwise restarts it. Takeover waits 3 minutes for the first in line, 6 for the second |
 | The installer stops: the name doesn't answer through Cloudflare | Proxy the coordinator's record (orange cloud) before running the installer with `--standby` |
-| Servers or launchers fail to reach the coordinator after proxying it | Turn off Bot Fight Mode, *I'm Under Attack* and any WAF rule that challenges its name: servers and launchers can't answer a challenge |
+| Servers or launchers fail to reach the coordinator after proxying it | Turn off Bot Fight Mode, *I'm Under Attack* and any WAF rule that challenges its name: servers and launchers can't answer a challenge. Cloudflare often blocks data centres' addresses outright ("Sorry, you have been blocked"): from each server, `curl -sI https://play.example.com/v1/info` should answer 200 |
+| A TLS error for the coordinator's name once it's proxied | The name is two levels deep (`play.group.example.com`), which Cloudflare's free certificate doesn't cover. Set the group up under a one-level name (`play.example.com`) |
 | The coordinator came back on its old machine but doesn't run there | By design: the data moved on. Move it back with `standby --take-over` on that machine, when it's quiet |
 
 More: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
@@ -79,5 +82,6 @@ More: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/m
 | Cloudflare error 525 | Caddy has no certificate for the name: install the Origin CA certificate |
 | A TLS error before Cloudflare answers | The name is two levels deep; use a one-level name |
 | `ERR_HTTP2_PROTOCOL_ERROR` right after switching the record to proxied | Your computer still has the server's own address cached: flush your DNS cache |
+| The admin UI takes many seconds to load from far away, or Chrome shows `ERR_QUIC_PROTOCOL_ERROR` | Run the installer again on the coordinator's machine (0.4.2 or newer): it turns on BBR and compresses the admin UI |
 
 More: [docs/deploying.md › When something's wrong](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/deploying.md#when-somethings-wrong) and [docs/operations.md › When something's wrong](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#when-somethings-wrong).

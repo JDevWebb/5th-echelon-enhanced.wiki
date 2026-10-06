@@ -13,6 +13,7 @@ A **network** is a group of servers that share friends through a **coordinator**
 - **Global stats and leaderboards** across the network.
 - **Automatic updates:** each signed release is rolled out to your servers, one first, then the rest.
 - **An admin UI:** players and where they are, what's being played, load, bandwidth, matches, players' reports, alerts to Discord or Slack, and the update rollout.
+- **Maintenance windows:** book downtime for a server or the whole network, and players' launchers and games warn them ahead of it.
 - **Failover (optional):** a standby coordinator on each server, which takes over when the coordinator's machine goes down.
 
 The full reference: [docs/friends.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/friends.md) (what the coordinator knows and trusts) and [docs/operations.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md) (updates, metrics, the admin UI).
@@ -83,11 +84,15 @@ Servers in a network update themselves:
 3. **The rest follow** when they have no players on, and by two hours into the stage at the latest.
 4. Each machine's updater checks the signature again, keeps the previous release, and **puts it back** if the new one doesn't come back healthy.
 
-Players' launchers show when their server updates, in their own time zone. Admins can pause, pin, halt or roll back in the admin UI. A server that doesn't install updates (`--no-auto-update`), or still runs an old release a day after a rollout, leaves the directory.
+Players' launchers show when their server updates, in their own time zone. Admins can pause, pin, halt or roll back in the admin UI. A server that doesn't install updates (`--no-auto-update`), or still runs an old release a day after a rollout, leaves the directory. No update starts on a server during its [maintenance window](#maintenance-windows).
+
+**Each server checks its own programs** against the release's signed checksums before it starts. The result is in the admin UI's **Updates** page (the **Program** column) and in `install-server.sh --status`, and a program that doesn't match the signed release raises an alert. It never stops a server starting.
+
+> **Note:** **After each server has updated to 0.4.2, run the installer on it once more** (`sudo bash install-server.sh`; it keeps settings, accounts and keys). The update only replaces the programs; the installer turns on the program check, larger uploads for players' reports (8 MB, 3 minutes), BBR for TCP and the admin UI's compression, and backups if `/etc/5th-echelon/backup.env` exists.
 
 ## Backups and failover
 
-**Back up the databases off the machine:** write `/etc/5th-echelon/backup.env` with the bucket keys and run the installer again. Each database streams live to Cloudflare R2 (seconds behind, a week of history), with a daily archive to Backblaze B2. Guide: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
+**Back up the databases off the machine:** write `/etc/5th-echelon/backup.env` with the bucket keys and run the installer again. Each database streams live to Cloudflare R2 (seconds behind, a week of history), with a daily archive to Backblaze B2. Backups need 0.4.2 or newer, whose databases use SQLite's WAL mode; on an older release, run the installer again once the server has updated. Guide: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
 
 **Failover** keeps the network going when the coordinator's machine is down. Each game server runs a standby coordinator; when the coordinator has been unreachable for 3 minutes, the next server in line checks the others can't reach it either, restores it from its live backup, and takes over its name. Matches and sign-ins on each server carry on throughout.
 
@@ -95,6 +100,8 @@ It needs:
 - every server on 0.4.2 or newer, with the API over HTTPS;
 - backups (above) on every server, to the same R2 bucket;
 - the coordinator's name **proxied** through Cloudflare, with an Origin certificate on every server, and a Cloudflare API token that can edit the zone's DNS (`/etc/5th-echelon/standby.env`);
+- the coordinator's name **one level below your domain** (`play.example.com`, not `play.group.example.com`): Cloudflare's free certificate covers only `*.example.com`, and a deeper name fails with a TLS error for every launcher and server;
+- nothing in Cloudflare that blocks or challenges the servers: Bot Fight Mode off, no *I'm Under Attack*, WAF rule or security level on the coordinator's name. Servers run in data centres, which Cloudflare often blocks outright ("Sorry, you have been blocked"). From each server, `curl -sI https://play.example.com/v1/info` should answer 200;
 - `--standby NAME=HOST,...` on each server, listing the group in the order they take over.
 
 ```sh
@@ -105,6 +112,8 @@ sudo /opt/5th-echelon/coordinator standby --take-over   # move the coordinator t
 A replaced server stands down when it's back; moving the coordinator home is your choice. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
 
 ## The admin UI
+
+In the launcher's look: an icon rail on the left, and each page opens with its key numbers and actions. **Bandwidth** and **Activity** are tabs under **Network**, the audit log is under **Security**. Dark only.
 
 Turned on with `--metrics-domain`, served only through Cloudflare, with an Origin CA certificate:
 
@@ -121,6 +130,22 @@ sudo bash install-server.sh --add-admin yourname    # prints a one-time setup li
 - **Your own account:** change your password, make new recovery codes, add passkeys, and end your other sessions.
 
 Step by step: [docs/operations.md › The admin UI](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#the-admin-ui).
+
+### Maintenance windows
+
+On the **Updates** page, book a time a server, several, or the whole network (the coordinator itself) will be down: the start in your own time (with UTC beside it), how long, and a note for players, e.g. "Moving to a faster machine". A preview shows what players will read. Booking only warns players; the work is yours to do.
+
+- **Launchers** show it under **Play** on the day, or from 12 hours before, in each player's own time, and tag the server in the server menu. From 30 minutes before they offer a server that stays up, and while the server is down, **Play** waits.
+- **The game's overlay** warns 10 minutes before, with the note.
+- **No update starts** on a server during its window, or the network's.
+
+Cancelling a window takes it off launchers within a minute. More: [docs/operations.md › Maintenance windows](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#maintenance-windows).
+
+### The roadmap
+
+The **Roadmap** page keeps a roadmap in four lanes, **Shipping**, **Next**, **Later** and **Requested**, each with its release: items are edited in place, shown to players or kept for admins, moved and deleted. Players' suggestions arrive in its inbox with their name, server and launcher version; you reply (they see it in their launcher), decline, or promote one to a lane, where it starts hidden from players. Every item and suggestion has **Prompt**, a ready-to-paste prompt for Claude Code to look into it.
+
+Players' launchers always show the community network's roadmap and send suggestions there, whatever network they play on, so on a network of your own this page is for your admins only. More: [docs/operations.md › Roadmap and suggestions](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#roadmap-and-suggestions).
 
 ### Players' reports
 

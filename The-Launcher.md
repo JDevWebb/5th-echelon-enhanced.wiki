@@ -1,6 +1,11 @@
 # The Launcher
 
-The launcher has five screens, in the menu on the left: **Play**, **Servers**, **News**, **Host** and **Settings**. Its version is at the bottom of that menu.
+The launcher has six screens, in the menu on the left: **Play**, **Servers**, **News**, **Roadmap**, **Host** and **Settings**.
+
+At the bottom of that menu:
+- **GitHub:** the project's page, for releases, issues and the code.
+- **Discord:** message the developer, for bugs, questions or a game. Right-click it to copy the name instead.
+- **The version.** Click it to see [what's new](#whats-new) again.
 
 The window can be resized, maximised or made full screen with <kbd>F11</kbd>, and everything scales to fit. <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> − make everything bigger or smaller; <kbd>Ctrl</kbd> 0 resets it.
 
@@ -14,7 +19,7 @@ Your name on the current server and your identity's short id (e.g. `ID DNIC-JULS
 
 ### The launch bar
 
-- **The server card** shows the server you're on, its region, your ping and the players online. Click it for the [server menu](#the-server-menu).
+- **The server card** shows the server you're on, its region, your ping and the players online. Click it for the [server menu](#the-server-menu). For a server outside the community network, its caption says who runs it: **Self-hosted** for a server on no network (your own, a friend's, a LAN party's), or the other network's name for another group's. Hover it for what that means.
 - **The readiness line** says where you stand:
 
 | It says | Meaning |
@@ -74,6 +79,20 @@ The message itself usually says what to do. [Error Messages](Error-Messages) lis
 
 - **An update for the launcher:** a banner at the top, *Version x is available*, with **Update now**, **What's new** and **Later**. See [Updates](Updates).
 - **While a new release goes out to the servers:** a notice says when your server updates and is back, in your own time zone, and that you can keep playing until then. If your server already runs a newer version than your launcher, it offers **Update and restart**.
+- **When maintenance is booked:** see [below](#maintenance).
+
+### Maintenance
+
+When the admins book maintenance for your server, a notice under the launch bar says so, on the day or from 12 hours before (whichever comes first): when, for how long, in your own time, and the admins' note. The server menu marks that server too, e.g. *Maintenance 8 pm*, or *Back 9 pm* while it's down.
+
+| The notice | What it means |
+|---|---|
+| **Maintenance today** (or **tomorrow**) | Play until then, and finish your match before it starts |
+| **Maintenance soon** | From 30 minutes before: a match you start now may not finish there. **Play on &lt;city&gt;** moves you to the nearest server that stays up |
+| **Your server is down for maintenance** | **Play** waits. The launcher checks every 15 seconds and says when it's back, or **Play on &lt;city&gt;** moves you now |
+| **Maintenance under way** | The server still answers, so you can play, but it may restart and cut a match short |
+| **Taking longer than planned** | It should be back by now; the launcher keeps checking |
+| **Network maintenance** | The whole network: friends on other servers, the server list and new names pause for a while. Your games carry on, and **Play** works as usual |
 
 ## Servers
 
@@ -93,11 +112,28 @@ More on networks and servers: [Servers and Networks](Servers-and-Networks).
 
 All of the current server's news, as the game's own news screen shows it. **Read more** opens a link in your browser.
 
+## Roadmap
+
+What's being built for 5th Echelon Enhanced: **Shipping**, **Next** and **Later**, each with its release, and **Requested**, what players have asked for, when the admins show any of it. It's always the project's roadmap, from the community network, whatever network you play on. Offline, it shows the roadmap as last read, with the date.
+
+**Suggest a feature or improvement** sends an idea to the project's admins:
+- **About:** Launcher, In the game, Matches and joining, Servers, or Other.
+- **Title**, in a few words, and **Details**: what you'd like, and what it would help with.
+- **Send.** It goes with your name, your server and your launcher's version, signed with your [identity](Your-Account-and-Identity), so connect to a server first. Up to 3 a day.
+
+**Your suggestions** lists what you've sent, with its status (*New*, *Planned*, *Done* or *Declined*) and the admins' reply.
+
 ## Host
 
 <p align="center"><img src="images/host.png" width="720" alt="The Host screen: Run a server on this PC, with Listen on, Public address, Trusted subnet, the community API switches and Start server; and Manage a server, with an address, an admin key and Connect"></p>
 
 Run a 5th Echelon server on this PC for your group, or manage a server you run elsewhere. See [Hosting a Server](Hosting-a-Server#on-windows-from-the-launcher).
+
+## What's new
+
+The first time you open the launcher after an update, **What's new** shows the main changes you'll see and the fixes you'd notice. Changes only the community network has are marked; if you play on another network, it offers **Switch to the community network ›**, once. If you skipped releases, it shows the newest in full and the main changes of up to two before it. **Got it** closes it; **Full release notes** (or **All release notes**) opens them on GitHub.
+
+Missed it? Click the version at the bottom of the side menu.
 
 ## Settings
 

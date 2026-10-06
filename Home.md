@@ -29,7 +29,7 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 ## For players
 
 - **[Getting Started](Getting-Started)**: what you need, and the first run step by step.
-- **[The Launcher](The-Launcher)**: a tour of the Play, Servers, News and Host screens.
+- **[The Launcher](The-Launcher)**: a tour of the Play, Servers, News, Roadmap and Host screens, and what's new after an update.
 - **[Launcher Settings](Launcher-Settings)**: every section and option.
 - **[Status Checks](Status-Checks)**: every check the launcher runs, what it means and how to fix it.
 - **[The In-Game Overlay](The-In-Game-Overlay)**: <kbd>F5</kbd> in the game, for friends, invites, match settings and server status.
@@ -63,7 +63,7 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 
 - **Downloads:** [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest)
 - **Bugs and ideas:** [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose)
-- **What's next:** [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md)
+- **What's next:** the launcher's **Roadmap** screen, where you can also suggest a feature, or the [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md) in the repository
 - **Contributing:** [CONTRIBUTING.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/CONTRIBUTING.md)
 - **Security problems:** report privately, as [SECURITY.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/SECURITY.md) describes, never in a public issue
 - **Other players:** [Spy vs Merc Community](https://discord.com/invite/YgccjKPUNm), [Splinter Cell Community Hub](https://discord.com/invite/ubX9D9v), [/r/SplinterCell](https://discord.gg/ywdszwF), [SCBL Multiplayer](https://discord.gg/uJH5Sv5Zw3)

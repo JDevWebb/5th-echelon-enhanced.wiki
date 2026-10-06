@@ -74,6 +74,9 @@ A note is amber: worth knowing, never a reason not to play. The Status card says
 ### Is there an in-game menu?
 Yes: <kbd>F5</kbd> opens the overlay, for friends, invites, match settings and server status. See [The In-Game Overlay](The-In-Game-Overlay).
 
+### What's coming next, and can I suggest something?
+The launcher's **Roadmap** screen shows what's shipping, what's next and what's later, and **Suggest a feature or improvement** sends your idea to the project's admins. Their answer shows there under **Your suggestions**. See [The Launcher › Roadmap](The-Launcher#roadmap).
+
 ## Accounts
 
 ### What's my password?
@@ -96,6 +99,7 @@ Your save (unlocks, campaign) is on your PC, so yes. Your name and friends follo
 ### What does the launcher send, and to whom?
 - To the server you play on: what the game needs to sign in and play, and, if you agree, the game's diagnostics while you play and reports after a game.
 - To the network's coordinator: your pings to its servers (only your city is noted).
+- To the community network's coordinator, from the **Roadmap** screen: the suggestions you send, with your name, server and launcher version, signed with your identity.
 - To GitHub: update checks.
 Before any log leaves your PC, your PC's name, user folder, Windows account name and internet address are removed. See [Reporting a Problem](Reporting-a-Problem).
 
@@ -117,4 +121,4 @@ Yes, on Windows from the launcher, on a Linux VPS with one script, or in Docker.
 No: the community network is run by the project's maintainers only. Run a network of your own, with your own coordinator: [Running a Network](Running-a-Network). You can list a public server in the [community servers list](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/community-servers.md).
 
 ### The servers are down. What now?
-They restart briefly when they update, and the launcher says when. If one server is down, switch to another in the server menu. Report outages in the [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues).
+They restart briefly when they update, or go down for booked maintenance, and the launcher says when. If one server is down, switch to another in the server menu. Report outages in the [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues).

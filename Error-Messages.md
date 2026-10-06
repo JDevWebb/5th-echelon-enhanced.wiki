@@ -4,7 +4,7 @@ What the launcher, the overlay and the game say, and what to do. Use your browse
 
 For the red and amber items in the Status card, see [Status Checks](Status-Checks).
 
-**Jump to:** [Connecting](#connecting-and-switching-servers) · [Accounts and names](#accounts-and-names) · [The client and the game folder](#the-client-and-the-game-folder) · [Starting the game](#starting-the-game) · [In the game](#in-the-game) · [Updates](#updates) · [Reports](#reports) · [Rate limits](#rate-limits)
+**Jump to:** [Connecting](#connecting-and-switching-servers) · [Accounts and names](#accounts-and-names) · [The client and the game folder](#the-client-and-the-game-folder) · [Starting the game](#starting-the-game) · [In the game](#in-the-game) · [Updates](#updates) · [Reports](#reports) · [Suggestions](#suggestions) · [Rate limits](#rate-limits)
 
 ## Connecting and switching servers
 
@@ -17,7 +17,8 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *"&lt;x&gt;" isn't a server address. Type a host name or IP address, without a port.* | A typo, or `:port` added | Type just the name or IP |
 | *"&lt;x&gt;" isn't an address this PC can find.* | The name doesn't exist, or your internet or DNS is down | Check the spelling and your connection |
 | *&lt;x&gt; doesn't answer as a 5th Echelon server.* | Nothing that looks like a 5th Echelon server answers there | Check the address; the server may be down |
-| *&lt;ip&gt; doesn't answer on port &lt;p&gt;. Check the server is running and you're connected to its network.* | The server is down or restarting, or something blocks the port | Try another server, or wait a few minutes |
+| *&lt;x&gt; didn't answer in time. It may be restarting or down, or this PC's connection is having trouble: check your internet connection and try again in a minute.* | The server didn't say how it's set up, though the launcher waited 10 seconds and asked twice | Check your internet connection and **Try again** in a minute, or try another server |
+| *&lt;ip&gt; doesn't answer on port &lt;p&gt;. Check the server is running and you're connected to its network.* | The server answered, but its API port doesn't: it's restarting, or something blocks the port | Try another server, or wait a few minutes |
 | *"&lt;x&gt;" is &lt;n&gt; characters, and the game takes at most 27.* | The game can't hold a longer server name | Use its IP address, or ask the operator for a shorter name |
 | *&lt;x&gt; is at &lt;ip&gt;, which isn't an address on the internet.* | A server list pointed you at a private address | Type it yourself if you meant a server on your own network |
 | *&lt;server&gt; can't find accounts by player identity, which this launcher needs. Ask its operator to update the server.* | The server runs an old 5th Echelon | Ask its operator to update it |
@@ -89,6 +90,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *Couldn't invite &lt;name&gt;. Host or join a match first, then try again.* | Get into a lobby or match first |
 | *Couldn't search right now.* | Try again shortly |
 | *Couldn't sign in. If this lasts, open the 5th Echelon launcher and check that the server shows as online.* (after **Sign in again**) | Check the server in the launcher |
+| **Other players can't reach you** (amber banner at the top) | The server isn't hearing from your game, usually because a firewall or antivirus blocks its traffic. The banner says what to do: see [The In-Game Overlay](The-In-Game-Overlay#other-players-cant-reach-you) |
 | *Direct, no router port open …: others may not be able to join you* (Server tab) | If friends can't join you, set Internet play to **Always through the server** |
 | *Another player has your name on the servers that share friends with this one.* | Rename: **Settings › Servers and accounts › Rename** |
 | *Different version of the game* / *data version mismatch* (game's own message) | A mod or changed file: see [Troubleshooting](Troubleshooting#different-version-of-the-game) |
@@ -114,6 +116,14 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *The server didn't answer in time.* | **Try again** |
 | *Connect to a server first.* | Reports go to the server you play on: connect to one first |
 
+## Suggestions
+
+| Message | What to do |
+|---|---|
+| *Connect to a server first: suggestions are signed with the identity the launcher makes then.* | Press **Connect** on a server, then come back to **Roadmap** |
+| *Give it a title of at least 3 characters.* / *Keep the title to one line of 80 characters.* | Change the title |
+| *The project's server didn't answer in time.* / *The project's server didn't answer. Check your connection and try again.* | **Try again** later |
+
 ## Rate limits
 
 Servers limit how often some things can be done, to keep them fair and safe. All of these clear by themselves:
@@ -127,3 +137,4 @@ Servers limit how often some things can be done, to keep them fair and safe. All
 | *Too many friend changes; try again in a minute* | A minute |
 | *Too many invitations; try again in a minute* | A minute |
 | *Too many searches; try again in a minute* | A minute |
+| *You've sent 3 suggestions today; try again tomorrow.* / *Too many suggestions from this address today; try again tomorrow.* | Until tomorrow |

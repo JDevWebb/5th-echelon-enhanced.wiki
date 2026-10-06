@@ -105,13 +105,17 @@ It then downloads the latest release (checking its checksum and the release key'
 **Looking after it:**
 
 ```sh
-sudo bash install-server.sh --status      # what's running, its coordinator, the updater's last result
+sudo bash install-server.sh --status      # what's running, its coordinator, the updater's last result, the program check
 journalctl -u 5th-echelon -f              # the server's log
 sudo bash install-server.sh               # again: updates, keeping accounts and settings
 sudo bash install-server.sh --uninstall   # removes it (--purge deletes the data too)
 ```
 
-Settings live in `/var/lib/5th-echelon/service.toml`; restart with `systemctl restart 5th-echelon` after changing them. `scripts/harden-host.sh` hardens the rest of the machine (SSH, fail2ban, updates). Backups to Cloudflare R2 (live, seconds behind) and Backblaze B2 (daily): [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
+Settings live in `/var/lib/5th-echelon/service.toml`; restart with `systemctl restart 5th-echelon` after changing them. `scripts/harden-host.sh` hardens the rest of the machine (SSH, fail2ban, updates). Backups to Cloudflare R2 (live, seconds behind) and Backblaze B2 (daily), on 0.4.2 or newer: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
+
+**The program check:** before the server (and coordinator) start, the updater checks their programs against the release's signed checksums, kept from the install so it works offline. `--status` shows the result on its **Programs** line. A program that doesn't match is reported, never stopped.
+
+> **Note:** **After your server has updated itself to 0.4.2, run the installer once more** (`sudo bash install-server.sh`; it keeps your settings, accounts and keys). An update only replaces the programs. The installer turns on the program check, larger uploads for players' reports (8 MB, 3 minutes), BBR for TCP and the admin UI's compression, and backups if `/etc/5th-echelon/backup.env` exists.
 
 Full guide, with every option: [docs/deploying.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/deploying.md).
 

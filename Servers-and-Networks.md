@@ -44,6 +44,8 @@ On the **Servers** screen:
 
 A server's name can be at most 27 characters (the game's own limit). For a longer one, use its IP address.
 
+On a server outside the community network, the server card's caption says who runs it: **Self-hosted** for a server on no network (run by whoever hosts it: fine for your own or a friend's server), or the other network's name (run by its admins).
+
 ## When the coordinator is down
 
 If the network's coordinator can't be reached, the launcher uses the last server list it saw, and knows the community's three servers, so you can still find and join one. Matches and sign-ins on each server carry on as normal; friends on other servers, the server list and new name reservations wait until it's back.
@@ -55,6 +57,10 @@ A network can also keep a **standby coordinator** on each of its servers: when t
 Servers in a network update themselves when a new release comes out: one server first, then the rest. While that happens, a notice under the launch bar says when your server updates and is back, in your own time zone; you can keep playing until then. While it restarts, the launcher offers a server that's already on the new release.
 
 If you see the overlay's *Lost the 5th Echelon server* banner during a match, it's usually a server restarting: it reconnects by itself.
+
+## When a server goes down for maintenance
+
+Admins book maintenance ahead of time, for one server or the whole network. The launcher says when, for how long and why, in your own time, from the day it happens (or 12 hours before); from 30 minutes before, it offers the nearest server that stays up, and while yours is down, **Play** waits. The game warns you 10 minutes before. While the whole network is down for maintenance, friends on other servers, the server list and new names pause, and your games carry on. See [The Launcher › Maintenance](The-Launcher#maintenance).
 
 ## Running your own
 

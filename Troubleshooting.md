@@ -58,6 +58,7 @@ The activity bar at the bottom says why. The usual ones:
 | It says | Fix |
 |---|---|
 | *"…" isn't an address this PC can find* | A typo, or your internet is down. Check the address |
+| *… didn't answer in time* | The server is restarting or down, or your connection is having trouble. Check your internet connection and try again in a minute, or try another server |
 | *… doesn't answer on port …* | The server is down or restarting. Try another server, or wait a few minutes |
 | *… is N characters, and the game takes at most 27* | Use the server's IP address, or ask its operator for a shorter name |
 | *Close Splinter Cell: Blacklist first* | Quit the game, then **Try again** |
@@ -103,7 +104,7 @@ Quit the game, open the launcher and press **Fix everything**, then start the ga
 
 ### The overlay says "Lost the 5th Echelon server"
 
-The server stopped answering. Usually it's restarting for an update, and the game reconnects by itself within a minute or two. If it lasts:
+The server stopped answering. Usually it's restarting for an update, and the game reconnects by itself within a minute or two. If it's down for booked maintenance, the launcher's notice under **Play** says when it's back, and offers a server that's up ([Maintenance](The-Launcher#maintenance)). If it lasts:
 - check the server shows as online in the launcher's server menu;
 - switch to another server if it doesn't;
 - check your own internet connection.
@@ -137,6 +138,10 @@ Go through these in order:
 7. **Try the other way round:** let the other player host.
 
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
+
+### The overlay says "Other players can't reach you"
+
+The server isn't hearing from your game, so matches with other players won't connect. Usually a firewall or antivirus is blocking the game's traffic to the server: allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`) in it. The banner says why, and goes away by itself once the server hears from the game again. If it lasts, restart the game. See [The In-Game Overlay](The-In-Game-Overlay#other-players-cant-reach-you).
 
 ### "Different version of the game"
 
@@ -195,7 +200,7 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 
 ### Dropped from a match
 
-- *Lost the 5th Echelon server* during play is usually a server restarting for an update; it reconnects by itself. The launcher's notice under the launch bar says when your server updates.
+- *Lost the 5th Echelon server* during play is usually a server restarting for an update; it reconnects by itself. The launcher's notice under the launch bar says when your server updates, or goes down for maintenance, and the overlay warns 10 minutes before maintenance.
 - If it happens often, [send a report](Reporting-a-Problem) right after it happens.
 
 ---

@@ -49,7 +49,7 @@ Only the admins of the server you send it to can read it.
 | **Game or launcher problem** | The launcher, the overlay (<kbd>F5</kbd>), saves, stats, crashes: anything on your PC |
 | **Can't join, host or stay connected** | Joins that fail, invites that never arrive, being dropped from a match |
 | **Running your own server** | The installer, Docker, a reverse proxy, the coordinator or its admin UI |
-| **Idea or improvement** | Something new, or better |
+| **Idea or improvement** | Something new, or better. You can also send it from the launcher: **Roadmap › Suggest a feature or improvement** |
 | **Game research** | What you've worked out about the game's protocols or data |
 
 **Include:**

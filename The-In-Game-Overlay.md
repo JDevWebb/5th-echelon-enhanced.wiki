@@ -4,11 +4,11 @@ Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> o
 
 The header shows the version, and on the right **Connected · &lt;ping&gt; ms · &lt;server&gt;**, or **Not connected**.
 
-The overlay is on by default; turn it off in [Settings › Game](Launcher-Settings#game) (**In-game overlay (F5)**).
+The overlay is drawn at your screen's own size, so its text stays sharp below 1080p too. It's on by default; turn it off in [Settings › Game](Launcher-Settings#game) (**In-game overlay (F5)**).
 
 ## When the game starts
 
-A notice in the corner says **Signed in as &lt;you&gt;** and how many friends are online, with *Press [F5] for friends, invites and match settings*. If it says something else, see [the error banners](#error-banners) below.
+A notice in the corner says **Signed in as &lt;you&gt;** and how many friends are online, with *Press [F5] for friends, invites and match settings*. With Internet play set to **LAN or VPN only** ([Settings › Network](Launcher-Settings#internet-play)), it adds *Internet play is set to LAN or VPN only: players elsewhere can't join you.* If it says something else, see [the error banners](#error-banners) below.
 
 ## The tabs
 
@@ -80,6 +80,27 @@ Short notices appear at the bottom of the screen for a few seconds:
 - *&lt;name&gt; accepted your friend request.*
 - *Invite sent to &lt;name&gt;*, or *Couldn't invite &lt;name&gt;. Host or join a match first, then try again.*
 - *Blocked &lt;name&gt;. They can't see you or invite you.*
+
+### Before maintenance
+
+From 10 minutes before your server (or the whole network) goes down for booked maintenance, a notice in the corner says how long is left, for how long, and the admins' note:
+- **Server maintenance in &lt;n&gt; min**: *This server goes down for about 1 hour … Finish your match before then.*
+- **Network maintenance in &lt;n&gt; min**: *Friends and invites pause for about 1 hour … Your match carries on.*
+
+The launcher warns earlier, under **Play**: see [The Launcher › Maintenance](The-Launcher#maintenance).
+
+## Other players can't reach you
+
+An amber banner at the top centre, **Other players can't reach you**, means the server's NAT helper isn't hearing from your game, so matches with other players won't connect. It says why, and goes away by itself once the server hears from the game again:
+
+| It says | What to do |
+|---|---|
+| *The server hasn't heard from the game (for &lt;n&gt; s) … A firewall or antivirus may be blocking the game's UDP traffic to the server (port &lt;p&gt;).* | Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`) in your firewall or antivirus. If it lasts, restart the game |
+| *Windows won't let the game send to the server (UDP port &lt;p&gt;) … Allow the game in your firewall or antivirus.* | Allow the game in your firewall or antivirus |
+| *The server's NAT helper can't be found … Check this PC's internet connection.* | Check your internet connection |
+| *The server hasn't registered this game yet … If it lasts, restart the game.* | Wait a moment; if it lasts, restart the game |
+
+More: [Playing Over the Internet](Playing-Over-the-Internet).
 
 ## Error banners
 

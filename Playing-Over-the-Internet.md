@@ -14,6 +14,8 @@ Blacklist's matches run **peer to peer**: your game talks straight to the other 
 
 The overlay's **Server** tab (<kbd>F5</kbd>) shows which one you got, under **Other players reach you**.
 
+All three need the server's NAT helper to hear from your game. If it doesn't, or stops, the overlay says **Other players can't reach you** at the top of the screen, with why and what to do (usually: allow the game in your firewall or antivirus). It goes away by itself once the server hears from the game again. See [The In-Game Overlay](The-In-Game-Overlay#other-players-cant-reach-you).
+
 ## Internet play settings
 
 **Settings › Network › Internet play:**
