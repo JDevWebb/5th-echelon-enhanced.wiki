@@ -1,6 +1,6 @@
 # The In-Game Overlay
 
-Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> or <kbd>Esc</kbd> closes it. While it's open it has its own mouse cursor, and the game gets no mouse or keys.
+Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> or <kbd>Esc</kbd> closes it. On most laptops and some keyboards the top row controls brightness or volume, so press <kbd>Fn</kbd>+<kbd>F5</kbd>, or turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>). While it's open it has its own mouse cursor, and the game gets no mouse or keys.
 
 The header shows the version, and on the right **Connected · &lt;ping&gt; ms · &lt;server&gt;**, or **Not connected**.
 

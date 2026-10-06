@@ -94,6 +94,12 @@ Answer the diagnostics question first (it appears once, the first time you open 
 | *Original library not found* / *uplay_r1_loader.orig.dll is invalid* | The game's original DLL is missing or wrong. Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
 | *Config couldn't be loaded* | `uplay.toml` in the game folder is damaged. Press **Fix everything**; the launcher keeps a damaged file as `uplay.toml.broken` and writes a new one |
 
+### F5 does nothing in the game
+
+- **On a laptop, or a keyboard without a function row:** the top row usually controls brightness or volume. Press <kbd>Fn</kbd>+<kbd>F5</kbd>, or turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>) so the keys act as F1 to F12.
+- **Keyboards with an F Lock key:** turn it on.
+- **Still nothing:** check **In-game overlay (F5)** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
+
 ---
 
 ## Signing in

@@ -70,7 +70,7 @@ When the line next to **Play** says **Ready to play**, press **Play**. A note (a
 ## 7. In the game
 
 - Go online from the game's menus as usual: **Find Teammate** and **Quick Match** for matchmaking, or a lobby for friends.
-- Press <kbd>F5</kbd> for the [overlay](The-In-Game-Overlay): add friends, see who's online, answer invites, and set the lobby's player limits.
+- Press <kbd>F5</kbd> (<kbd>Fn</kbd>+<kbd>F5</kbd> on most laptops) for the [overlay](The-In-Game-Overlay): add friends, see who's online, answer invites, and set the lobby's player limits.
 - To play with a friend, add each other as friends in the overlay (**Find players**, then **Add friend**), then invite them from the overlay or the game's friend list. See [Friends and Invites](Friends-and-Invites).
 
 ## Next
