@@ -1,6 +1,6 @@
 # The Launcher
 
-The launcher has six screens, in the menu on the left: **Play**, **Servers**, **News**, **Roadmap**, **Host** and **Settings**.
+The launcher has six screens, in the menu on the left: **Play**, **Servers**, **News**, **Roadmap** (on the community network), **Host** and **Settings**.
 
 At the bottom of that menu:
 - **GitHub:** the project's page, for releases, issues and the code.
@@ -114,7 +114,7 @@ All of the current server's news, as the game's own news screen shows it. **Read
 
 ## Roadmap
 
-What's being built for 5th Echelon Enhanced: **Shipping**, **Next** and **Later**, each with its release, and **Requested**, what players have asked for, when the admins show any of it. It's always the project's roadmap, from the community network, whatever network you play on. Offline, it shows the roadmap as last read, with the date.
+What's being built for 5th Echelon Enhanced: **Shipping**, **Next** and **Later**, each with its release, and **Requested**, what players have asked for, when the admins show any of it. It's there while you play on the community network; on another network the screen isn't in the menu. Offline, it shows the roadmap as last read, with the date.
 
 **Suggest a feature or improvement** sends an idea to the project's admins:
 - **About:** Launcher, In the game, Matches and joining, Servers, or Other.

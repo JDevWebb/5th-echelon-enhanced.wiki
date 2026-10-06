@@ -141,12 +141,6 @@ On the **Updates** page, book a time a server, several, or the whole network (th
 
 Cancelling a window takes it off launchers within a minute. More: [docs/operations.md › Maintenance windows](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#maintenance-windows).
 
-### The roadmap
-
-The **Roadmap** page keeps a roadmap in four lanes, **Shipping**, **Next**, **Later** and **Requested**, each with its release: items are edited in place, shown to players or kept for admins, moved and deleted. Players' suggestions arrive in its inbox with their name, server and launcher version; you reply (they see it in their launcher), decline, or promote one to a lane, where it starts hidden from players. Every item and suggestion has **Prompt**, a ready-to-paste prompt for Claude Code to look into it.
-
-Players' launchers always show the community network's roadmap and send suggestions there, whatever network they play on, so on a network of your own this page is for your admins only. More: [docs/operations.md › Roadmap and suggestions](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#roadmap-and-suggestions).
-
 ### Players' reports
 
 Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period.

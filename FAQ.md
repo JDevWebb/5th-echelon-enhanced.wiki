@@ -75,7 +75,7 @@ A note is amber: worth knowing, never a reason not to play. The Status card says
 Yes: <kbd>F5</kbd> opens the overlay, for friends, invites, match settings and server status. See [The In-Game Overlay](The-In-Game-Overlay).
 
 ### What's coming next, and can I suggest something?
-The launcher's **Roadmap** screen shows what's shipping, what's next and what's later, and **Suggest a feature or improvement** sends your idea to the project's admins. Their answer shows there under **Your suggestions**. See [The Launcher › Roadmap](The-Launcher#roadmap).
+On the community network, the launcher's **Roadmap** screen shows what's shipping, what's next and what's later, and **Suggest a feature or improvement** sends your idea to the project's admins. Their answer shows there under **Your suggestions**. See [The Launcher › Roadmap](The-Launcher#roadmap).
 
 ## Accounts
 
