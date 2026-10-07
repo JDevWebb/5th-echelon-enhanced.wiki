@@ -14,11 +14,21 @@ The fastest way to get a problem fixed is to **send a report from the launcher r
 - **Send my logs too** (on by default). **What's sent** lists each file, and lets you look inside it.
 - **Send**.
 
-The activity bar shows the upload; *Thanks! Your report is with the server's admins.* means it arrived. If it fails, **Try again**, or **Without logs**.
+The activity bar shows the upload; *Thanks! Your report is with the server's admins.* means it arrived. If it fails, **Try again**, or **Without logs**. Closing the launcher while a report is still sending asks whether to wait; if you don't, it's sent the next time you start the launcher.
+
+**Replies:** the admins can answer a report. Their reply shows under **Settings › Feedback › Your reports**, and a notice says when one comes.
+
+### Support (community network)
+
+On the community network, the launcher's **Support** page writes to its admins about anything, not just one game: a question, a problem that keeps happening, something about your account. Tick the game's or the launcher's log to send it too (hidden as below first). The admins answer on the same page; the launcher shows a notice, and the game's overlay tells you, when they do. Your messages are signed with your identity, so only you can read the conversation.
 
 ### The launcher asks by itself
 
 After a game where something went wrong (a crash, a refused sign-in, a failed join, *"a different version of the game"*), and about once a week after a normal online game, the launcher asks **How did that go?** when the game closes. At most once a day. **Don't ask again**, or **Settings › Feedback › Ask me how my games went**, turns it off.
+
+### The 15 minutes before a problem
+
+When the server sees something go wrong in your game (a join that failed, your connection dropping, the game restarting in a match), it can ask for the 15 minutes of the game's log before it, at most once an hour, never the whole log, hidden as below. It's part of the game's diagnostics: **Settings › Feedback › Send the game's diagnostics to the server** turns it off.
 
 ### What's in the logs, and what's removed
 
@@ -36,7 +46,7 @@ The report can include:
 **Before anything leaves your PC**, the launcher hides:
 - your user folder (it becomes `C:\Users\<user>`);
 - your PC's name and Windows account name;
-- your internet address (the last two numbers become `x.x`; the server's own address and local addresses stay).
+- your internet address, IPv4 or IPv6 (the last two numbers of an IPv4 address become `x.x`; the server's own address and local addresses stay).
 
 Only the admins of the server you send it to can read it.
 

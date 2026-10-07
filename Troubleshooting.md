@@ -98,7 +98,9 @@ Answer the diagnostics question first (it appears once, the first time you open 
 
 - **On a laptop, or a keyboard without a function row:** the top row usually controls brightness or volume. Press <kbd>Fn</kbd>+<kbd>F5</kbd>, or turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>) so the keys act as F1 to F12.
 - **Keyboards with an F Lock key:** turn it on.
-- **Still nothing:** check **In-game overlay (F5)** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
+- **Or choose another key:** [Settings › Game](Launcher-Settings#game) › **In-game overlay, opened with** (F1 to F12, Insert, Home, End, Page Up or Down, Pause, Scroll Lock or <kbd>`</kbd>).
+- **The game must be in front:** the key doesn't open the overlay while another window (a browser over a windowed game, say) has focus.
+- **Still nothing:** check **In-game overlay, opened with** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
 
 ---
 

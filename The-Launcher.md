@@ -123,6 +123,10 @@ What's being built for 5th Echelon Enhanced: **Shipping**, **Next** and **Later*
 
 **Your suggestions** lists what you've sent, with its status (*New*, *Planned*, *Done* or *Declined*) and the admins' reply.
 
+## Support
+
+On the community network: write to its admins about anything, with the game's or the launcher's log if you tick them. Their answers show here, the menu shows a dot until you've read one, and the game's overlay tells you when one comes. More: [Reporting a Problem › Support](Reporting-a-Problem#support-community-network).
+
 ## Host
 
 <p align="center"><img src="images/host.png" width="720" alt="The Host screen: Run a server on this PC, with Listen on, Public address, Trusted subnet, the community API switches and Start server; and Manage a server, with an address, an admin key and Connect"></p>

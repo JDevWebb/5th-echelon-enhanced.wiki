@@ -160,7 +160,7 @@ All in `service.toml` ([docs/server-settings.md](https://github.com/JDevWebb/5th
 | `[public]` | The host name and ports players connect to, when they differ from what the server listens on |
 | `[friends]` | `mode = "everyone"` (default) or `"mutual"` (friends only) |
 | `[limits]` | Failed logins and new accounts per address, closing registration, requiring identities |
-| `[nat]` | Internet play: the helper's port, and who's relayed (`auto`, `all` or `off`) and how fast |
+| `[nat]` | Internet play: the helper's port, who's relayed (`auto`, `all` or `off`) and how fast, and `relay_pairs` (on: the relay carries only players the server put together) |
 | `trusted_subnet` | Fixes joins when everyone plays over one VPN |
 | `[clients]` | The oldest launcher allowed (default: the server's own release; `"off"` for any) |
 | `[community_api]` | Server info, who's online, sign-up for tools |

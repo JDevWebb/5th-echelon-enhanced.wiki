@@ -1,10 +1,10 @@
 # The In-Game Overlay
 
-Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> or <kbd>Esc</kbd> closes it. On most laptops and some keyboards the top row controls brightness or volume, so press <kbd>Fn</kbd>+<kbd>F5</kbd>, or turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>). While it's open it has its own mouse cursor, and the game gets no mouse or keys.
+Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> or <kbd>Esc</kbd> closes it. On most laptops and some keyboards the top row controls brightness or volume, so press <kbd>Fn</kbd>+<kbd>F5</kbd>, turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>), or choose another key in [Settings › Game](Launcher-Settings#game). The key opens it only while the game is in front: switching to another window closes it and frees the mouse. While it's open it has its own mouse cursor, and the game gets no mouse or keys.
 
 The header shows the version, and on the right **Connected · &lt;ping&gt; ms · &lt;server&gt;**, or **Not connected**.
 
-The overlay is drawn at your screen's own size, so its text stays sharp below 1080p too. It's on by default; turn it off in [Settings › Game](Launcher-Settings#game) (**In-game overlay (F5)**).
+The overlay is drawn at your screen's own size, so its text stays sharp below 1080p too. It's on by default; turn it off, or choose its key, in [Settings › Game](Launcher-Settings#game) (**In-game overlay, opened with**).
 
 ## When the game starts
 

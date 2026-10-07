@@ -113,7 +113,7 @@ A replaced server stands down when it's back; moving the coordinator home is you
 
 ## The admin UI
 
-In the launcher's look: an icon rail on the left, and each page opens with its key numbers and actions. **Bandwidth** and **Activity** are tabs under **Network**, the audit log is under **Security**. Dark only.
+In the launcher's look: an icon rail on the left, and each page opens with its key numbers and actions. **Bandwidth** and **Activity** are tabs under **Network**, the audit log is under **Security**. Light or dark: the button at the foot of the rail switches between the system's choice, light and dark. **Live** shows every game open now on every server: the map and mode, public or private, the host, and everyone in it with their ping and whether the relay carries them.
 
 Turned on with `--metrics-domain`, served only through Cloudflare, with an Origin CA certificate:
 
@@ -143,7 +143,9 @@ Cancelling a window takes it off launchers within a minute. More: [docs/operatio
 
 ### Players' reports
 
-Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period.
+Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, where you can reply (the player reads it in their launcher), with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period. Each stay says how it ended: left, removed by the host, the connection dropped, the game restarted or crashed, or timed out. Players' games also send their log when something goes wrong: **Reports › Game logs**, linked from their Sessions row.
+
+**Support** (the community network's coordinator only): each player's conversation with the admins, with their accounts and the logs they sent. Answer there and mark it waiting or resolved; **Message** on a player's page writes to them first.
 
 ## Privacy
 

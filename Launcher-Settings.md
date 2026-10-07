@@ -26,7 +26,7 @@ If another program set up your game (a community's own app, say, through `uplay.
 | Option | What it does | Default |
 |---|---|---|
 | **Renderer** | **DirectX 11 (recommended)** or **DirectX 9**. Only shown when both versions of the game are installed | DirectX 11 |
-| **In-game overlay (F5)** | The [overlay](The-In-Game-Overlay) for friends, invites and match settings | On |
+| **In-game overlay, opened with** | The [overlay](The-In-Game-Overlay) for friends, invites and match settings, and the key that opens it: F1 to F12, Insert, Home, End, Page Up or Down, Pause, Scroll Lock or <kbd>`</kbd>. A function key on most laptops needs <kbd>Fn</kbd> | On, F5 |
 | **Join invites automatically** | Accept invites as soon as they arrive, without pressing anything | Off |
 | **Client log detail** | How much the client writes to `bl-tracing.log`: Error, Warning, Info, Debug or Trace. Raise it only when asked to, for a bug report | Info |
 | **Extra command line** | Unreal Engine options passed to the game | Empty |
@@ -129,9 +129,10 @@ Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kb
 
 <p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, and Report a problem with Send feedback"></p>
 
-- **While you play: Send the game's diagnostics to the server.** The game sends the server its warnings, errors and network events (a few lines a minute at most), so the server's admins can see why a join or a connection failed.
+- **While you play: Send the game's diagnostics to the server.** The game sends the server its warnings, errors and network events, and what it's doing (a few lines a minute at most), so the server's admins can see why a join or a connection failed. When something goes wrong, the server can also ask for the 15 minutes of the game's log before it, at most once an hour (never the whole log). Turning this off stops all of it.
 - **After a game: Ask me how my games went.** After a game where something went wrong, and now and then otherwise, the launcher asks how it went.
 - **Report a problem: Send feedback** sends a report now, with your logs if you agree. See [Reporting a Problem](Reporting-a-Problem).
+- **Your reports:** the reports you've sent, with the admins' replies. A notice says when a reply comes.
 
 Your PC's name, your user folder and your internet address are hidden before anything is sent.
 
