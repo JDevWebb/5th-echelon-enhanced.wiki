@@ -147,6 +147,16 @@ Reports players send from their launcher (**Settings › Feedback**) arrive in t
 
 **Support** (the community network's coordinator only): each player's conversation with the admins, with their accounts and the logs they sent. Answer there and mark it waiting or resolved; **Message** on a player's page writes to them first.
 
+### Players' names
+
+Every new name and rename is checked against the name rules (no slurs or hate, no web addresses; swearing is allowed). When a server starts, it checks the names it already has: a player whose name breaks the rules is asked to choose another, and the game isn't let in under that name until they do. The server's log lists them (*player name(s) break the rules; asked to choose another*), and **Sessions** shows their refused sign-ins (*its name breaks the rules, and it hasn't chosen another*).
+
+On a player's page:
+
+- **Ask to rename** flags a name the word list missed: the player's launcher and overlay ask them to choose another, and the game is kept out until they do.
+- **Allow name** is for a name the rules flagged by mistake, usually after the player asks for a review in **Support**: the flag goes, and the name is kept as checked, so the check on start leaves it alone.
+- **Rename** gives the player a name you choose. The word list doesn't apply to an admin's rename (the other rules do), so it's also how to grant a name the rules refused when the player tried it.
+
 ## Privacy
 
 The admin UI shows counts and cities, never players' addresses. Players' launchers report their ping to each server, from which only the city is noted. Player activity sent to the coordinator uses anonymised ids. The details: [docs/operations.md › Privacy](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#privacy).

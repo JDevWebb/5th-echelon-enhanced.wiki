@@ -40,6 +40,9 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *names are 1 to 32 characters* | | Shorten it |
 | *names can have letters A-Z, digits, _, - and . only* | | Remove other characters |
 | *that name is reserved* | Names like admin, moderator, server, ubisoft | Choose another |
+| *That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support.* | A word list found a slur or hate in the name | Choose another, or [ask for a review](Your-Account-and-Identity#think-its-a-mistake) |
+| *Names can't be web addresses. Try another one.* | The name reads as a web address | Choose another |
+| *Your name &lt;name&gt; breaks this network's rules (no slurs or hate). Choose another to play* (banner on the Play screen), or *Choose another first* when you press **Play** | The name breaks the rules: found by the server's check, or the admins asked you to change it | **Rename…**, or **Ask for a review**: [When you're asked to choose another name](Your-Account-and-Identity#when-youre-asked-to-choose-another-name) |
 | *This server doesn't take new accounts* | The server's operator closed registration | Ask its operator, or play on another server |
 | *&lt;name&gt; is linked to another identity. Import that identity in Settings to use this account here.* | The account belongs to an identity this PC doesn't have | Import it: [Moving to another PC](Your-Account-and-Identity#moving-to-another-pc) |
 | *Your identity can't be read: … is encrypted for another Windows user or PC* | `identity.key` was copied as a file | Use **Copy** and **Import** in Settings › Identity and friends |
@@ -93,6 +96,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | **Other players can't reach you** (amber banner at the top) | The server isn't hearing from your game, usually because a firewall or antivirus blocks its traffic. The banner says what to do: see [The In-Game Overlay](The-In-Game-Overlay#other-players-cant-reach-you) |
 | *Direct, no router port open …: others may not be able to join you* (Server tab) | If friends can't join you, set Internet play to **Always through the server** |
 | *Another player has your name on the servers that share friends with this one.* | Rename: **Settings › Servers and accounts › Rename** |
+| *Your name &lt;name&gt; breaks this network's rules (no slurs or hate). Choose another in the launcher …* | The game isn't let in under that name: rename in the launcher, then start the game again, or [ask for a review](Your-Account-and-Identity#think-its-a-mistake) |
 | *Different version of the game* / *data version mismatch* (game's own message) | A mod or changed file: see [Troubleshooting](Troubleshooting#different-version-of-the-game) |
 
 ## Updates

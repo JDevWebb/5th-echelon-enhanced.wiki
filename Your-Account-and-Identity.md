@@ -26,6 +26,7 @@ The first time you connect, you choose the name other players see.
 - **Length:** up to 32 characters.
 - **Case:** names are unique whatever their case: "Kiwi" and "kiwi" are one name.
 - **Reserved:** names like admin, moderator, server, support, staff or ubisoft are refused.
+- **No slurs or hate, and no web addresses** (from 0.4.5). Swearing is fine. A word list checks every new name and every rename, and sees through look-alike letters, digits standing for letters and spacing. A number after a name is just a number: `Kiwi1993` is fine.
 - **One player per name across a network:** within a network (such as the community network), a name belongs to whoever used it first, on any of its servers. On another server of the same network you get the same name, made for you without asking.
 
 ### When your name is taken
@@ -41,6 +42,36 @@ The same dialog appears when you connect to **a server of your own** (outside th
 **Settings › Servers and accounts › Rename**. Your friends, blocks and invites carry on, and the old name is free again. Restart the game if it's running.
 
 If the overlay asks you to rename (*Another player has your name on the servers that share friends with this one*), do it there: two servers that each had a "Kiwi" joined one network, and the other one got there first.
+
+### When your name isn't allowed
+
+A name the rules refuse is turned down when you choose it, with why:
+
+<p align="center"><img src="images/name-refused.png" width="720" alt="Step 3 of 4, Pick your name, with the name box cleared and, in the activity bar, Couldn't create your account: That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support."></p>
+
+Renaming checks the new name the same way (**Settings › Servers and accounts › Rename**):
+
+<p align="center"><img src="images/name-rename-refused.png" width="720" alt="Settings, Servers and accounts, with the account Kiwi and, in the activity bar, Renaming your account: That name isn't allowed (no slurs or hate)."></p>
+
+### When you're asked to choose another name
+
+A name from before the rules that breaks them, or one the network's admins asked you to change, has to change before you play again. The launcher says so above the Play screen, with **Rename…** and, on the community network, **Ask for a review**:
+
+<p align="center"><img src="images/name-banner.png" width="720" alt="A red banner above the Play screen: Your name Kiwi breaks this network's rules (no slurs or hate). Choose another to play: friends and invites carry on. With Rename… and Ask for a review buttons."></p>
+
+Until you rename, **Play** says what to do instead of starting the game, and the server keeps the game out under that name (the overlay says why if the game is started another way):
+
+<p align="center"><img src="images/name-play-held.png" width="720" alt="The activity bar: Your name breaks this network's rules. Choose another first: Settings › Servers and accounts › Rename."></p>
+
+Renaming lifts it at once. Your friends, blocks and invites carry on under the new name.
+
+### Think it's a mistake?
+
+Word lists catch innocent names now and then. Press **Ask for a review**: the launcher's **Support** page opens with a message started for you, naming your account (no logs are attached unless you tick them). Say what the name means and send it.
+
+<p align="center"><img src="images/name-review.png" width="720" alt="The Support page with a message started: Please review my name Kiwi: I was asked to choose another, and I think that's a mistake. What it means:", with the game's log and the launcher's log unticked, and Send."></p>
+
+The admins answer there (you're told in the launcher and the game). If they agree, they allow the name: the banner goes, and the name isn't flagged again. A name you were refused when you tried to take it can be given to you by the admins in the same way. On a server outside the community network, ask that server's own admins.
 
 ## Passwords
 
@@ -73,4 +104,7 @@ If the PC is gone and you never copied your identity, the launcher can't sign in
 | *that isn't an exported 5th Echelon identity* / *the identity is damaged* | The pasted text is incomplete. Copy it again; it starts with `5th-echelon-identity:v1:` |
 | *&lt;server&gt; can't find accounts by player identity, which this launcher needs.* | The server runs an old 5th Echelon. Ask its operator to update it |
 | *That name belongs to another player on the servers sharing friends* | Choose another name |
+| *That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support.* | Choose another, or ask for a review ([above](#think-its-a-mistake)) |
+| *Names can't be web addresses. Try another one.* | Choose a name that isn't a web address |
+| *Your name &lt;name&gt; breaks this network's rules …* | Rename, or ask for a review ([above](#when-youre-asked-to-choose-another-name)) |
 | *Too many name checks from this address; try again later* | Wait a few minutes |
