@@ -80,7 +80,7 @@ To remove a server, run `remove-server` with its id (in the directory and in tha
 
 Servers in a network update themselves:
 1. The coordinator checks GitHub every 10 minutes for a release signed with the release key. Unsigned releases are never rolled out.
-2. **One server goes first** (the quietest): it must run the release and keep reporting for 10 minutes, or the rollout halts.
+2. **One server goes first** (the quietest): it must run the release and keep reporting for 10 minutes, or the rollout halts. From 0.4.5 it's never the server on the coordinator's own machine: that one (and with it the coordinator) updates last, once every other server runs the release, or after two hours at most.
 3. **The rest follow** when they have no players on, and by two hours into the stage at the latest.
 4. Each machine's updater checks the signature again, keeps the previous release, and **puts it back** if the new one doesn't come back healthy.
 
@@ -144,6 +144,16 @@ Cancelling a window takes it off launchers within a minute. More: [docs/operatio
 ### Players' reports
 
 Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, where you can reply (the player reads it in their launcher), with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period. Each stay says how it ended: left, removed by the host, the connection dropped, the game restarted or crashed, or timed out. Players' games also send their log when something goes wrong: **Reports › Game logs**, linked from their Sessions row.
+
+Two things in 0.4.5 make these readings truer: a game that quits normally tells the server, so its connection going isn't counted as a drop or a restart and no log is asked for; and a room closing as a player joins it counts as one failed join, not two. A report's server lines leave out the packet traces, so they reach back to when the problem happened.
+
+### Which client builds your servers take
+
+From 0.4.5 the launcher and the game add-on send a fingerprint of their own file (its SHA-256) when they sign in, and the coordinator knows the fingerprints of the project's signed releases. **Security › Client builds** sets what happens to anything else (a modified or development build, or a client older than 0.4.5):
+- **Report** (the default): it's let in and noted on **Sessions** as *Not one of the project's releases*.
+- **Enforce**: it's refused, except for identities you allow (developers: **Allow other builds** on their player page).
+
+Check Sessions before enforcing, and enforce only once your servers refuse clients older than 0.4.5. A client can be made to send a release's fingerprint, so this stops honest modified builds and casual tampering, not a determined attacker. Whatever the setting, only the game's own sign-in lets the game in (a current launcher's no longer vouches for an outdated or refused game).
 
 **Support** (the community network's coordinator only): each player's conversation with the admins, with their accounts and the logs they sent. Answer there and mark it waiting or resolved; **Message** on a player's page writes to them first.
 

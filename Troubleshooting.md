@@ -84,7 +84,15 @@ On a CPU with more than 16 threads, add the Steam launch option: [CPUs with more
 
 ### Play does nothing, or says "First, say whether the game may send its diagnostics"
 
-Answer the diagnostics question first (it appears once, the first time you open 0.4.2 or later). Either answer is fine. See [Getting Started](Getting-Started#5-answer-the-diagnostics-question).
+Answer the diagnostics question first (it appears once, the first time you open 0.4.2 or later). Either answer is fine. See [Getting Started](Getting-Started#6-answer-the-diagnostics-question).
+
+### Play says "requires elevation (os error 740)"
+
+The game's `.exe` is set to **Run this program as an administrator** (its Properties › Compatibility), and launchers before 0.4.5 couldn't start it that way. 0.4.5 starts it as administrator itself, and Windows asks first. To stop that question, untick the setting on `Blacklist_DX11_game.exe` and `Blacklist_game.exe` (also under *Change settings for all users*).
+
+### Play says "First, choose the new game options"
+
+An update brought new game options: choose them in the **New game options** window (either way is fine). See [Launcher Settings › Game](Launcher-Settings#game).
 
 ### The game shows an "ERROR" box when it starts
 
@@ -101,6 +109,10 @@ Answer the diagnostics question first (it appears once, the first time you open 
 - **Or choose another key:** [Settings › Game](Launcher-Settings#game) › **In-game overlay, opened with** (F1 to F12, Insert, Home, End, Page Up or Down, Pause, Scroll Lock or <kbd>`</kbd>).
 - **The game must be in front:** the key doesn't open the overlay while another window (a browser over a windowed game, say) has focus.
 - **Still nothing:** check **In-game overlay, opened with** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
+
+### The overlay vanishes when I click in it (DirectX 9)
+
+Before 0.4.5, on DirectX 9 a busy panel (a 4K screen, a high scale) could overrun the overlay's drawing buffer: it vanished while still open and holding your keys (<kbd>F5</kbd> or <kbd>Esc</kbd> closes it). 0.4.5 fixes it; on an older version, switch to DirectX 11 in [Settings › Game](Launcher-Settings#game).
 
 ---
 
@@ -142,8 +154,9 @@ Go through these in order:
    - **Direct** or **Through the server's relay**: fine.
    - **Direct, router port opened …, but the server's packet still didn't arrive**: set **Settings › Network › Internet play** to **Always through the server**, then try again.
 5. **A VPN on?** A VPN that sends all traffic through it (NordVPN and the like) works but goes through the relay. Turn it off while you play if you can, and **Check again**.
-6. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
-7. **Try the other way round:** let the other player host.
+6. **Two PCs on one home connection?** Before 0.4.5 the server could give the second game the first one's address, and joins between the two failed. 0.4.5 (on the server too) gives each game its own; until then, turning on UPnP on the router helps.
+7. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
+8. **Try the other way round:** let the other player host.
 
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
 
@@ -158,6 +171,7 @@ Players whose game **data** differs can't join each other. It's almost always a 
 - Steam and Ubisoft Connect copies, in any language, have the same data and play together.
 - Players who all have the same mod play together fine.
 - To play with everyone: remove the mod (or rename its file), or verify the game's files, then start the game again.
+- The game doesn't always say it's the mod: sometimes a join just fails. From 0.4.5 (on the server) the overlay compares both games' data and says *Couldn't join: different game data*, and whose game has the mod.
 
 ### Find Teammate or Quick Match finds nobody
 

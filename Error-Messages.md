@@ -75,7 +75,11 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *First, say whether the game may send its diagnostics.* | Answer the question (either way) |
 | *Splinter Cell: Blacklist is already running.* | Switch to it, or close it first |
 | *The game's executable is missing.* | Verify the game's files, or check **Settings › Game** points at the right folder |
-| *Steam is starting the game.* | Wait: Steam is launching it (Linux) |
+| *Steam is starting the game.* | Wait: Steam is launching it (Linux, or Windows with **Start the game through Steam**) |
+| *Steam couldn't start the game (…), so the launcher did: no Steam Input this time.* | Start Steam (and sign in), or turn off **Start the game through Steam** in Settings › Game |
+| *First, choose the new game options.* | Choose them in the **New game options** window (either way is fine) |
+| *Couldn't start the game: The requested operation requires elevation. (os error 740)* | Launchers before 0.4.5: the game is set to run as administrator. Untick **Run this program as an administrator** in the game `.exe`'s Properties › Compatibility (also under *Change settings for all users*), or update: 0.4.5 starts it as administrator itself |
+| *The game was started as administrator, because it's set to run that way.* | Nothing: Windows asked first. Untick the Compatibility setting above if you'd rather it didn't ask |
 | *Couldn't start the game: couldn't run wine (…); start the game from the app you installed it with* | Linux, non-Steam copies: start it from Lutris or Heroic |
 | *The launcher couldn't open its window* | Update your graphics driver; in a VM, turn on 3D acceleration |
 | **ERROR**: *The server address is too long for the game* | Use the server's IP, or a name of at most 27 characters |
@@ -97,6 +101,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *Direct, no router port open …: others may not be able to join you* (Server tab) | If friends can't join you, set Internet play to **Always through the server** |
 | *Another player has your name on the servers that share friends with this one.* | Rename: **Settings › Servers and accounts › Rename** |
 | *Your name &lt;name&gt; breaks this network's rules (no slurs or hate). Choose another in the launcher …* | The game isn't let in under that name: rename in the launcher, then start the game again, or [ask for a review](Your-Account-and-Identity#think-its-a-mistake) |
+| *Couldn't join: different game data* (*Everyone in a match needs the same mods*) | One of you has a mod the other hasn't. From 0.4.5 the overlay says so whatever error the game gave: see [Troubleshooting](Troubleshooting#different-version-of-the-game) |
 | *Different version of the game* / *data version mismatch* (game's own message) | A mod or changed file: see [Troubleshooting](Troubleshooting#different-version-of-the-game) |
 
 ## Updates

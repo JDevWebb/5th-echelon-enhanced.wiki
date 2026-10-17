@@ -51,7 +51,17 @@ Choose the name other players will see and press **Create account**. You never n
 - Names are unique whatever their case: "Kiwi" and "kiwi" are the same name.
 - Some names are reserved (admin, moderator, server, ubisoft and the like).
 
-## 5. Answer the diagnostics question
+## 5. Choose your game options
+
+Once your account is made, the setup lists the options that change how the game plays, with what we recommend already chosen:
+
+- **Mouse moves 1:1** (recommended): no negative mouse acceleration, so fast flicks turn as far as slow ones.
+- **Brighten the picture** (off): a brighter picture, for a game that looks too dark.
+- **No automatic climbing** (off): Sam climbs and vaults only when you tell him to.
+
+Tick or untick any, then **Continue**. Change them any time in [Settings › Game](Launcher-Settings#game).
+
+## 6. Answer the diagnostics question
 
 The first time, the launcher asks whether the game may send the server a short diagnostic log while you play. It helps the server's admins see why a join failed on your side.
 
@@ -61,13 +71,13 @@ The first time, the launcher asks whether the game may send the server a short d
 - **Keep sending** or **Turn it off**: either is fine, and Play waits until you've chosen. Nothing is sent before you answer.
 - Your PC's name, your Windows account name, your user folder and your internet address are removed before anything leaves your PC. Change it any time in [Settings › Feedback](Launcher-Settings#feedback).
 
-## 6. Press Play
+## 7. Press Play
 
 <p align="center"><img src="images/play-ready.png" width="720" alt="The Play screen: Ready to play, 1 note, and the Play button"></p>
 
 When the line next to **Play** says **Ready to play**, press **Play**. A note (amber) never stops you; a problem (red) is explained in the **Status** card with a button that fixes it. See [Status Checks](Status-Checks).
 
-## 7. In the game
+## 8. In the game
 
 - Go online from the game's menus as usual: **Find Teammate** and **Quick Match** for matchmaking, or a lobby for friends.
 - Press <kbd>F5</kbd> (<kbd>Fn</kbd>+<kbd>F5</kbd> on most laptops) for the [overlay](The-In-Game-Overlay): add friends, see who's online, answer invites, and set the lobby's player limits.

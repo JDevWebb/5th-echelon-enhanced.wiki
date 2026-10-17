@@ -24,7 +24,11 @@ On the community network, the launcher's **Support** page writes to its admins a
 
 ### The launcher asks by itself
 
-After a game where something went wrong (a crash, a refused sign-in, a failed join, *"a different version of the game"*), and about once a week after a normal online game, the launcher asks **How did that go?** when the game closes. At most once a day. **Don't ask again**, or **Settings › Feedback › Ask me how my games went**, turns it off.
+After a game where something went wrong (a crash, a refused sign-in, a failed join, *"a different version of the game"*), and about once a week after a normal online game, the launcher asks **How did that go?** when the game closes. It doesn't ask after a run of a few seconds (Steam and Ubisoft Connect start the game, close it and start it again), and asks only about a session that ended in the last two hours. At most once a day. **Don't ask again**, or **Settings › Feedback › Ask me how my games went**, turns it off.
+
+### When the game crashes
+
+From 0.4.5 the game writes what it crashed on to `bl-tracing.log`: a line from `hooks::crash` with the error, where in the game it happened, and what was on the stack. Send a report straight after a crash, so the log with that line goes with it.
 
 ### The 15 minutes before a problem
 
@@ -45,7 +49,7 @@ The report can include:
 
 **Before anything leaves your PC**, the launcher hides:
 - your user folder (it becomes `C:\Users\<user>`);
-- your PC's name and Windows account name;
+- your PC's name and Windows account name, wherever they appear (your in-game name stays whole, even when your account name is part of it);
 - your internet address, IPv4 or IPv6 (the last two numbers of an IPv4 address become `x.x`; the server's own address and local addresses stay).
 
 Only the admins of the server you send it to can read it.

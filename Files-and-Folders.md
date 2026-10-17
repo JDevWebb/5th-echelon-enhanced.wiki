@@ -34,7 +34,7 @@ The folder with the game's `.exe`, usually `…\Splinter Cell Blacklist\src\SYST
 | `bl-tracing.log` | The client's log of the last game. Include it when asking for help |
 | `bl-tracing.prev.log` | The game before that |
 | `5th-echelon-known-friends.json` | Your friends' identities, so the overlay can warn about lookalike names |
-| `5th-echelon-addresses.json` | Written by **Try to identify**, for an unrecognised game version |
+| `5th-echelon-addresses.json` | Written by **Try to identify**, for an unrecognised game version. (Launchers before 0.4.5 also left a copy of the built-in addresses next to `launcher.exe`, on the desktop or in Downloads: 0.4.5 deletes those copies, and leaves alone and never uses any other file of that name there) |
 | `bl-dataversion.txt` | Only if turned on in Settings › Advanced |
 
 ## Saves

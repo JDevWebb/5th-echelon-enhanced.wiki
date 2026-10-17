@@ -7,6 +7,7 @@ The launcher, the client it installs into the game, and the servers are **one re
 - **When it checks:** when it starts, every 4 hours while it's open, and straight away when a server refuses it as outdated.
 - **What you see:** a banner at the top, *Version x is available*, with **Update now**, **What's new** (the release notes) and **Later**. The launcher downloads the new one, checks it, replaces itself and restarts.
 - **The client comes with it:** the launcher carries the matching client DLL, and replaces any other version in the game folder (once the game is closed).
+- **New game options:** when an update brings options that change how the game plays, the launcher lists them once, in a **New game options** window, with what we recommend already chosen. The game starts once you've saved your choice; [Settings › Game](Launcher-Settings#game) changes them later.
 - **What's new:** the first time it opens after an update, the launcher shows the main changes and the fixes you'd notice. Click the version at the bottom of the side menu to see it again. See [The Launcher › What's new](The-Launcher#whats-new).
 
 **Settings › About › Check for updates** checks now.
