@@ -7,6 +7,7 @@
 - [Status Checks](Status-Checks)
 - [The In-Game Overlay](The-In-Game-Overlay)
 - [Friends and Invites](Friends-and-Invites)
+- [Chat](Chat)
 - [Your Account and Identity](Your-Account-and-Identity)
 - [Servers and Networks](Servers-and-Networks)
 - [Playing Over the Internet](Playing-Over-the-Internet)

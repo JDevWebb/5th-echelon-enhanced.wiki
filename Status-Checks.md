@@ -23,6 +23,7 @@ When something's red, the card shows only the problems, each with its own button
 | ❌ **This game version isn't supported yet** | The game's `.exe` isn't one the client knows: usually a modified exe | Press **Try to identify**: the launcher works out the addresses the client needs. If that fails, verify the game's files in Steam or Ubisoft Connect, and [open an issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) with the hash it shows |
 | ❌ **Start the game once first** (Linux) | Proton or Wine hasn't created the game's Wine files yet, and your save goes in there | Start the game once from Steam (or Lutris, Heroic or Wine), quit it, then **Check again** |
 | ⚠️ **Set the game's Steam launch options** (Linux) | Your CPU has more than 16 threads, and the game can freeze at start under Proton | Copy the launch options into Steam: see [CPUs with more than 16 threads](Linux-and-Steam-Deck#cpus-with-more-than-16-threads) |
+| ⚠️ **Steam starts the game offline** | The game's launch options in Steam have `-offline` (or `-offline_mode`): started from Steam, or by the launcher through Steam, the game never goes online | In Steam, open the game's **Properties › General › Launch options** and remove it |
 | ⚠️ **Your game data is modified** | The game's data differs from the unmodified game's, usually because of a mod (it names the balaclava mod when it finds it). Players whose data differs can't join each other ("data version mismatch") | To play with everyone, remove the mod (or rename its file, e.g. a `PEC.ini` in the game folder) or verify the game's files. Players who all have the same mod play together fine |
 
 ### The 5th Echelon client
@@ -45,10 +46,10 @@ When something's red, the card shows only the problems, each with its own button
 | ⚠️ **Unencrypted connection** | The server has no HTTPS, so your sign-ins travel readable | Nothing for you to do; tell the server's operator. The community servers all use HTTPS |
 | ✅ **Signed in as &lt;name&gt;** | | |
 | ❌ **No account on this server yet** | | Press **Connect**: it finds yours with your identity, or makes one |
-| ❌ **Account refused** | The server refused the saved password, or the account no longer exists there | Press **Connect** to sign in again with your identity |
+| ❌ **Account refused** | The server refused the saved password, or the account no longer exists there | Press **Connect** to sign in again with your identity. Forgot the password? The server's admins can reset it: on the community network, write to them on the launcher's **Support** page |
 | ❌ **Update the launcher** | The server needs a newer 5th Echelon than yours | Press **Update**. See [Updates](Updates) |
 | ❌ **Banned on this server** | The server's admins banned this account. The check says for how long, and why | Ask that server's admins about it, or press **Choose** and play on another server |
-| ⚠️ **Couldn't check the account** | The check failed; the detail says why, e.g. *Too many failed logins; try again later*, or the server didn't answer | Wait a few minutes and **Check again** |
+| ⚠️ **Couldn't check the account** | The check failed; the detail says why, e.g. *Too many failed logins; wait 10 minutes before trying again*, or the server didn't answer | Wait a few minutes and **Check again** |
 
 ### Network
 

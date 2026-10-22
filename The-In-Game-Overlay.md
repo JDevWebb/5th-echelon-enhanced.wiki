@@ -12,7 +12,7 @@ A notice in the corner says **Signed in as &lt;you&gt;** and how many friends ar
 
 ## The tabs
 
-Five tabs: **Friends**, **Find players**, **Invites**, **Match** and **Server**. Friends and Invites show a count when something's waiting, and the overlay opens on them when it is.
+Six tabs: **Friends**, **Find players**, **Chat** (on the community network), **Invites**, **Match** and **Server**. Friends, Chat and Invites show a count when something's waiting, and the overlay opens on Friends or Invites when it is.
 
 ### Friends
 
@@ -30,6 +30,10 @@ Search by part of a name, or leave the box empty and press **Search** for everyo
 
 **"Not your friend Kiwi from play.example.org"** means someone has a friend's name but isn't them: a different player using the same name on a server outside your network.
 
+### Chat
+
+Global, Lobby and Messages with your friends, with a box to type in; right-click a name to add them, block them, report the message or delete your own. Each line shows when it was sent. New messages pop up at the top right as [Settings › Notifications](Launcher-Settings#notifications) says. All about it: [Chat](Chat).
+
 ### Invites
 
 Invites waiting for you, each with a countdown (they last 30 seconds), **Accept** and **Decline**. **Accepting takes you straight into their match.**
@@ -41,6 +45,8 @@ Invites also pop up in the corner of the screen: press <kbd>F5</kbd> to accept o
 Change the lobby you're in, before the match starts:
 - **Players needed to start:** the match waits for this many players.
 - **Most players:** the most allowed in the lobby (Spies vs Mercs classic is 2 against 2, co-op is 2).
+
+Above the mode's own size (2 for co-op, 4 for Classic, 6 for Frontline, 8 for Blacklist, Team Deathmatch and Capture), it says in amber *More than &lt;n&gt; players can crash or freeze the game for some players in this mode*. It's still allowed: plenty of big lobbies play fine, but most of the crashes and freezes in reports come from them. A Spies vs Mercs map has 5 starting spots a team, so a sixth player on a team starts elsewhere. (From 0.4.6, on a 0.4.6 server.)
 
 For example, co-op with more than two players, or Spies vs Mercs with fewer than four. Outside a lobby it says *Host or join a lobby to change these.*
 
@@ -81,6 +87,11 @@ Short notices appear at the bottom of the screen for a few seconds:
 - *Invite sent to &lt;name&gt;*, or *Couldn't invite &lt;name&gt;. Host or join a match first, then try again.*
 - *Blocked &lt;name&gt;. They can't see you or invite you.*
 
+A card above them says what just went wrong, and why, for 15 seconds:
+- **Couldn't join: …**: a full lobby, a locked or closed one, or different game data (and whose game has the mod).
+- **Nobody is hosting &lt;mode&gt; right now**: your search found nothing, but matches of another Spies vs Mercs mode are open; the game only finds the mode you search for. Pick that mode, or host yours and wait.
+- **The host migration didn't finish**: the host left and nobody could take over within a minute, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
+
 ### Before maintenance
 
 From 10 minutes before your server (or the whole network) goes down for booked maintenance, a notice in the corner says how long is left, for how long, and the admins' note:
@@ -112,3 +123,6 @@ A banner at the top centre means the game isn't connected to 5th Echelon properl
 | **Couldn't sign in to the server**: *Your account or password was refused.* | Quit the game, open the launcher, and press **Fix everything** |
 | **Signed out by the server**: *Signing in again didn't work.* | Same: quit, then **Fix everything** in the launcher |
 | **Lost the 5th Echelon server**: *Reconnecting now. Invites are paused until it's back.* | Wait a minute: it reconnects by itself (servers restart briefly when they update). If it lasts, check the server is online in the launcher, and switch servers if it isn't |
+| **The server refused this game**: *This server needs 5th Echelon &lt;version&gt; or newer … Start the game from the launcher to update it.* | Quit and start the game from the launcher, which updates it. A game always started from Steam or Ubisoft Connect is never updated |
+| **Waiting to sign in again**: *The server had too many sign-ins from this game* | Wait a few minutes: it tries again by itself |
+| **The game was started offline**: *It was started with -offline …* | Remove `-offline` from the game's launch options in Steam (the game's Properties › General), and start the game again |

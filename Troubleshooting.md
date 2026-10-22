@@ -137,7 +137,7 @@ The server needs a newer version: press **Update**. See [Updates](Updates).
 
 - **Account refused:** press **Connect** (or **Fix everything**); your identity signs you in again.
 - **Banned on this server:** the check says for how long and why. Ask that server's admins, or play on another server.
-- **Couldn't check the account:** the detail says why. *Too many failed logins; try again later*: wait 10 minutes, then **Check again**.
+- **Couldn't check the account:** the detail says why. *Too many failed logins; wait 10 minutes before trying again*: wait, then **Check again**. Forgot your password? The server's admins can reset it (on the community network, through the launcher's **Support** page).
 
 ---
 
@@ -178,6 +178,7 @@ Players whose game **data** differs can't join each other. It's almost always a 
 - Matchmaking only finds players **on the same server**. The server menu shows how many are online on each; pick a busier one, or arrange a time with friends.
 - Private matches are never offered to matchmaking, by design.
 - For a game with a friend, use an invite instead.
+- **Each mode is its own search:** the game only finds matches of the mode you picked (Blacklist, Classic, Team Deathmatch…). From 0.4.6 the overlay says when nobody hosts yours but someone hosts another: *Nobody is hosting &lt;mode&gt; right now*, and which mode is open.
 
 ### I want more (or fewer) players in a lobby
 

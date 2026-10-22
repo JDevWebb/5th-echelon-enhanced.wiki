@@ -63,7 +63,7 @@ The launcher picks the one with the lowest ping. Pick the one your friends are o
 Co-op and Spies vs Mercs need rank 5. The launcher makes or raises your save to rank 5: press **Raise to rank 5** or **Set up a save** in the Status card. See [Save Games](Save-Games).
 
 ### Can I play co-op with more than two, or Spies vs Mercs with fewer than four?
-Yes: in a lobby, press <kbd>F5</kbd> › **Match** and change **Players needed to start** and **Most players**.
+Yes: in a lobby, press <kbd>F5</kbd> › **Match** and change **Players needed to start** and **Most players**. Above the mode's own size (8 for Blacklist, 4 for Classic, 2 for co-op), some players' games can crash or freeze: the overlay says so.
 
 ### What does "relayed" mean, and is it bad?
 Your match goes through the server, because your router couldn't be reached directly. It works the same, with a little more delay. Turning UPnP on in your router usually makes it direct.

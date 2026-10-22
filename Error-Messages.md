@@ -139,7 +139,7 @@ Servers limit how often some things can be done, to keep them fair and safe. All
 
 | Message | Wait |
 |---|---|
-| *Too many failed logins; try again later* | About 10 minutes |
+| *Too many failed logins; wait 10 minutes before trying again* (*try again later* before 0.4.6) | 10 minutes; the server's admins can reset a forgotten password |
 | *Too many new accounts from this address; try again later* | Later (a shared address, like a university's, can hit this) |
 | *Too many name checks from this address; try again later* | A few minutes |
 | *Too many requests; slow down* | A moment |

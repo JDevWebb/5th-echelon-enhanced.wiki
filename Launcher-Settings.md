@@ -1,6 +1,6 @@
 # Launcher Settings
 
-**Settings** has ten sections, listed on its left. Most players never need to change anything here: the defaults are what the setup chose for you.
+**Settings** has eleven sections, listed on its left. Most players never need to change anything here: the defaults are what the setup chose for you.
 
 If another program set up your game (a community's own app, say, through `uplay.override.toml`), the launcher says so, and its server, account and network settings are read-only here: change them in that program.
 
@@ -8,6 +8,7 @@ If another program set up your game (a community's own app, say, through `uplay.
 - [Network](#network)
 - [Servers and accounts](#servers-and-accounts)
 - [Identity and friends](#identity-and-friends)
+- [Notifications](#notifications)
 - [Save game](#save-game)
 - [5th Echelon client](#5th-echelon-client)
 - [Advanced](#advanced)
@@ -91,7 +92,11 @@ Every server you have an account on, with its name and password (**Show password
 
 - **Your identity** and its short id. **Copy to move it to another PC** copies it as text. Anyone with that text can sign in as you on every server, so keep it private.
 - **Import:** paste an identity copied from another PC and press **Use this identity**. Do this **before** connecting to any server on the new PC. Full steps: [Moving to another PC](Your-Account-and-Identity#moving-to-another-pc).
-- **Server directory:** where the server menu's list comes from: the community network (`https://play.scbl.jdevwebb.net`) unless you joined another network. It must be an `https://` address. Most players never touch it; the **Servers** screen changes it for you.
+- **Server directory:** where the server menu's list comes from: the community network (`https://scbl.jdevwebb.net`; a launcher that saved the old `play.scbl.jdevwebb.net` moves over by itself) unless you joined another network. It must be an `https://` address. Most players never touch it; the **Servers** screen changes it for you.
+
+## Notifications
+
+When a [chat](Chat) message pops up in the corner of the game, for each room: **Global**, **Lobby** and **Messages from friends**, each **Never**, **Only mentions** (messages that name you, @name), **Outside matches** or **Always**. Unless you change it: Global outside matches, Lobby and friends always. *Outside matches* keeps Global quiet while you play, and still tells you when someone names you. Invitations and friend requests always pop up.
 
 ## Save game
 
