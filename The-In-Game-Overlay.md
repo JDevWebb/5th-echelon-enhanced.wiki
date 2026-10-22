@@ -90,7 +90,7 @@ Short notices appear at the bottom of the screen for a few seconds:
 A card above them says what just went wrong, and why, for 15 seconds:
 - **Couldn't join: …**: a full lobby, a locked or closed one, or different game data (and whose game has the mod).
 - **Nobody is hosting &lt;mode&gt; right now**: your search found nothing, but matches of another Spies vs Mercs mode are open; the game only finds the mode you search for. Pick that mode, or host yours and wait.
-- **The host migration didn't finish**: the host left and nobody could take over within a minute, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
+- **The host migration didn't finish**: the host left and nobody could take over within 15 seconds, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
 
 ### Before maintenance
 
