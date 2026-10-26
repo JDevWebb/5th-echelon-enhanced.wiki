@@ -109,6 +109,7 @@ An update brought new game options: choose them in the **New game options** wind
 - **Or choose another key:** [Settings › Game](Launcher-Settings#game) › **In-game overlay, opened with** (F1 to F12, Insert, Home, End, Page Up or Down, Pause, Scroll Lock or <kbd>`</kbd>).
 - **The game must be in front:** the key doesn't open the overlay while another window (a browser over a windowed game, say) has focus.
 - **Still nothing:** check **In-game overlay, opened with** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
+- **No notice at all, whatever key:** the overlay didn't start. On some PCs DirectX 11 refuses the small test device the overlay hooks in with; from 0.4.6 it's asked for in four ways, so update first. If it still doesn't come up, the game's log says why (*DirectX 11 wouldn't make the device the overlay hooks through*): [send a report](Reporting-a-Problem) while the game is running.
 
 ### The overlay vanishes when I click in it (DirectX 9)
 
@@ -179,6 +180,13 @@ Players whose game **data** differs can't join each other. It's almost always a 
 - Private matches are never offered to matchmaking, by design.
 - For a game with a friend, use an invite instead.
 - **Each mode is its own search:** the game only finds matches of the mode you picked (Blacklist, Classic, Team Deathmatch…). From 0.4.6 the overlay says when nobody hosts yours but someone hosts another: *Nobody is hosting &lt;mode&gt; right now*, and which mode is open.
+- **Nobody joins the lobby you're hosting:** others find it when they search; wait a few minutes, or invite friends.
+
+### "Searching" never ends
+
+Before 0.4.6, a search could be handed a match that was already being played. The host's game doesn't let anyone in mid-match, and the searching game waited on it for good. One match under way could block everyone searching its mode until it ended. With your server on 0.4.6, a match a join was just turned away from is left out of searches for a while, so a search finds an open match, or finds nothing and hosts a lobby the next player joins.
+
+On an older server: close the game, then host a match yourself from the menu.
 
 ### I want more (or fewer) players in a lobby
 

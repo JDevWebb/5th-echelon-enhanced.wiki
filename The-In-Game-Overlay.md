@@ -17,7 +17,7 @@ Six tabs: **Friends**, **Find players**, **Chat** (on the community network), **
 ### Friends
 
 - **Want to be your friend:** friend requests for you, with **Accept**, **Decline** and **Block**.
-- **Your friends:** with what they're doing ("Online, in the menus", "Spies vs Mercs · in a match with …", "Offline"), and **Invite** (when they're online), **Remove** and **Block**.
+- **Your friends:** with what they're doing ("Online, in the menus", "Spies vs Mercs · in a match with …", "Offline"), and **Invite** (when they're online), **Join** (when they're in a party or public match you can join: [Joining a friend](Friends-and-Invites#joining-a-friend)), **Remove** and **Block**.
 - **On other servers:** friends playing on another server of your network. To play together, one of you joins the other's server: the launcher's Friends card has a **Join** button for it.
 - **Waiting for an answer:** requests you sent, with **Cancel**.
 - **Blocked:** who you've blocked, with **Unblock**.

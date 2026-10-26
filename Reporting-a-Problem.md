@@ -26,6 +26,10 @@ On the community network, the launcher's **Support** page writes to its admins a
 
 After a game where something went wrong (a crash, a refused sign-in, a failed join, *"a different version of the game"*), and about once a week after a normal online game, the launcher asks **How did that go?** when the game closes. It doesn't ask after a run of a few seconds (Steam and Ubisoft Connect start the game, close it and start it again), and asks only about a session that ended in the last two hours. At most once a day. **Don't ask again**, or **Settings › Feedback › Ask me how my games went**, turns it off.
 
+### With beta features on
+
+While a [beta feature](Launcher-Settings#beta-features) is on, the launcher sends the game's full log by itself each time the game closes, without asking, hidden as below. These go to the admins apart from your own reports (they don't count towards your reports a day). Turning the betas off stops it.
+
 ### When the game crashes
 
 From 0.4.5 the game writes what it crashed on to `bl-tracing.log`: a line from `hooks::crash` with the error, where in the game it happened, and what was on the stack. Send a report straight after a crash, so the log with that line goes with it.

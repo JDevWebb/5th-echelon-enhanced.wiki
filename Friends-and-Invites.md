@@ -38,6 +38,17 @@ Private matches (co-op and Spies vs Mercs) stay private: only invited players ge
 
 More in [Troubleshooting](Troubleshooting#invites-dont-arrive).
 
+## Joining a friend
+
+From 0.4.6, **Join** beside a friend takes you into their game without waiting for an invite. It's in the overlay (**Friends** and **Find players**) and on the launcher's **Friends** card, and the launcher starts the game first if it isn't running.
+
+- **Where it takes you:** your friend's party, or the public match they're in (a quick match or a public lobby), whoever hosts it.
+- **Private matches still need an invite**, a friend's too, and so does a party its host made invite-only. Join isn't offered there: the host chose who comes in.
+- **A match that has started** can't be joined until it's over: the host's game turns joiners away mid-match. Once someone has been turned away, Join isn't offered there for a while, and the launcher says the match has started.
+- **Through a friend in someone else's game:** in a public match, always; in a party, only when its host is that friend's friend too.
+- **No server can pull you anywhere:** your game takes this kind of invite without a click only for the friend you pressed Join on, in the last 5 minutes, once. Any other invite waits for your click (or auto-join, if you turned it on).
+- Your server needs 0.4.6. On an older one, Join isn't shown.
+
 ## Who can invite you
 
 Each server decides who is on the game's friend list:

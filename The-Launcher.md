@@ -31,6 +31,8 @@ Your name on the current server and your identity's short id (e.g. `ID DNIC-JULS
 | **Splinter Cell: Blacklist is running** | The game is open |
 
 - **Play** starts the game (on Windows it runs the game directly; on Linux with Steam, it asks Steam to start it). It turns into **Playing** while the game runs.
+- **The arrow beside Play** (from 0.4.6) offers **Play SvM** and **Play Coop**: they start the game straight into the Spies vs Mercs or Co-op online lobby, with no intro videos, no title screen and no key to press. The launcher remembers your choice, and so does the game: started from Steam afterwards, it goes to the same lobby until you press plain **Play** again. A start for a friend's **Join** goes to the join instead. A game that can't get online shows its own message and goes on to the menu as usual. On an install another tool manages, only plain Play is offered.
+- **Beta features on:** while any [beta feature](Launcher-Settings#beta-features) is on, a line under the launch bar says so, and that the game's log goes to the server's admins after each game.
 
 ### The server menu
 
@@ -55,7 +57,7 @@ Every check, and what to do about it, is on **[Status Checks](Status-Checks)**.
 
 ### The Friends card
 
-Who of your friends is online and what they're playing, how many are offline, and friend requests waiting for you. Friends playing on **another server of the network** are listed as *On &lt;server&gt;* with **Join**, which moves you to their server (quit the game first). You add friends in the game, with the [overlay](The-In-Game-Overlay) (<kbd>F5</kbd>).
+Who of your friends is online and what they're playing, how many are offline, and friend requests waiting for you. A friend in a party or public match on your server has **Join**, which takes you into it (see [Joining a friend](Friends-and-Invites#joining-a-friend)). Friends playing on **another server of the network** are listed as *On &lt;server&gt;* with **Join**, which moves you to their server (quit the game first). You add friends in the game, with the [overlay](The-In-Game-Overlay) (<kbd>F5</kbd>).
 
 ### The Server news card
 

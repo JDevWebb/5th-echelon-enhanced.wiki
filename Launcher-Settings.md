@@ -38,6 +38,16 @@ If another program set up your game (a community's own app, say, through `uplay.
 
 **New game options:** options that change how the game plays (the last three above, from 0.4.5) are offered once: in the setup on a first run ([Getting Started](Getting-Started#5-choose-your-game-options)), and in a **New game options** window after the update that brings them, with what we recommend already chosen. Until you've chosen, they're off, and Play waits for your answer. Change them here any time.
 
+### Beta features
+
+From 0.4.6: changes still being tried out. **Each is off unless you turn it on here, and you're never asked about them.** They may feel wrong, stutter or crash the game; turn one off if it gives you trouble. Each takes effect the next time the game starts.
+
+**While any beta feature is on, the launcher sends the game's full log to your server's admins each time the game closes**, with names, folders and addresses on your PC hidden (as in a [report](Reporting-a-Problem#whats-in-the-logs-and-whats-removed)). That's how the admins see how a beta does in real games. The launch bar on Play says so for as long as one is on.
+
+| Beta | What it does |
+|---|---|
+| **Mouse turning the same at any frame rate** | Above 60 fps the game turns less for the same mouse movement, so turning feels slow and many players cap their frame rate. This scales the mouse's turn so it turns as it does at 60 fps, whatever the frame rate. Only the mouse: controllers are left alone. If turning gets *faster* above 60 fps with it on, turn it off and send a report |
+
 On Linux with Steam it notes *"Runs through Steam and Proton; Play asks Steam to start it."*, and on a CPU with more than 16 threads it shows the Steam launch options the game needs, with **Copy** (see [Linux and Steam Deck](Linux-and-Steam-Deck#cpus-with-more-than-16-threads)).
 
 ## Network

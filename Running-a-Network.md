@@ -92,9 +92,9 @@ Players' launchers show when their server updates, in their own time zone. Admin
 
 ## Backups and failover
 
-**Back up the databases off the machine:** write `/etc/5th-echelon/backup.env` with the bucket keys and run the installer again. Each database streams live to Cloudflare R2 (seconds behind, a week of history), with a daily archive to Backblaze B2. Backups need 0.4.2 or newer, whose databases use SQLite's WAL mode; on an older release, run the installer again once the server has updated. Guide: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
+**Back up the databases off the machine:** write `/etc/5th-echelon/backup.env` with the bucket keys and run the installer again. From 0.4.6 each database goes to Cloudflare R2 as a snapshot every 2 hours (unchanged ones skipped, a week of them kept), with a daily archive to Backblaze B2. Before, Litestream streamed every change, which ran past R2's free requests. On a server set up before, `sudo bash install-server.sh --backups-only` switches it. Backups need 0.4.2 or newer, whose databases use SQLite's WAL mode; on an older release, run the installer again once the server has updated. Guide: [docs/backups.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/backups.md).
 
-**Failover** keeps the network going when the coordinator's machine is down. Each game server runs a standby coordinator; when the coordinator has been unreachable for 3 minutes, the next server in line checks the others can't reach it either, restores it from its live backup, and takes over its name. Matches and sign-ins on each server carry on throughout.
+**Failover** keeps the network going when the coordinator's machine is down. Each game server runs a standby coordinator; when the coordinator has been unreachable for 3 minutes, the next server in line checks the others can't reach it either, restores it from its latest snapshot (up to 2 hours old; run `backup.sh snapshot` on the coordinator's machine before a planned takeover), and takes over its name. Matches and sign-ins on each server carry on throughout.
 
 It needs:
 - every server on 0.4.2 or newer, with the API over HTTPS;
@@ -144,6 +144,10 @@ Cancelling a window takes it off launchers within a minute. More: [docs/operatio
 ### Players' reports
 
 Reports players send from their launcher (**Settings › Feedback**) arrive in the admin UI's **Reports**, where you can reply (the player reads it in their launcher), with their logs (redacted on their PC) and the server's own log lines about that player, and can be posted to your alert chat. **Sessions** shows each player's time on the servers and what went wrong (refused sign-ins, failed joins, dropped matches, and reports the server refused, with why). Each joined room shows both players' ping to the server and whether the relay carried their traffic; **Relayed round trip** gives what the relay costs relayed players, over the period. Each stay says how it ended: left, removed by the host, the connection dropped, the game restarted or crashed, or timed out. Players' games also send their log when something goes wrong: **Reports › Game logs**, linked from their Sessions row.
+
+From 0.4.6:
+- **Beta logs:** a player with a [beta feature](Launcher-Settings#beta-features) on sends the game's whole log each time the game closes. These arrive under **Reports › Automatic**, tagged `beta` and the beta's name, up to 12 a day a player, apart from the player's own reports.
+- **The game's sessions:** a game's Sessions row shows each change of its match and lobby sessions (*Online sessions: match open, lobby locked, in a match*). These are there to find what marks a Spies vs Mercs round under way.
 
 Two things in 0.4.5 make these readings truer: a game that quits normally tells the server, so its connection going isn't counted as a drop or a restart and no log is asked for; and a room closing as a player joins it counts as one failed join, not two. A report's server lines leave out the packet traces, so they reach back to when the problem happened.
 

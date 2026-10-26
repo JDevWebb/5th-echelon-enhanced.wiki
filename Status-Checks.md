@@ -33,7 +33,8 @@ When something's red, the card shows only the problems, each with its own button
 | ✅ **5th Echelon installed** | | |
 | ❌ **Install 5th Echelon** | The game still has Ubisoft's online DLL, or your antivirus removed ours | Press **Install**. If it keeps disappearing, see [Antivirus Warnings](Antivirus-Warnings) |
 | ❌ **Update 5th Echelon** | Another version of the client is installed. Servers refuse other versions | Close the game; the launcher replaces it by itself, or press **Install** |
-| ❌ **Game files incomplete** | `uplay_r1_loader.dll` is missing from the game folder | Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
+| ❌ **Reinstall 5th Echelon** | 5th Echelon's `uplay_r1_loader.dll` is gone from the game folder (the game's own copy is still kept), so the game can't start. Usually antivirus software removed it | Press **Install** (Play does it too). If it goes again, see [Antivirus Warnings](Antivirus-Warnings#if-your-antivirus-quarantined-it) |
+| ❌ **Game files incomplete** | `uplay_r1_loader.dll` is missing from the game folder, and there's no copy of the game's own | Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
 
 ### Server and account
 
