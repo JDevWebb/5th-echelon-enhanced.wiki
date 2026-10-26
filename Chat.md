@@ -1,6 +1,6 @@
 # Chat
 
-From 0.4.6, the community network has text chat, in the launcher and in the game's overlay. Blacklist has no text chat of its own on PC, so this is ours. It's on the community network only (`scbl.jdevwebb.net`): a server or network of your own has everything else, but not chat.
+From 0.4.6, the community network has text chat, in the launcher and in the game's overlay. It's separate from the game's own chat: Global reaches everyone on the network, and messages reach friends on any server, from the launcher as well as in the game. It's on the community network only (`scbl.jdevwebb.net`): a server or network of your own has everything else, but not chat.
 
 ## Rooms
 
