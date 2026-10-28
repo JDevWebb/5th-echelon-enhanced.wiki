@@ -66,6 +66,8 @@ shred -u token.txt
 
 `--status` on each server shows whether it has joined. Within a minute or two it's in the directory: `curl https://play.example.com/v1/servers`.
 
+**Moving the coordinator to a new name** later works the same way: each server runs the installer with `--coordinator https://<new name>` and the join token again, and keeps its membership ([docs/failover.md › Moving a coordinator to a new name](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md#moving-a-coordinator-to-a-new-name)). Without the token it stays unjoined, and its log says *join_token is empty*.
+
 ### The join token
 
 **Anyone with the join token can add a server to your network, and a member server can change friendships and blocks between players on it.** Give it only to people you trust, over a private channel, never in a public issue or chat.

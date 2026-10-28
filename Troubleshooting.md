@@ -130,6 +130,8 @@ The server stopped answering. Usually it's restarting for an update, and the gam
 - switch to another server if it doesn't;
 - check your own internet connection.
 
+On a busy server running 0.4.6, it could also come and go with **Couldn't load friends** and chat that never arrived: the server kept everyone's calls waiting behind chat. 0.4.7 fixed it, and servers update by themselves.
+
 ### "Update the launcher"
 
 The server needs a newer version: press **Update**. See [Updates](Updates).
