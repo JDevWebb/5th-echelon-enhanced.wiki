@@ -1,6 +1,6 @@
 # Running a Network
 
-A **network** is a group of servers that share friends through a **coordinator**: a small service one person runs for the group. The community network (`play.scbl.jdevwebb.net`) is one; you can run your own for your community, completely independent of it.
+A **network** is a group of servers that share friends through a **coordinator**: a small service one person runs for the group. The community network (`scbl.jdevwebb.net`) is one; you can run your own for your community, completely independent of it.
 
 > **Note:** The community network takes no outside servers: it's run by the project's maintainers only. Run a network of your own instead; it gets everything below.
 

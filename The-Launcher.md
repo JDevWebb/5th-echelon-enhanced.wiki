@@ -102,7 +102,7 @@ When the admins book maintenance for your server, a notice under the launch bar 
 
 The community network's servers are in the server menu on the Play screen. This screen is for the rest:
 
-- **Network:** the network in use (`play.scbl.jdevwebb.net`, the community network, unless you changed it). **Use another network** takes another group's network address, e.g. `play.mygroup.org`; its servers then fill the server menu. **Back to the community network** switches back.
+- **Network:** the network in use (`scbl.jdevwebb.net`, the community network, unless you changed it). **Use another network** takes another group's network address, e.g. `play.mygroup.org`; its servers then fill the server menu. **Back to the community network** switches back.
 - **A server of your own:** a private server for your group, outside the network. Type its name or IP address and press **Connect**. **Recent** keeps your last five, one click each.
 - **On your network:** **Find on my network** looks for a server running on your local network, e.g. at a LAN party.
 

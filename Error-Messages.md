@@ -40,6 +40,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | *names are 1 to 32 characters* | | Shorten it |
 | *names can have letters A-Z, digits, _, - and . only* | | Remove other characters |
 | *that name is reserved* | Names like admin, moderator, server, ubisoft | Choose another |
+| *names can't have admin or 5th Echelon in them* | From 0.4.6, no name may contain admin or 5th Echelon, look-alikes included | Choose another |
 | *That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support.* | A word list found a slur or hate in the name | Choose another, or [ask for a review](Your-Account-and-Identity#think-its-a-mistake) |
 | *Names can't be web addresses. Try another one.* | The name reads as a web address | Choose another |
 | *Your name &lt;name&gt; breaks this network's rules (no slurs or hate). Choose another to play* (banner on the Play screen), or *Choose another first* when you press **Play** | The name breaks the rules: found by the server's check, or the admins asked you to change it | **Rename…**, or **Ask for a review**: [When you're asked to choose another name](Your-Account-and-Identity#when-youre-asked-to-choose-another-name) |

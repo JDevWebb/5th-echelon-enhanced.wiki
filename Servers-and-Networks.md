@@ -12,7 +12,7 @@ Free public servers anyone can play on. It's the launcher's default: you don't n
 
 | | |
 |---|---|
-| **Network address** | `play.scbl.jdevwebb.net` |
+| **Network address** | `scbl.jdevwebb.net` |
 | **Europe** | `eu1.scbl.jdevwebb.net`: Falkenstein, Germany |
 | **North America** | `na1.scbl.jdevwebb.net`: Beauharnois, Canada |
 | **Oceania** | `oceania.scbl.jdevwebb.net`: Sydney, Australia |

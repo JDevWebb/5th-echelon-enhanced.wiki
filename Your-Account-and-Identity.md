@@ -26,6 +26,7 @@ The first time you connect, you choose the name other players see.
 - **Length:** up to 32 characters.
 - **Case:** names are unique whatever their case: "Kiwi" and "kiwi" are one name.
 - **Reserved:** names like admin, moderator, server, support, staff or ubisoft are refused.
+- **No admin or 5th Echelon anywhere in a name** (from 0.4.6), so nobody looks like staff: `xX_Admin_Xx`, `5thEchelon-Team` and look-alikes such as `Adm1n` are refused. A name you already have is kept.
 - **No slurs or hate, and no web addresses** (from 0.4.5). Swearing is fine. A word list checks every new name and every rename, and sees through look-alike letters, digits standing for letters and spacing. A number after a name is just a number: `Kiwi1993` is fine.
 - **One player per name across a network:** within a network (such as the community network), a name belongs to whoever used it first, on any of its servers. On another server of the same network you get the same name, made for you without asking.
 
