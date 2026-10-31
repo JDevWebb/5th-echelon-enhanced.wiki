@@ -54,13 +54,13 @@ Only from the project's [releases](https://github.com/JDevWebb/5th-echelon-enhan
 Both of you: same server. Add each other in the overlay (<kbd>F5</kbd> › Find players › Add friend). Then one hosts a lobby and invites the other (overlay or the game's friend list). See [Friends and Invites](Friends-and-Invites).
 
 ### My friend is on another server. Can we play together?
-On the same server, yes: from 0.4.6 **Join** beside a friend takes you into their party or public match ([Joining a friend](Friends-and-Invites#joining-a-friend)). Not across servers: matches stay on one server. The launcher's Friends card shows where they are, with **Join** to move you to their server. Cross-server play is on the [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md).
+On the same server, yes: from 0.4.6 **Join** beside a friend takes you into their party or public match ([Joining a friend](Friends-and-Invites#joining-a-friend)). Not across servers: matches stay on one server. The Squad tab on the launcher's Play screen shows where they are, with **Join** to move you to their server. Cross-server play is on the [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md).
 
 ### Which server should I choose?
 The launcher picks the one with the lowest ping. Pick the one your friends are on if that matters more.
 
 ### Co-op is locked. Why?
-Co-op and Spies vs Mercs need rank 5. The launcher makes or raises your save to rank 5: press **Raise to rank 5** or **Set up a save** in the Status card. See [Save Games](Save-Games).
+Co-op and Spies vs Mercs need rank 5. The launcher makes or raises your save to rank 5: press **Raise to rank 5** or **Set up a save** in the Status tab. See [Save Games](Save-Games).
 
 ### Can I play co-op with more than two, or Spies vs Mercs with fewer than four?
 Yes: in a lobby, press <kbd>F5</kbd> › **Match** and change **Players needed to start** and **Most players**. Above the mode's own size (8 for Blacklist, 4 for Classic, 2 for co-op), some players' games can crash or freeze: the overlay says so.
@@ -69,13 +69,13 @@ Yes: in a lobby, press <kbd>F5</kbd> › **Match** and change **Players needed t
 Your match goes through the server, because your router couldn't be reached directly. It works the same, with a little more delay. Turning UPnP on in your router usually makes it direct.
 
 ### Why does it say "1 note"?
-A note is amber: worth knowing, never a reason not to play. The Status card says what it is.
+A note is amber: worth knowing, never a reason not to play. The Status tab says what it is.
 
 ### Is there an in-game menu?
 Yes: <kbd>F5</kbd> opens the overlay, for friends, invites, match settings and server status. See [The In-Game Overlay](The-In-Game-Overlay).
 
 ### What's coming next, and can I suggest something?
-On the community network, the launcher's **Roadmap** screen shows what's shipping, what's next and what's later, and **Suggest a feature or improvement** sends your idea to the project's admins. Their answer shows there under **Your suggestions**. See [The Launcher › Roadmap](The-Launcher#roadmap).
+On the community network, the launcher's **Intel › Roadmap** shows what's shipping, what's next and what's later, and **Suggest a feature or improvement** sends your idea to the project's admins. Their answer shows there under **Your suggestions**. See [The Launcher › Intel](The-Launcher#intel).
 
 ## Accounts
 
@@ -98,8 +98,9 @@ Your save (unlocks, campaign) is on your PC, so yes. Your name and friends follo
 
 ### What does the launcher send, and to whom?
 - To the server you play on: what the game needs to sign in and play, and, if you agree, the game's diagnostics while you play and reports after a game.
+- From 0.4.8, to the server you play on, for fair play: one-way hashes of your PC's hardware ids at sign-in, your game's recordings of your matches, its witness reports of players moving too fast, and what its speed and code checks find. See [Launcher Settings › Fair play](Launcher-Settings#fair-play), which also says how to turn recordings and witness reports off.
 - To the network's coordinator: your pings to its servers (only your city is noted).
-- To the community network's coordinator, from the **Roadmap** screen: the suggestions you send, with your name, server and launcher version, signed with your identity.
+- To the community network's coordinator, from **Intel › Roadmap**: the suggestions you send, with your name, server and launcher version, signed with your identity.
 - To GitHub: update checks.
 Before any log leaves your PC, your PC's name, user folder, Windows account name and internet address are removed. See [Reporting a Problem](Reporting-a-Problem).
 

@@ -8,7 +8,7 @@ When you first connect, the launcher:
 1. **brings over your Ubisoft Connect save**, if there is one on the PC (the newest, from any Ubisoft account, also inside a Proton or Wine prefix), and raises it to rank 5 only if it's lower;
 2. **or makes a new rank 5 save**, if you have none anywhere.
 
-It never replaces a save you already have. If your save is below rank 5, the Status card shows **Save below rank 5** with **Raise to rank 5**, which keeps your progress.
+It never replaces a save you already have. If your save is below rank 5, the Status tab shows **Save below rank 5** with **Raise to rank 5**, which keeps your progress.
 
 ## Where your save is
 

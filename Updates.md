@@ -19,7 +19,7 @@ The launcher installs only releases from this project's GitHub releases. It chec
 ## "Update the launcher"
 
 Servers refuse launchers and clients older than they allow (by default, their own release). When that happens:
-- the Status card shows **Update the launcher**, with **Update**;
+- the Status tab shows **Update the launcher**, with **Update**;
 - the message says which version the server needs.
 
 Press **Update**. If it says *"… is the latest: the server needs one that hasn't been published. Try again later."*, the server needs a release that isn't published yet: try again later, or pick another server in the meantime.

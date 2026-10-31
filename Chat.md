@@ -33,7 +33,7 @@ Right-click the name:
 
 Type **@name** to mention someone: it's highlighted for them, and counts for **Only mentions**.
 
-To invite someone into your match, use **Online now** on the launcher's Friends card, or the overlay's **Find players**.
+To invite someone into your match, use **Online now** in the Squad tab on the launcher's Play screen, or the overlay's **Find players**.
 
 ## The rules
 

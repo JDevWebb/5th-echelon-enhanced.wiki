@@ -2,9 +2,9 @@
 
 What the launcher, the overlay and the game say, and what to do. Use your browser's find (<kbd>Ctrl</kbd>+<kbd>F</kbd>) with a few words of your message. Parts in *&lt;angle brackets&gt;* change: a server's name, a version, a number.
 
-For the red and amber items in the Status card, see [Status Checks](Status-Checks).
+For the red and amber items in the Status tab, see [Status Checks](Status-Checks).
 
-**Jump to:** [Connecting](#connecting-and-switching-servers) · [Accounts and names](#accounts-and-names) · [The client and the game folder](#the-client-and-the-game-folder) · [Starting the game](#starting-the-game) · [In the game](#in-the-game) · [Updates](#updates) · [Reports](#reports) · [Suggestions](#suggestions) · [Rate limits](#rate-limits)
+**Jump to:** [Connecting](#connecting-and-switching-servers) · [Accounts and names](#accounts-and-names) · [The client and the game folder](#the-client-and-the-game-folder) · [Starting the game](#starting-the-game) · [In the game](#in-the-game) · [Updates](#updates) · [Reports](#reports) · [Suggestions](#suggestions) · [Rate limits](#rate-limits) · [When sign-ins are tried again](#when-sign-ins-are-tried-again)
 
 ## Connecting and switching servers
 
@@ -57,6 +57,10 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 
 *This account is banned on this server for good: &lt;reason&gt;*, or *for &lt;n&gt; more days*. Only that server's admins can lift it; ask them, or choose another server.
 
+From 0.4.8 a ban holds for the PC too: *This PC is banned with another account: &lt;reason&gt;* means a player banned on this network played from this PC, and every account on it is banned for as long as that ban runs. See [Launcher Settings › Fair play](Launcher-Settings#fair-play).
+
+The launcher doesn't try a banned account again for 30 minutes.
+
 ## The client and the game folder
 
 | Message | Cause | What to do |
@@ -95,6 +99,8 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 | **Couldn't sign in to the server**: *Your account or password was refused.* | Quit, then **Fix everything** in the launcher |
 | **Signed out by the server**: *Signing in again didn't work.* | Quit, then **Fix everything** in the launcher |
 | **Lost the 5th Echelon server**: *Reconnecting now. Invites are paused until it's back.* | Wait: usually a server restart. If it lasts, check the server in the launcher |
+| **The server refused this game**: *This server needs 5th Echelon &lt;x&gt; or newer, and this is version &lt;y&gt;. Start the game with Play in the 5th Echelon launcher to update it: started from Steam or Ubisoft Connect, the game keeps its old add-on.* | Quit the game and press **Play** in the launcher once: that updates the game's add-on. The game doesn't try again until it's restarted |
+| **The server refused this game**: *Your 5th Echelon launcher is up to date, but this game was started without it (from Steam or Ubisoft Connect), so its add-on is the old one …* | The same: close the game and press **Play** in the launcher once. To keep starting from Steam, turn on **Start the game through Steam** in [Settings › Game](Launcher-Settings#game) |
 | *Couldn't invite &lt;name&gt;. Host or join a match first, then try again.* | Get into a lobby or match first |
 | *Couldn't search right now.* | Try again shortly |
 | *Couldn't sign in. If this lasts, open the 5th Echelon launcher and check that the server shows as online.* (after **Sign in again**) | Check the server in the launcher |
@@ -109,7 +115,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 
 | Message | What to do |
 |---|---|
-| *This server needs 5th Echelon &lt;x&gt; or newer, and this is version &lt;y&gt;.* | Press **Update** in the Status card |
+| *This server needs 5th Echelon &lt;x&gt; or newer, and this is version &lt;y&gt;. Update the launcher (it updates itself when it starts, or download the latest release).* | Press **Update** in the Status tab. The launcher doesn't sign in to that server again until it's updated |
 | *No newer launcher yet* / *&lt;v&gt; is the latest: the server needs one that hasn't been published. Try again later.* | Wait for the release, or use another server meanwhile |
 | *This is a development build: it doesn't update itself.* | Download the [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest) |
 | *GitHub didn't answer in time, or the download stalled* | Try again, or download the release yourself |
@@ -130,7 +136,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 
 | Message | What to do |
 |---|---|
-| *Connect to a server first: suggestions are signed with the identity the launcher makes then.* | Press **Connect** on a server, then come back to **Roadmap** |
+| *Connect to a server first: suggestions are signed with the identity the launcher makes then.* | Press **Connect** on a server, then come back to **Intel › Roadmap** |
 | *Give it a title of at least 3 characters.* / *Keep the title to one line of 80 characters.* | Change the title |
 | *The project's server didn't answer in time.* / *The project's server didn't answer. Check your connection and try again.* | **Try again** later |
 
@@ -148,3 +154,17 @@ Servers limit how often some things can be done, to keep them fair and safe. All
 | *Too many invitations; try again in a minute* | A minute |
 | *Too many searches; try again in a minute* | A minute |
 | *You've sent 3 suggestions today; try again tomorrow.* / *Too many suggestions from this address today; try again tomorrow.* | Until tomorrow |
+
+## When sign-ins are tried again
+
+From 0.4.8 the launcher and the game try a sign-in again only when that can help, so neither keeps asking a server that has already said no:
+
+| What went wrong | Tried again |
+|---|---|
+| The server can't be reached (no connection, a timeout, a restart) | After a growing wait: 5 seconds, then 15, 30, a minute, 2 minutes, then every 5 minutes, until it answers |
+| Wrong name or password | 3 tries, then not for 30 minutes. A changed password is tried at once |
+| The launcher or the game is outdated, or a build the network doesn't take | Not on that server until it's updated (the launcher restarts to update; the game once it's started again with **Play**) |
+| A ban (launcher) | Not for 30 minutes |
+| The server is busy (launcher) | Not for a minute |
+
+The launcher says why it's waiting.

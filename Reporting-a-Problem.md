@@ -2,6 +2,8 @@
 
 The fastest way to get a problem fixed is to **send a report from the launcher right after it happens**, then open an issue that says roughly when you sent it.
 
+A problem with another player (cheating, griefing, their name)? Use **Report** in the overlay's Match tab instead: [Report a player](The-In-Game-Overlay#report-a-player).
+
 ## 1. Send a report from the launcher
 
 **Settings › Feedback › Send feedback.** It goes to the admins of the server you play on, who see it next to what the server saw at that moment, with your logs if you agree.
@@ -47,7 +49,7 @@ The report can include:
 | `bl-tracing.log` | The client's log of your last game |
 | `bl-tracing.prev.log` | The game before that |
 | `launcher.log` | The launcher's log |
-| `checklist.txt` | The Status card's checks |
+| `checklist.txt` | The Status tab's checks |
 | `server-summary.json` | Which server, version and settings |
 | `bl-dataversion.txt` | Only if you turned it on in Settings › Advanced |
 
@@ -67,7 +69,7 @@ Only the admins of the server you send it to can read it.
 | **Game or launcher problem** | The launcher, the overlay (<kbd>F5</kbd>), saves, stats, crashes: anything on your PC |
 | **Can't join, host or stay connected** | Joins that fail, invites that never arrive, being dropped from a match |
 | **Running your own server** | The installer, Docker, a reverse proxy, the coordinator or its admin UI |
-| **Idea or improvement** | Something new, or better. On the community network you can also send it from the launcher: **Roadmap › Suggest a feature or improvement** |
+| **Idea or improvement** | Something new, or better. On the community network you can also send it from the launcher: **Intel › Roadmap › Suggest a feature or improvement** |
 | **Game research** | What you've worked out about the game's protocols or data |
 
 **Include:**

@@ -31,7 +31,7 @@ If Windows SmartScreen shows *"Windows protected your PC"* when you run `launche
 
 ## If your antivirus quarantined it
 
-You'll notice: `launcher.exe` vanishes, the Status card says **Install 5th Echelon** or **Reinstall 5th Echelon** again after you'd installed it, or the game won't start at all (Windows error `0xC0000135`).
+You'll notice: `launcher.exe` vanishes, the Status tab says **Install 5th Echelon** or **Reinstall 5th Echelon** again after you'd installed it, or the game won't start at all (Windows error `0xC0000135`).
 
 1. **Restore it:** Windows Security › Virus & threat protection › **Protection history**. Open the detection, then **Actions** › **Restore** (or **Allow on device**).
 2. **Exclude just these two folders**, so it isn't removed again:

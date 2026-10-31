@@ -1,14 +1,14 @@
 # Status Checks
 
-The **Status** card on the Play screen is the launcher's checklist. It runs when the launcher starts, every 30 seconds, and when you press **Check again**.
+The **Status** tab on the Play screen (the Status card in the classic interface) is the launcher's checklist. It runs when the launcher starts, every 30 seconds, and when you press **Check again**.
 
 <p align="center"><img src="images/status-problem.png" width="720" alt="The Status card with an amber note, Unencrypted connection, and a red problem, No save game yet, with its Set up a save button"></p>
 
 - **Green:** fine.
 - **Amber (a note):** worth knowing, never stops you playing.
-- **Red (a problem):** the game may not connect until it's fixed. Play still works.
+- **Red (a problem):** the game may not connect until it's fixed. The Play button then offers the fix; to play anyway, use the arrow beside it.
 
-When something's red, the card shows only the problems, each with its own button. **Fix everything** runs the whole setup again on the current server, which fixes most things in one go. **All checks** shows the full list.
+When something's red, the tab shows only the problems, each with its own button. **Fix everything** runs the whole setup again on the current server, which fixes most things in one go. **All checks** shows the full list.
 
 > **Tip:** Close the game before fixing anything: the client can't be replaced, and some tests can't run, while it's open.
 
@@ -85,6 +85,6 @@ These read the log your last game wrote (`bl-tracing.log`).
 ## Still stuck?
 
 1. Press **Fix everything**, then **Check again**.
-2. Run the **Connection test** (link under the Status card).
+2. Run the **Connection test** (the link in the Status tab).
 3. Look up the message on [Error Messages](Error-Messages), or the symptom on [Troubleshooting](Troubleshooting).
 4. Send a report from the launcher: **Settings › Feedback › Send feedback** ([Reporting a Problem](Reporting-a-Problem)).

@@ -2,9 +2,9 @@
 
 Find your problem below. In nearly every case, start with these three:
 
-1. **Look at the Status card** on the launcher's Play screen and press the button under anything red. ([Status Checks](Status-Checks))
+1. **Look at the Status tab** on the launcher's Play screen and press the button under anything red. ([Status Checks](Status-Checks))
 2. **Press Fix everything**, with the game closed.
-3. **Run the connection test:** **Connection test** under the Status card. ([how to read it](Playing-Over-the-Internet#the-connection-test))
+3. **Run the connection test:** **Connection test** in the Status tab. ([how to read it](Playing-Over-the-Internet#the-connection-test))
 
 If it's still wrong, [send a report from the launcher](Reporting-a-Problem) right after it happens: the server's admins see your logs next to what the server saw.
 
@@ -74,7 +74,7 @@ All of them: [Error Messages](Error-Messages).
 ### "The Splinter Cell Blacklist service is not available"
 
 The game isn't using the 5th Echelon client. Check:
-- the Status card says **5th Echelon installed** (if not, press **Install** or **Fix everything**);
+- the Status tab says **5th Echelon installed** (if not, press **Install** or **Fix everything**);
 - **Settings › Game** shows the copy you actually play, if you have more than one;
 - your antivirus didn't remove the DLL ([Antivirus Warnings](Antivirus-Warnings)).
 
@@ -101,6 +101,10 @@ An update brought new game options: choose them in the **New game options** wind
 | *The server address is too long for the game* | Use the server's IP address, or a name of at most 27 characters |
 | *Original library not found* / *uplay_r1_loader.orig.dll is invalid* | The game's original DLL is missing or wrong. Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
 | *Config couldn't be loaded* | `uplay.toml` in the game folder is damaged. Press **Fix everything**; the launcher keeps a damaged file as `uplay.toml.broken` and writes a new one |
+
+### The game closes at once with 0xC0000142
+
+Before 0.4.8, the game could close as it started when Windows couldn't read the version information of Ubisoft's `uplay_r1_loader.orig.dll`. 0.4.8 notes it in the log and starts. Update the launcher and press **Play** once.
 
 ### F5 does nothing in the game
 
@@ -136,6 +140,10 @@ On a busy server running 0.4.6, it could also come and go with **Couldn't load f
 
 The server needs a newer version: press **Update**. See [Updates](Updates).
 
+### The overlay says "The server refused this game"
+
+The game's add-on is older than the server takes, usually because the game was started from Steam or Ubisoft Connect, which keep the old add-on. Quit the game and press **Play** in the launcher once: that updates it. To keep starting from Steam, turn on **Start the game through Steam** in [Settings › Game](Launcher-Settings#game). The game doesn't sign in again until it's restarted; see [When sign-ins are tried again](Error-Messages#when-sign-ins-are-tried-again).
+
 ### "Account refused", "Banned on this server" or "Couldn't check the account"
 
 - **Account refused:** press **Connect** (or **Fix everything**); your identity signs you in again.
@@ -150,7 +158,7 @@ The server needs a newer version: press **Update**. See [Updates](Updates).
 
 Go through these in order:
 
-1. **Same server?** You must be on the same server. Check the server card on both PCs. A friend on another server shows in your Friends card with **Join**.
+1. **Same server?** You must be on the same server. Check the server card on both PCs. A friend on another server shows in the Squad tab on the launcher's Play screen, with **Join**.
 2. **Same game data?** If the join fails with *"a different version of the game"* or *"data version mismatch"*, one of you has a mod or a changed game file. See [below](#different-version-of-the-game).
 3. **Same launcher version?** Both press **Check for updates** in Settings › About.
 4. **Is the host reachable?** On the **host's** PC, close the game and run the connection test. Look at **How players reach this PC**:
@@ -169,7 +177,7 @@ The server isn't hearing from your game, so matches with other players won't con
 
 ### "Different version of the game"
 
-Players whose game **data** differs can't join each other. It's almost always a mod: a loose `PEC.ini` in `src\SYSTEM` (the balaclava mod, say), or another changed file. The Status card says **Your game data is modified** when it spots it.
+Players whose game **data** differs can't join each other. It's almost always a mod: a loose `PEC.ini` in `src\SYSTEM` (the balaclava mod, say), or another changed file. The Status tab says **Your game data is modified** when it spots it.
 
 - Steam and Ubisoft Connect copies, in any language, have the same data and play together.
 - Players who all have the same mod play together fine.
@@ -189,6 +197,8 @@ Players whose game **data** differs can't join each other. It's almost always a 
 Before 0.4.6, a search could be handed a match that was already being played. The host's game doesn't let anyone in mid-match, and the searching game waited on it for good. One match under way could block everyone searching its mode until it ended. With your server on 0.4.6, a match a join was just turned away from is left out of searches for a while, so a search finds an open match, or finds nothing and hosts a lobby the next player joins.
 
 On an older server: close the game, then host a match yourself from the menu.
+
+From 0.4.8 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Choosing your match](The-Launcher#choosing-your-match).
 
 ### I want more (or fewer) players in a lobby
 
@@ -231,6 +241,12 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 - **Wi-Fi?** A cable helps.
 - Remember that matches run between the players: the host's connection matters most. Let the player with the best connection host.
 
+### Rubberbanding, hits not landing, or joins timing out in long sessions (0.4.6 and 0.4.7)
+
+On 0.4.6 and 0.4.7, after the game had been running for a long time, a crash fix lost track of which of the game's packets had arrived: you jumped back for the other players, hits went late or not at all, hosts waited on joins that had come through, and the game's log grew huge, which made the game stutter too. 0.4.8 fixes it: update the launcher and press **Play**.
+
+Still on 0.4.6 or 0.4.7? Until you can update, add `DisableCrashFixes = true` to `uplay.toml` in the game folder, near the top (above the first line in square brackets), with the game closed. It also turns off that release's other crash fixes, so take it out once you've updated.
+
 ### Dropped from a match
 
 - *Lost the 5th Echelon server* during play is usually a server restarting for an update; it reconnects by itself. The launcher's notice under the launch bar says when your server updates, or goes down for maintenance, and the overlay warns 10 minutes before maintenance.
@@ -242,7 +258,7 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 
 ### Co-op or Spies vs Mercs is locked
 
-They need **rank 5**. Press **Raise to rank 5** (or **Set up a save**) in the Status card, or **Settings › Save game › New rank 5 save…**. See [Save Games](Save-Games).
+They need **rank 5**. Press **Raise to rank 5** (or **Set up a save**) in the Status tab, or **Settings › Save game › New rank 5 save…**. See [Save Games](Save-Games).
 
 ### My Ubisoft Connect progress didn't come over
 

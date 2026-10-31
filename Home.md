@@ -6,7 +6,7 @@
 
 **Community servers for *Tom Clancy's Splinter Cell: Blacklist*, and a launcher that sets the game up for you.** Co-op and Spies vs Mercs, years after the official servers went dark.
 
-This wiki is the help desk: how to get playing, what every screen and setting does, and what to do when something goes wrong. It describes **version 0.4.7**.
+This wiki is the help desk: how to get playing, what every screen and setting does, and what to do when something goes wrong. It describes **version 0.4.8**.
 
 <p align="center">
   <img src="images/play-ready.png" width="720" alt="The launcher's Play screen: the server card, Ready to play, the Play button, and the Status, Friends and Server news cards">
@@ -29,17 +29,17 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 ## For players
 
 - **[Getting Started](Getting-Started)**: what you need, and the first run step by step.
-- **[The Launcher](The-Launcher)**: a tour of the Play, Servers, News, Roadmap and Host screens, and what's new after an update.
-- **[Launcher Settings](Launcher-Settings)**: every section and option.
+- **[The Launcher](The-Launcher)**: a tour of the Play, Friends, Servers, Intel, Chat and Support screens, choosing your match, and what's new after an update.
+- **[Launcher Settings](Launcher-Settings)**: every section and option, and what fair play checks.
 - **[Status Checks](Status-Checks)**: every check the launcher runs, what it means and how to fix it.
-- **[The In-Game Overlay](The-In-Game-Overlay)**: <kbd>F5</kbd> in the game, for friends, invites, match settings and server status.
-- **[Friends and Invites](Friends-and-Invites)**: friend requests, blocking, invites, and friends on other servers.
+- **[The In-Game Overlay](The-In-Game-Overlay)**: <kbd>F5</kbd> in the game, for friends, invites, match settings, reporting a player and server status.
+- **[Friends and Invites](Friends-and-Invites)**: the Friends page, friend requests, blocking, invites, and friends on other servers.
 - **[Your Account and Identity](Your-Account-and-Identity)**: names, the identity that signs you in, moving to a new PC.
 - **[Servers and Networks](Servers-and-Networks)**: the community network, switching servers, your own server, LAN parties.
 - **[Playing Over the Internet](Playing-Over-the-Internet)**: how others reach you without a VPN, the relay, and the connection test.
 - **[Save Games](Save-Games)**: rank 5, importing from Ubisoft Connect, backups.
 - **[Updates](Updates)**: how the launcher keeps itself, the client and the servers on one version.
-- **[Linux and Steam Deck](Linux-and-Steam-Deck)**: Proton, Wine and the many-core fix.
+- **[Linux and Steam Deck](Linux-and-Steam-Deck)**: Proton, Wine, the new and classic interfaces, and the many-core fix.
 - **[Coming from 5th Echelon](Coming-from-5th-Echelon)**: switching from the original launcher.
 
 ## When something goes wrong
@@ -48,13 +48,13 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 - **[Error Messages](Error-Messages)**: the launcher's, the overlay's and the game's messages, and what each means.
 - **[Antivirus Warnings](Antivirus-Warnings)**: why Defender may flag the files, and how to check and restore them.
 - **[Reporting a Problem](Reporting-a-Problem)**: sending feedback from the launcher, logs, and opening an issue.
-- **[Files and Folders](Files-and-Folders)**: where everything lives, and how to undo the install.
+- **[Files and Folders](Files-and-Folders)**: where everything lives, match recordings, and how to undo the install.
 - **[FAQ](FAQ)**: short answers to common questions.
 
 ## For server operators
 
 - **[Hosting a Server](Hosting-a-Server)**: from the launcher on Windows, on its own, on Linux with one script, or in Docker.
-- **[Running a Network](Running-a-Network)**: a coordinator for several servers: shared friends, one name per player, a server directory, automatic updates and the admin UI.
+- **[Running a Network](Running-a-Network)**: a coordinator for several servers: shared friends, one name per player, a server directory, automatic updates, the admin UI and match replays.
 - **[Server Troubleshooting](Server-Troubleshooting)**: installer messages, ports, DNS and certificates.
 
 ## The project
@@ -63,7 +63,7 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 
 - **Downloads:** [latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest)
 - **Bugs and ideas:** [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose)
-- **What's next:** the launcher's **Roadmap** screen on the community network, where you can also suggest a feature, or the [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md) in the repository
+- **What's next:** the launcher's **Intel › Roadmap** on the community network, where you can also suggest a feature, or the [roadmap](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/roadmap.md) in the repository
 - **Contributing:** [CONTRIBUTING.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/CONTRIBUTING.md)
 - **Security problems:** report privately, as [SECURITY.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/SECURITY.md) describes, never in a public issue
 - **Other players:** [Spy vs Merc Community](https://discord.com/invite/YgccjKPUNm), [Splinter Cell Community Hub](https://discord.com/invite/ubX9D9v), [/r/SplinterCell](https://discord.gg/ywdszwF), [SCBL Multiplayer](https://discord.gg/uJH5Sv5Zw3)

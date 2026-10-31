@@ -10,12 +10,22 @@ Blacklist runs under Proton (Steam) or Wine (Lutris, Heroic…), and 5th Echelon
    ```sh
    chmod +x launcher-linux-x86_64 && ./launcher-linux-x86_64
    ```
-   On a Steam Deck, do this in **Desktop Mode** (Steam button › Power › Switch to Desktop).
-2. **Never started the game on this PC? Start it once from Steam, then quit.** Proton creates the game's Wine files only on the first start, and your save goes in there. Until then the Status card says **Start the game once first**.
+   On a Steam Deck, do this in **Desktop Mode** (Steam button › Power › Switch to Desktop). On its first start it fetches the launcher's new interface from the same release, and opens it from the next start ([below](#the-new-and-the-classic-interface)). To skip the wait, download `launcher-tauri-linux-x86_64` too and put it beside it.
+2. **Never started the game on this PC? Start it once from Steam, then quit.** Proton creates the game's Wine files only on the first start, and your save goes in there. Until then the Status tab says **Start the game once first**.
 3. **Choose a server and press Connect**, as on Windows ([Getting Started](Getting-Started)).
 4. **Press Play.** Steam games start through Steam, with Proton. Other installs start with `wine` in their own prefix, or from the app you installed them with.
 
 **On a Steam Deck** you need Desktop Mode only for the setup. The client is installed in the game's own folder, so afterwards just play from your library in **Game Mode**.
+
+### The new and the classic interface
+
+From 0.4.8 the launcher has a new look ([The Launcher](The-Launcher)). On Linux, `launcher-linux-x86_64` is the program you start, and it opens the new interface where it can:
+
+- **The new interface** is a second file beside it, `launcher-tauri` (`launcher-tauri-linux-x86_64` in the release). On its first start the launcher fetches it from its own release in the background, checked against the release's signed checksums as updates are, and opens it from the next start. It needs **WebKitGTK 4.1**, which SteamOS and most current desktops have.
+- **The classic interface** (the launcher as before 0.4.8) opens instead in **Game Mode** on the Steam Deck (gamescope), where WebKitGTK 4.1 is missing, if the new one fails as it starts, or if you choose it.
+- **Switching:** **Settings › Display › Use the classic interface** in the new one; **Settings › Display › Use the new interface (from the next start)** in the classic one.
+
+Both use the same settings, accounts and identity.
 
 ### Where it looks for the game
 
@@ -25,7 +35,7 @@ Blacklist runs under Proton (Steam) or Wine (Lutris, Heroic…), and 5th Echelon
 
 ## CPUs with more than 16 threads
 
-Under Wine, the game can **freeze at start** on a CPU with more than 16 threads, with or without 5th Echelon. The fix is a Steam launch option. The launcher's Status card (**Set the game's Steam launch options**) and **Settings › Game** show it, with a **Copy** button.
+Under Wine, the game can **freeze at start** on a CPU with more than 16 threads, with or without 5th Echelon. The fix is a Steam launch option. The launcher's Status tab (**Set the game's Steam launch options**) and **Settings › Game** show it, with a **Copy** button.
 
 In Steam: right-click Splinter Cell: Blacklist › **Properties** › **Launch options**, and paste:
 
@@ -70,4 +80,5 @@ Saved passwords stay readable in `uplay.toml` on Linux (Wine prefixes can't shar
 | The game freezes at the start | [CPUs with more than 16 threads](#cpus-with-more-than-16-threads) |
 | **Start the game once first** won't go away | Start the game from Steam and quit it from its main menu, then **Check again**. Check the launcher found the right Steam library |
 | **"Couldn't start the game: couldn't run wine"** | The copy isn't from Steam, and `wine` isn't installed: start the game from the app you installed it with (Lutris, Heroic) |
-| The launcher won't open its window | It needs working graphics (OpenGL). In a virtual machine, turn on 3D acceleration or install its graphics driver |
+| The launcher won't open its window | The classic interface needs working graphics (OpenGL). In a virtual machine, turn on 3D acceleration or install its graphics driver |
+| The new interface never opens, only the classic one | It needs WebKitGTK 4.1: install it from your distribution (on Debian and Ubuntu, `libwebkit2gtk-4.1-0`). Check `launcher-tauri` is beside `launcher-linux-x86_64`, and that **Use the new interface** is on in Settings › Display. In Game Mode the classic one is always used |

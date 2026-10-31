@@ -30,7 +30,7 @@ Quit the game before switching.
 
 ### Which server should I pick?
 
-The one with the lowest ping, unless your friends are on another: you need to be on the **same server** to play together. A friend's server shows in the launcher's Friends card with **Join**.
+The one with the lowest ping, unless your friends are on another: you need to be on the **same server** to play together. A friend's server shows in the Squad tab on the launcher's Play screen, with **Join**.
 
 ## A server of your own, or another group's
 

@@ -75,13 +75,13 @@ The first time, the launcher asks whether the game may send the server a short d
 
 <p align="center"><img src="images/play-ready.png" width="720" alt="The Play screen: Ready to play, 1 note, and the Play button"></p>
 
-When the line next to **Play** says **Ready to play**, press **Play**. A note (amber) never stops you; a problem (red) is explained in the **Status** card with a button that fixes it. See [Status Checks](Status-Checks).
+When **Play** says **Ready to play** under its name, press it. A note (amber) never stops you; a problem (red) is explained in the **Status** tab with a button that fixes it, and the Play button offers the fix too. See [Status Checks](Status-Checks).
 
 ## 8. In the game
 
 - Go online from the game's menus as usual: **Find Teammate** and **Quick Match** for matchmaking, or a lobby for friends.
-- Press <kbd>F5</kbd> (<kbd>Fn</kbd>+<kbd>F5</kbd> on most laptops) for the [overlay](The-In-Game-Overlay): add friends, see who's online, answer invites, and set the lobby's player limits.
-- To play with a friend, add each other as friends in the overlay (**Find players**, then **Add friend**), then invite them from the overlay or the game's friend list. See [Friends and Invites](Friends-and-Invites).
+- Press <kbd>F5</kbd> (<kbd>Fn</kbd>+<kbd>F5</kbd> on most laptops) for the [overlay](The-In-Game-Overlay): add friends, see who's online, answer invites, set the lobby's player limits, choose your match and report a player.
+- To play with a friend, add each other as friends in the overlay or the launcher's **Friends** screen (**Find players**, then **Add friend**), then invite them from the overlay or the game's friend list. See [Friends and Invites](Friends-and-Invites).
 
 ## Next
 

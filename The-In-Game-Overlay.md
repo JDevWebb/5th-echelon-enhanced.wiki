@@ -18,9 +18,11 @@ Six tabs: **Friends**, **Find players**, **Chat** (on the community network), **
 
 - **Want to be your friend:** friend requests for you, with **Accept**, **Decline** and **Block**.
 - **Your friends:** with what they're doing ("Online, in the menus", "Spies vs Mercs · in a match with …", "Offline"), and **Invite** (when they're online), **Join** (when they're in a party or public match you can join: [Joining a friend](Friends-and-Invites#joining-a-friend)), **Remove** and **Block**.
-- **On other servers:** friends playing on another server of your network. To play together, one of you joins the other's server: the launcher's Friends card has a **Join** button for it.
+- **On other servers:** friends playing on another server of your network. To play together, one of you joins the other's server: the Squad tab on the launcher's Play screen has a **Join** button for it.
 - **Waiting for an answer:** requests you sent, with **Cancel**.
 - **Blocked:** who you've blocked, with **Unblock**.
+
+From 0.4.8, **Remove** and **Block** ask first, saying what they do.
 
 The note at the top says who can invite you on this server: everyone, or only friends (the server decides; community servers are friends-only).
 
@@ -49,6 +51,18 @@ Change the lobby you're in, before the match starts:
 Above the mode's own size (2 for co-op, 4 for Classic, 6 for Frontline, 8 for Blacklist, Team Deathmatch and Capture), it says in amber *More than &lt;n&gt; players can crash or freeze the game for some players in this mode*. It's still allowed: plenty of big lobbies play fine, but most of the crashes and freezes in reports come from them. A Spies vs Mercs map has 5 starting spots a team, so a sixth player on a team starts elsewhere. (From 0.4.6, on a 0.4.6 server.)
 
 For example, co-op with more than two players, or Spies vs Mercs with fewer than four. Outside a lobby it says *Host or join a lobby to change these.*
+
+#### Choose your match
+
+From 0.4.8, on a 0.4.8 server, in or out of a lobby:
+- **Start a new match** with **New match**: quick match then skips every open match and you host your own. **Cancel** takes it back.
+- Below it, the open public matches on your server, each with **Join**. One marked *Under way* can be joined once it's over; *Full* has no seat left.
+
+The launcher has the same beside Play: [The Launcher › Choosing your match](The-Launcher#choosing-your-match).
+
+#### Report a player
+
+From 0.4.8, on a 0.4.8 server: who's in your match, and who was in your matches of the last 30 minutes, each with **Report**. Choose why (**Cheating**, **Griefing**, **Their name** or **Something else**), say what happened if you like, and **Send report**. The admins get it with the match and the server's log of it. Reports are for the admins only: the player isn't told who reported them. A player you've reported shows *Reported: the admins have it*.
 
 ### Server
 
@@ -123,6 +137,6 @@ A banner at the top centre means the game isn't connected to 5th Echelon properl
 | **Couldn't sign in to the server**: *Your account or password was refused.* | Quit the game, open the launcher, and press **Fix everything** |
 | **Signed out by the server**: *Signing in again didn't work.* | Same: quit, then **Fix everything** in the launcher |
 | **Lost the 5th Echelon server**: *Reconnecting now. Invites are paused until it's back.* | Wait a minute: it reconnects by itself (servers restart briefly when they update). If it lasts, check the server is online in the launcher, and switch servers if it isn't |
-| **The server refused this game**: *This server needs 5th Echelon &lt;version&gt; or newer … Start the game from the launcher to update it.* | Quit and start the game from the launcher, which updates it. A game always started from Steam or Ubisoft Connect is never updated |
+| **The server refused this game**: *This server needs 5th Echelon &lt;version&gt; or newer … Start the game with Play in the 5th Echelon launcher to update it* | Quit and press **Play** in the launcher once, which updates the game's add-on. Started from Steam or Ubisoft Connect, the game keeps its old add-on. With a current launcher running, it says so: *this game was started without it*. To keep starting from Steam, turn on **Start the game through Steam** in [Settings › Game](Launcher-Settings#game). The game doesn't try to sign in again until it's restarted |
 | **Waiting to sign in again**: *The server had too many sign-ins from this game* | Wait a few minutes: it tries again by itself |
 | **The game was started offline**: *It was started with -offline …* | Remove `-offline` from the game's launch options in Steam (the game's Properties › General), and start the game again |

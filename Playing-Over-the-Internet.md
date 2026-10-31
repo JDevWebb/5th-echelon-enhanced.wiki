@@ -32,7 +32,7 @@ All three need the server's NAT helper to hear from your game. If it doesn't, or
 
 <p align="center"><img src="images/settings-network-test.png" width="720" alt="The connection test with every step passing; How players reach this PC: Direct, reachable without any router set-up"></p>
 
-**Settings › Network › Run the test** (or **Connection test** under the Status card). **Close the game first**: it holds ports the test needs.
+**Settings › Network › Run the test** (or **Connection test** in the Status tab). **Close the game first**: it holds ports the test needs.
 
 | Step | Passing | If it fails |
 |---|---|---|
@@ -59,7 +59,7 @@ And **Internet play helper** can say *"the router changes ports per destination,
 | The VPN | What happens | What to do |
 |---|---|---|
 | **Radmin VPN, Hamachi, ZeroTier, Tailscale** and other "virtual LAN" VPNs | They can stay installed. Each time the game starts, it uses the adapter that actually reaches the server, so other players aren't given your VPN address | Nothing. You don't need them for 5th Echelon |
-| **A VPN that sends all your traffic through it** (NordVPN, Proton VPN, Mullvad, ExpressVPN, Surfshark…) | It works, but adds delay, and your matches go through the server's relay. The Status card notes **Playing through &lt;VPN&gt;** | Turn it off while you play if you can, then **Check again** |
+| **A VPN that sends all your traffic through it** (NordVPN, Proton VPN, Mullvad, ExpressVPN, Surfshark…) | It works, but adds delay, and your matches go through the server's relay. The Status tab notes **Playing through &lt;VPN&gt;** | Turn it off while you play if you can, then **Check again** |
 | **Your group's own server inside a VPN** (a Radmin network address, say) | The game plays over the VPN's adapter, since that's what reaches the server | Turn the VPN on before starting the game. To be sure, pin its adapter in **Settings › Network › Network adapter** and tick **Don't start the game without this adapter** |
 
 ## Ports

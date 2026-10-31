@@ -26,10 +26,11 @@ If another program set up your game (a community's own app, say, through `uplay.
 
 | Option | What it does | Default |
 |---|---|---|
-| **Renderer** | **DirectX 11 (recommended)** or **DirectX 9**. Only shown when both versions of the game are installed | DirectX 11 |
+| **Renderer** | **DirectX 11 (recommended)** or **DirectX 9**. Only shown when both versions of the game are installed. From 0.4.8 it says which the game last ran with, *The game last ran with DirectX 11*, and in amber why when that isn't the one picked here: Steam started it and chose itself, or it was started from somewhere else (a shortcut, Ubisoft Connect). Start it with **Play** for the Renderer to hold | DirectX 11 |
 | **In-game overlay, opened with** | The [overlay](The-In-Game-Overlay) for friends, invites and match settings, and the key that opens it: F1 to F12, Insert, Home, End, Page Up or Down, Pause, Scroll Lock or <kbd>`</kbd>. A function key on most laptops needs <kbd>Fn</kbd> | On, F5 |
 | **Join invites automatically** | Accept invites as soon as they arrive, without pressing anything | Off |
 | **Start the game through Steam (for Steam Input and controllers)** | Windows, Steam copies only. Steam applies Steam Input (controller layouts, Xbox 360 pads and the rest) only to games it starts: with this on, **Play** asks Steam to start the game. Steam then picks DirectX 9 or 11 (its Play menu or launch options), and the launcher can't tell from the game's exit whether it crashed. If Steam can't be started, the launcher starts the game itself and says so | Off |
+| **Start without Ubisoft Connect** | Windows, from 0.4.8. The game starts without opening Ubisoft Connect. Saves and achievements work as before, and so does everything 5th Echelon does; what you lose is Ubisoft's own overlay. Offered only once the game has started through Ubisoft Connect and signed in to a server on this PC (until then this says so). Under Wine and Proton the game always starts without it | Off |
 | **Remove negative mouse acceleration** | The game caps how far the view turns in one frame, so fast flicks turn less than slow ones. This widens that cap far past any real movement, so aiming is 1:1, while a bad input spike still can't flip the camera. Greyed out while Fusion Fix's own `DisableNegativeMouseAcceleration` is on (set that to 0 in `SplinterCellBlacklist.FusionFix.ini` to use this one; it keeps the spike limit, which matters under Proton) | Recommended on (you choose, see below) |
 | **Brighten the picture** | The game caps its brightness low, which looks dark (under Proton especially). This lifts the cap and sets a brighter picture by editing `Blacklist.ini` while the game is closed; **Brightness** sets how bright (0.60 to 1.00). Turning it off puts the original values back. Locked while the game runs | Off |
 | **Disable automatic climbing (Active Sprint)** | Sam stops climbing and vaulting over edges by himself when you sprint into them: climbing is only ever manual. Takes effect the next time the game starts; locked while it runs | Off |
@@ -146,16 +147,39 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
 
+**Interface** (Linux and Steam Deck): **Use the classic interface** switches to the launcher as it was before 0.4.8, from then on. In the classic one, **Use the new interface (from the next start)** switches back. See [Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface).
+
 ## Feedback
 
 <p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, and Report a problem with Send feedback"></p>
 
 - **While you play: Send the game's diagnostics to the server.** The game sends the server its warnings, errors and network events, and what it's doing (a few lines a minute at most), so the server's admins can see why a join or a connection failed. When something goes wrong, the server can also ask for the 15 minutes of the game's log before it, at most once an hour (never the whole log). Turning this off stops all of it.
 - **After a game: Ask me how my games went.** After a game where something went wrong, and now and then otherwise, the launcher asks how it went.
+- **Fair play: bans hold for the PC** and **Fair play: what the game checks** say what the fair play checks look at and send: see [Fair play](#fair-play) below.
 - **Report a problem: Send feedback** sends a report now, with your logs if you agree. See [Reporting a Problem](Reporting-a-Problem).
 - **Your reports:** the reports you've sent, with the admins' replies. A notice says when a reply comes.
 
 Your PC's name, your user folder and your internet address are hidden before anything is sent.
+
+### Fair play
+
+From 0.4.8, on servers that run 0.4.8. These checks only report: nothing happens to your game or account because of them. What they find goes to the network's admins to look at.
+
+- **What the game checks:** that the game's clocks run at real time (a speed hack makes them run fast), and that the game's code is as it shipped, apart from 5th Echelon's and Fusion Fix's own changes. Nothing else on your PC is looked at.
+- **Witness reports:** your game watches how fast the other players' characters move, and tells your server of any faster than the game allows. One player's word counts for nothing: the admins see it only once two players on different PCs and networks saw it, in two matches.
+- **Match recordings:** your game records each match (where every character was, faced and shot) to the game folder's `replays`, and each finished one also goes to your server, which keeps it a week for the admins to watch when a match is reported. See [Files and Folders › Match recordings](Files-and-Folders#match-recordings).
+- **Bans hold for the PC:** when the launcher and the game sign in, they send your server one-way hashes of this PC's hardware ids (never the ids themselves), and the server adds a hash of the network you're on (never your address). A banned player's PC is banned too, with any account, for as long as that ban runs. The network keeps these for 180 days after you last played, or while a ban runs, and deletes them with your account.
+
+Witness reports and recordings are on for everyone. To turn them off, add a line to `uplay.toml` in the game folder, with the game closed. Put it near the top, above the first line in square brackets (such as `[User]`), or it isn't read:
+
+| Line | What it does |
+|---|---|
+| `WitnessReports = false` | No witness reports |
+| `ReplayRecording = false` | No match recordings |
+| `ReplayUpload = false` | Recordings stay on this PC |
+| `NetCapture = false` | No traffic captures beside the recordings |
+
+Witness reports and recordings work with DirectX 11 only.
 
 ## About
 

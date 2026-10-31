@@ -13,6 +13,7 @@ A **network** is a group of servers that share friends through a **coordinator**
 - **Global stats and leaderboards** across the network.
 - **Automatic updates:** each signed release is rolled out to your servers, one first, then the rest.
 - **An admin UI:** players and where they are, what's being played, load, bandwidth, matches, players' reports, alerts to Discord or Slack, and the update rollout.
+- **Fair play:** players' reports from the game, match recordings to replay, and bans that hold for the PC (from 0.4.8).
 - **Maintenance windows:** book downtime for a server or the whole network, and players' launchers and games warn them ahead of it.
 - **Failover (optional):** a standby coordinator on each server, which takes over when the coordinator's machine goes down.
 
@@ -111,7 +112,7 @@ sudo /opt/5th-echelon/coordinator standby --status      # where the coordinator 
 sudo /opt/5th-echelon/coordinator standby --take-over   # move the coordinator to this server
 ```
 
-A replaced server stands down when it's back; moving the coordinator home is your choice. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
+A replaced server stands down when it's back; moving the coordinator home is your choice. From 0.4.8 chat carries on after a takeover without restarting the member servers: no message is skipped. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
 
 ## The admin UI
 
@@ -152,6 +153,35 @@ From 0.4.6:
 - **The game's sessions:** a game's Sessions row shows each change of its match and lobby sessions (*Online sessions: match open, lobby locked, in a match*). These are there to find what marks a Spies vs Mercs round under way.
 
 Two things in 0.4.5 make these readings truer: a game that quits normally tells the server, so its connection going isn't counted as a drop or a restart and no log is asked for; and a room closing as a player joins it counts as one failed join, not two. A report's server lines leave out the packet traces, so they reach back to when the problem happened.
+
+### Fair play
+
+From 0.4.8, with every server on 0.4.8. None of the players' checks acts on its own: what they find is for you to look at.
+
+- **Report a player:** players report someone from their overlay's **Match** tab (who's in their match, or was in the last 30 minutes), with why and what happened. Reports arrive in **Reports** with the server's log of the reporter's session, the room and the player, and show on **Sessions**. One report of a player every 6 hours from each reporter.
+- **What the game checks:** a game whose clocks run faster than real time (a speed hack), or whose code isn't as it shipped, tells its server; it shows on **Sessions**.
+- **Witness reports:** players' games tell their server of other players moving faster than the game allows. **Sessions** shows a player as a problem only once two witnesses on different PCs and networks saw it, in two matches.
+- **Bans hold for the PC:** the launcher and the game send one-way hashes of the PC's hardware ids when they sign in, and the server adds a hash of the player's network (never the address). Servers keep them in memory only; the coordinator keys them again with a secret of its own, for 180 days after a player was last seen or while a ban runs. A player whose PC shares two ids with a banned player's is banned too, for as long as that ban runs: *Banned for their PC* on their player page. One id in common, a new account on a virtual machine, or a new account that looks like a banned player back (the same network, mostly the same friends) is only flagged there for you. The page says what a PC shares, never the ids.
+
+### Match recordings and replays
+
+Players' games record each match and send it to their server (players can turn this off: [Launcher Settings › Fair play](Launcher-Settings#fair-play)). On the **Sessions** page:
+
+- **A match recording** in a player's row opens the **Replay** page: the match from above, where everyone was, faced and shot, and who killed whom.
+- **3D** on the Replay page shows the match among the map's real walls, floors and props, each player as a figure in their team's colour, cut away above a height to see inside, with a camera to fly or follow a player. It needs the map's file (below).
+- **Replay the whole match**, on the page of a match from Sessions, plays every player's recording of it together: each player as their own game recorded them, the others filled in from whoever saw them best. Its table says, for each player, how far the others' games saw them from their own recording: a doctored recording, or rubberbanding, shows as metres.
+
+**The map files** come from your own copy of the game, never from the network. Run `map-geometry.exe` (it comes with the release) once:
+
+```
+map-geometry.exe "<game folder>" <out folder>
+```
+
+The game folder can be the game's install folder or its `src\SYSTEM`. It writes a `.femg` file for each Spies vs Mercs map (about 3-4 MB, a second each). Load the map's file on the Replay page (**Load the map file…**); your browser keeps it. Keep these files to yourself: they're made from the game.
+
+**Where recordings are kept:**
+- Each server keeps players' recordings in its `data/recordings` for a week, at most 3 GB (the oldest go first): at most one a minute and 40 a day from each player, each at most 7.5 MB.
+- The coordinator fetches one only when an admin opens it from the Sessions page, and keeps it 14 days (at most 4 GB) in its data folder's `recordings`, never in its database.
 
 ### Which client builds your servers take
 
