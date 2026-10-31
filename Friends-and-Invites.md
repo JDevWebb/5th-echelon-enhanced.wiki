@@ -78,7 +78,7 @@ Someone cheating, griefing or with a bad name? Block them, and tell the admins w
 
 A network's servers share friendships and blocks: be friends on one, and you're friends on all of them, with the same names. But matches stay on one server, so to play together you need to be on the same one:
 
-- **In the launcher**, the **Squad** tab on Play lists each friend playing elsewhere as *On &lt;server&gt;* with **Join**. It asks first, then moves you to their server, signed in with your identity. Quit the game first. The **Friends** screen lists them under **Playing on other servers**.
+- **In the launcher**, the **Squad** tab on Play lists each friend playing elsewhere as *On &lt;server&gt;* with **Join**. It asks first, then moves you to their server, signed in with your identity. Quit the game first. The **Friends** screen lists them under **Playing on other servers**, with **Switch server**, which does the same.
 - **In the overlay**, the Friends tab lists them under **On other servers**.
 
 It can take about a minute and a half for a friend to show up on another server after they start playing.
