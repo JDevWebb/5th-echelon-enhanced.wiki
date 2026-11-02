@@ -179,7 +179,7 @@ Witness reports and recordings are on for everyone. To turn them off, add a line
 | `ReplayUpload = false` | Recordings stay on this PC |
 | `NetCapture = false` | No traffic captures beside the recordings |
 
-Witness reports and recordings work with DirectX 11 only.
+Witness reports and recordings work with DirectX 9 and 11.
 
 ## About
 

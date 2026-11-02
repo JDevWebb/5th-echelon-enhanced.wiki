@@ -48,7 +48,7 @@ From 0.4.8 your game records each match to the game folder's `replays`:
 - **`.fer` files:** one a match, where every character was, faced and shot, deaths, kills and the round; about 1-2 MB each. The newest 20 are kept. Each finished one of a minute or more also goes to your server, which keeps it a week for the network's admins to watch when a match is reported.
 - **`.fen` files:** beside a recording, the match's network traffic (what your game sent to and got from the other players). These stay on your PC, for research towards replaying matches in the game itself; the newest 10 are kept.
 
-DirectX 11 only. You can delete the folder any time. To turn any of this off, see [Launcher Settings › Fair play](Launcher-Settings#fair-play).
+DirectX 9 and 11. You can delete the folder any time. To turn any of this off, see [Launcher Settings › Fair play](Launcher-Settings#fair-play).
 
 ## Saves
 
