@@ -98,7 +98,7 @@ Your save (unlocks, campaign) is on your PC, so yes. Your name and friends follo
 
 ### What does the launcher send, and to whom?
 - To the server you play on: what the game needs to sign in and play, and, if you agree, the game's diagnostics while you play and reports after a game.
-- From 0.4.8, to the server you play on, for fair play: one-way hashes of your PC's hardware ids at sign-in, your game's recordings of your matches, its witness reports of players moving too fast, and what its speed and code checks find. See [Launcher Settings › Fair play](Launcher-Settings#fair-play), which also says how to turn recordings and witness reports off.
+- From 0.4.8, to the server you play on, for fair play: one-way hashes of your PC's hardware ids at sign-in, your game's recordings of your matches, its witness reports of players moving too fast, what its speed and code checks find, and one-way hashes of the game's own files (its executables, DLLs and script packages) with the names of other such files next to them. See [Launcher Settings › Fair play](Launcher-Settings#fair-play), which also says how to turn recordings and witness reports off.
 - To the network's coordinator: your pings to its servers (only your city is noted).
 - To the community network's coordinator, from **Intel › Roadmap**: the suggestions you send, with your name, server and launcher version, signed with your identity.
 - To GitHub: update checks.
