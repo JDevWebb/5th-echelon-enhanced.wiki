@@ -198,7 +198,7 @@ Before 0.4.6, a search could be handed a match that was already being played. Th
 
 On an older server: close the game, then host a match yourself from the menu.
 
-From 0.4.8 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Choosing your match](The-Launcher#choosing-your-match).
+From 0.4.8 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
 
 ### I want more (or fewer) players in a lobby
 

@@ -58,7 +58,7 @@ From 0.4.8, on a 0.4.8 server, in or out of a lobby:
 - **Start a new match** with **New match**: quick match then skips every open match and you host your own. **Cancel** takes it back.
 - Below it, the open public matches on your server, each with **Join**. One marked *Under way* can be joined once it's over; *Full* has no seat left.
 
-The launcher has the same beside Play: [The Launcher › Choosing your match](The-Launcher#choosing-your-match).
+The launcher's Matches tab shows the same in full, with who's in each match: [The Launcher › Matches](The-Launcher#matches).
 
 #### Report a player
 
