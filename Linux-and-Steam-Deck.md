@@ -25,7 +25,7 @@ From 0.4.8 the launcher has a new look ([The Launcher](The-Launcher)). On Linux,
 - **The classic interface** (the launcher as before 0.4.8) opens instead in **Game Mode** on the Steam Deck (gamescope), where WebKitGTK 4.1 is missing, if the new one fails as it starts, or if you choose it.
 - **Switching:** **Settings › Display › Use the classic interface** in the new one; **Settings › Display › Use the new interface (from the next start)** in the classic one.
 
-Both use the same settings, accounts and identity.
+Both use the same settings, accounts and identity. In the classic one, **Manage friends** under the Friends card opens a Friends window with the new one's sections: your friends, requests both ways, finding players and who you've blocked.
 
 ### Where it looks for the game
 

@@ -26,7 +26,8 @@ Your name on the current server and your identity's short id (e.g. `ID DNIC-JULS
 | **Ready to play · everything checked** | All good |
 | **Ready to play · 1 note** (or *n* notes) | Fine to play; the Status tab has something worth knowing (amber) |
 | **1 thing to fix** (or *n* things) | Something red in the Status tab. The button becomes the fix (e.g. **Fix 2 things**, or the one fix's name), or **See what to fix**. To play anyway, use the arrow beside it |
-| **Checking…** | The checks are running |
+| **Checking…** | The checks are running. Play waits, with a spinner, until they're done |
+| **Checking game files…** | The launcher is noting the game's files for your sign-in ([fair play](Launcher-Settings#fair-play)): a few seconds the first time, after that only when a file changed. Play waits, with a spinner |
 
 While the game runs, the button says **In game**. Before the setup is done it says **Find the game** or **Choose a server**, and while your server updates, **Server updating** with when it's back.
 
