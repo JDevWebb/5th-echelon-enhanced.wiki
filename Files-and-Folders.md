@@ -36,14 +36,14 @@ The folder with the game's `.exe`, usually `…\Splinter Cell Blacklist\src\SYST
 | `5th-echelon-known-friends.json` | Your friends' identities, so the overlay can warn about lookalike names |
 | `5th-echelon-addresses.json` | Written by **Try to identify**, for an unrecognised game version. (Launchers before 0.4.5 also left a copy of the built-in addresses next to `launcher.exe`, on the desktop or in Downloads: 0.4.5 deletes those copies, and leaves alone and never uses any other file of that name there) |
 | `bl-dataversion.txt` | Only if turned on in Settings › Advanced |
-| `replays\` | [Match recordings](#match-recordings), from 0.4.8 |
+| `replays\` | [Match recordings](#match-recordings), from 0.5.0 |
 | `bl-last-run.txt` | Which of the game's `.exe`s ran last (so which DirectX), and whether Steam started it: what **Settings › Game** shows under Renderer |
 | `bl-ubisoft-connect.txt` | Written once the game has started through Ubisoft Connect and signed in, so the launcher offers **Start without Ubisoft Connect** |
 | `bl-tracing.sent` | Notes which game log already went to the admins while a [beta feature](Launcher-Settings#beta-features) is on, so it isn't sent twice |
 
 ## Match recordings
 
-From 0.4.8 your game records each match to the game folder's `replays`:
+From 0.5.0 your game records each match to the game folder's `replays`:
 
 - **`.fer` files:** one a match, where every character was, faced and shot, deaths, kills and the round; about 1-2 MB each. The newest 20 are kept. Each finished one of a minute or more also goes to your server, which keeps it a week for the network's admins to watch when a match is reported.
 - **`.fen` files:** beside a recording, the match's network traffic (what your game sent to and got from the other players). These stay on your PC, for research towards replaying matches in the game itself; the newest 10 are kept.

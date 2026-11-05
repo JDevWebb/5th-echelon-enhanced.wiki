@@ -22,7 +22,7 @@ Six tabs: **Friends**, **Find players**, **Chat** (on the community network), **
 - **Waiting for an answer:** requests you sent, with **Cancel**.
 - **Blocked:** who you've blocked, with **Unblock**.
 
-From 0.4.8, **Remove** and **Block** ask first, saying what they do.
+From 0.5.0, **Remove** and **Block** ask first, saying what they do.
 
 The note at the top says who can invite you on this server: everyone, or only friends (the server decides; community servers are friends-only).
 
@@ -54,7 +54,7 @@ For example, co-op with more than two players, or Spies vs Mercs with fewer than
 
 #### Choose your match
 
-From 0.4.8, on a 0.4.8 server, in or out of a lobby:
+From 0.5.0, on a 0.5.0 server, in or out of a lobby:
 - **Start a new match** with **New match**: quick match then skips every open match and you host your own. **Cancel** takes it back.
 - Below it, the open public matches on your server, each with **Join**. One marked *Under way* can be joined once it's over; *Full* has no seat left.
 
@@ -62,7 +62,7 @@ The launcher's Matches tab shows the same in full, with who's in each match: [Th
 
 #### Report a player
 
-From 0.4.8, on a 0.4.8 server: who's in your match, and who was in your matches of the last 30 minutes, each with **Report**. Choose why (**Cheating**, **Griefing**, **Their name** or **Something else**), say what happened if you like, and **Send report**. The admins get it with the match and the server's log of it. Reports are for the admins only: the player isn't told who reported them. A player you've reported shows *Reported: the admins have it*.
+From 0.5.0, on a 0.5.0 server: who's in your match, and who was in your matches of the last 30 minutes, each with **Report**. Choose why (**Cheating**, **Griefing**, **Their name** or **Something else**), say what happened if you like, and **Send report**. The admins get it with the match and the server's log of it. Reports are for the admins only: the player isn't told who reported them. A player you've reported shows *Reported: the admins have it*.
 
 ### Server
 

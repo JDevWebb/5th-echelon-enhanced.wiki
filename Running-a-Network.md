@@ -13,7 +13,7 @@ A **network** is a group of servers that share friends through a **coordinator**
 - **Global stats and leaderboards** across the network.
 - **Automatic updates:** each signed release is rolled out to your servers, one first, then the rest.
 - **An admin UI:** players and where they are, what's being played, load, bandwidth, matches, players' reports, alerts to Discord or Slack, and the update rollout.
-- **Fair play:** players' reports from the game, match recordings to replay, and bans that hold for the PC (from 0.4.8).
+- **Fair play:** players' reports from the game, match recordings to replay, and bans that hold for the PC (from 0.5.0).
 - **Maintenance windows:** book downtime for a server or the whole network, and players' launchers and games warn them ahead of it.
 - **Failover (optional):** a standby coordinator on each server, which takes over when the coordinator's machine goes down.
 
@@ -112,7 +112,7 @@ sudo /opt/5th-echelon/coordinator standby --status      # where the coordinator 
 sudo /opt/5th-echelon/coordinator standby --take-over   # move the coordinator to this server
 ```
 
-A replaced server stands down when it's back; moving the coordinator home is your choice. From 0.4.8 chat carries on after a takeover without restarting the member servers: no message is skipped. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
+A replaced server stands down when it's back; moving the coordinator home is your choice. From 0.5.0 chat carries on after a takeover without restarting the member servers: no message is skipped. Guide, with a drill to test it: [docs/failover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/failover.md).
 
 ## The admin UI
 
@@ -156,7 +156,7 @@ Two things in 0.4.5 make these readings truer: a game that quits normally tells 
 
 ### Fair play
 
-From 0.4.8, with every server on 0.4.8. None of the players' checks acts on its own: what they find is for you to look at.
+From 0.5.0, with every server on 0.5.0. None of the players' checks acts on its own: what they find is for you to look at.
 
 - **Report a player:** players report someone from their overlay's **Match** tab (who's in their match, or was in the last 30 minutes), with why and what happened. Reports arrive in **Reports** with the server's log of the reporter's session, the room and the player, and show on **Sessions**. One report of a player every 6 hours from each reporter.
 - **What the game checks:** a game whose clocks run faster than real time (a speed hack), or whose code isn't as it shipped, tells its server; it shows on **Sessions**.

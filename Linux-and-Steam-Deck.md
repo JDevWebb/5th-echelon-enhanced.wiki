@@ -19,10 +19,10 @@ Blacklist runs under Proton (Steam) or Wine (Lutris, Heroic…), and 5th Echelon
 
 ### The new and the classic interface
 
-From 0.4.8 the launcher has a new look ([The Launcher](The-Launcher)). On Linux, `launcher-linux-x86_64` is the program you start, and it opens the new interface where it can:
+From 0.5.0 the launcher has a new look ([The Launcher](The-Launcher)). On Linux, `launcher-linux-x86_64` is the program you start, and it opens the new interface where it can:
 
 - **The new interface** is a second file beside it, `launcher-tauri` (`launcher-tauri-linux-x86_64` in the release). On its first start the launcher fetches it from its own release in the background, checked against the release's signed checksums as updates are, and opens it from the next start. It needs **WebKitGTK 4.1**, which SteamOS and most current desktops have.
-- **The classic interface** (the launcher as before 0.4.8) opens instead in **Game Mode** on the Steam Deck (gamescope), where WebKitGTK 4.1 is missing, if the new one fails as it starts, or if you choose it.
+- **The classic interface** (the launcher as before 0.5.0) opens instead in **Game Mode** on the Steam Deck (gamescope), where WebKitGTK 4.1 is missing, if the new one fails as it starts, or if you choose it.
 - **Switching:** **Settings › Display › Use the classic interface** in the new one; **Settings › Display › Use the new interface (from the next start)** in the classic one.
 
 Both use the same settings, accounts and identity. In the classic one, **Manage friends** under the Friends card opens a Friends window with the new one's sections: your friends, requests both ways, finding players and who you've blocked.

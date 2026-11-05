@@ -104,7 +104,7 @@ An update brought new game options: choose them in the **New game options** wind
 
 ### The game closes at once with 0xC0000142
 
-Before 0.4.8, the game could close as it started when Windows couldn't read the version information of Ubisoft's `uplay_r1_loader.orig.dll`. 0.4.8 notes it in the log and starts. Update the launcher and press **Play** once.
+Before 0.5.0, the game could close as it started when Windows couldn't read the version information of Ubisoft's `uplay_r1_loader.orig.dll`. 0.5.0 notes it in the log and starts. Update the launcher and press **Play** once.
 
 ### F5 does nothing in the game
 
@@ -198,7 +198,7 @@ Before 0.4.6, a search could be handed a match that was already being played. Th
 
 On an older server: close the game, then host a match yourself from the menu.
 
-From 0.4.8 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
+From 0.5.0 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
 
 ### I want more (or fewer) players in a lobby
 
@@ -243,7 +243,7 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 
 ### Rubberbanding, hits not landing, or joins timing out in long sessions (0.4.6 and 0.4.7)
 
-On 0.4.6 and 0.4.7, after the game had been running for a long time, a crash fix lost track of which of the game's packets had arrived: you jumped back for the other players, hits went late or not at all, hosts waited on joins that had come through, and the game's log grew huge, which made the game stutter too. 0.4.8 fixes it: update the launcher and press **Play**.
+On 0.4.6 and 0.4.7, after the game had been running for a long time, a crash fix lost track of which of the game's packets had arrived: you jumped back for the other players, hits went late or not at all, hosts waited on joins that had come through, and the game's log grew huge, which made the game stutter too. 0.5.0 fixes it: update the launcher and press **Play**.
 
 Still on 0.4.6 or 0.4.7? Until you can update, add `DisableCrashFixes = true` to `uplay.toml` in the game folder, near the top (above the first line in square brackets), with the game closed. It also turns off that release's other crash fixes, so take it out once you've updated.
 

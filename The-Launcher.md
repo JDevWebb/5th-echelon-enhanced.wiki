@@ -1,6 +1,6 @@
 # The Launcher
 
-From 0.4.8 the launcher has a new look. On Windows `launcher.exe` is the new launcher; on Linux and the Steam Deck the new look opens where it can, and the classic one (as before 0.4.8) everywhere else: see [Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface).
+From 0.5.0 the launcher has a new look. On Windows `launcher.exe` is the new launcher; on Linux and the Steam Deck the new look opens where it can, and the classic one (as before 0.5.0) everywhere else: see [Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface).
 
 The screens are icons in the menu on the left (hover one for its name): **Play**, **Friends**, **Servers**, **Chat** (on the community network), **Intel** (news and the roadmap), and at the bottom **Support** (on the community network) and **Settings**. **Friends** shows a dot while friend requests wait for you, and **Chat** one for messages you haven't seen.
 
@@ -32,18 +32,18 @@ Your name on the current server and your identity's short id (e.g. `ID DNIC-JULS
 While the game runs, the button says **In game**. Before the setup is done it says **Find the game** or **Choose a server**, and while your server updates, **Server updating** with when it's back.
 
 - **The arrow beside Play** offers **Play SvM** and **Play Coop** (from 0.4.6): they start the game straight into the Spies vs Mercs or Co-op online lobby, with no intro videos, no title screen and no key to press. The launcher remembers your choice, and so does the game: started from Steam afterwards, it goes to the same lobby until you choose plain **Play** again. A start for a friend's **Join** goes to the join instead. A game that can't get online shows its own message and goes on to the menu as usual. On an install another tool manages, only plain Play is offered.
-- **Choosing your match** (from 0.4.8, on a 0.4.8 server): the same menu has **Choose a match…** (it opens the [Matches](#matches) tab), **New SvM match** and **New Co-op match**.
+- **Choosing your match** (from 0.5.0, on a 0.5.0 server): the same menu has **Choose a match…** (it opens the [Matches](#matches) tab), **New SvM match** and **New Co-op match**.
 - **Beta features on:** while any [beta feature](Launcher-Settings#beta-features) is on, a line under the launch bar says so, and that the game's log goes to the server's admins after each game.
 
 ### Matches
 
-From 0.4.8, on a 0.4.8 server: **Matches** in the side menu (or **Choose a match…** beside Play). Quick match puts you in whichever open public match it finds; here you pick for yourself.
+From 0.5.0, on a 0.5.0 server: **Matches** in the side menu (or **Choose a match…** beside Play). Quick match puts you in whichever open public match it finds; here you pick for yourself.
 
 - **The list:** every public match on your server, updated every few seconds: mode and map, its host (and a friend of yours in it), players out of seats, what it's doing (*In lobby · waiting for 3 more*, *Round starting*, *Round 2 under way · 6 min*, *Between rounds*, *Results*) and your ping to its host (in steps of 25 ms). Filter by mode, show or hide matches under way and full ones, put your friends' first, and sort by ping, players or age.
-- **A match picked** shows who's in it: the host, who came together as a party, your friends and their ping from you, and once a round runs, who's a spy and who's a merc (from the host's game, 0.4.8 on); the match settings (time limit, score limit, respawn times); and **Join this match**, which starts the game first if it isn't running.
+- **A match picked** shows who's in it: the host, who came together as a party, your friends and their ping from you, and once a round runs, who's a spy and who's a merc (from the host's game, 0.5.0 on); the match settings (time limit, score limit, respawn times); and **Join this match**, which starts the game first if it isn't running.
 - **Under way or full:** **Tell me when a seat opens** watches it while the launcher is open, wherever you are in it: when it can be joined, a line with **Join** comes up and the launcher flashes in the taskbar.
 - **Not listed:** a match with someone you've [blocked](Friends-and-Invites#blocking), or who blocked you (the line under the list counts the ones with someone you blocked), and private matches (only counted).
-- **On a server before 0.4.8** the tab lists the open matches without who's in them.
+- **On a server before 0.5.0** the tab lists the open matches without who's in them.
 - **New SvM match** or **New Co-op match** starts one of your own, whatever is open: for the next 5 minutes (or until you host) your matchmaking skips every open match and you host. If the game isn't running, it starts in that mode's lobby; start matchmaking there. The second line on Play says **a new match** while it holds. **Join open matches again** takes it back.
 
 Quick match also leaves out matches with someone you've [blocked](Friends-and-Invites#blocking) in them.

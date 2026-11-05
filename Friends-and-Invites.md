@@ -2,7 +2,7 @@
 
 5th Echelon Enhanced has real friend lists: you add friends, they accept, and you can block people. Your friends follow you to every server of your network.
 
-From 0.4.8 the launcher's **Friends** screen has it all in one place, as the overlay does in the game: your friends, requests both ways, finding players, and who you've blocked ([The Launcher › Friends](The-Launcher#friends)).
+From 0.5.0 the launcher's **Friends** screen has it all in one place, as the overlay does in the game: your friends, requests both ways, finding players, and who you've blocked ([The Launcher › Friends](The-Launcher#friends)).
 
 ## Adding a friend
 
@@ -15,7 +15,7 @@ You both need to be on the **same server** to find each other in **Find players*
 
 New friends show in the game's own friend list without restarting the game. Your friends see you online as soon as you're signed in.
 
-If your game drops or you restart it, friends see only the lobby your game is in now: lobbies the old game made or joined are cleaned up when the server lets its old connection go. From 0.4.8 a game started again is let in straight away, instead of waiting up to a minute for that.
+If your game drops or you restart it, friends see only the lobby your game is in now: lobbies the old game made or joined are cleaned up when the server lets its old connection go. From 0.5.0 a game started again is let in straight away, instead of waiting up to a minute for that.
 
 ## Inviting a friend into your match
 
@@ -68,7 +68,7 @@ The launcher marks friends-only servers with a **Friends only** badge.
 - ends any friendship or request between you, and removes their invites and notices;
 - hides each of you from the other: friend lists, searches, and who's online;
 - stops invites and messages either way;
-- from 0.4.8, makes quick match leave out matches they're in.
+- from 0.5.0, makes quick match leave out matches they're in.
 
 They aren't told. Their friend requests look sent, but never arrive. In the launcher, **Undo** takes a block back straight after. **Unblock** in the overlay's **Blocked** list, or in the launcher's **Friends › Blocked**. A block of a player with an identity holds on every server of your network, when you have an identity too.
 

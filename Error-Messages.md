@@ -57,7 +57,7 @@ These appear in the activity bar at the bottom, after *Couldn't connect to …* 
 
 *This account is banned on this server for good: &lt;reason&gt;*, or *for &lt;n&gt; more days*. Only that server's admins can lift it; ask them, or choose another server.
 
-From 0.4.8 a ban holds for the PC too: *This PC is banned with another account: &lt;reason&gt;* means a player banned on this network played from this PC, and every account on it is banned for as long as that ban runs. See [Launcher Settings › Fair play](Launcher-Settings#fair-play).
+From 0.5.0 a ban holds for the PC too: *This PC is banned with another account: &lt;reason&gt;* means a player banned on this network played from this PC, and every account on it is banned for as long as that ban runs. See [Launcher Settings › Fair play](Launcher-Settings#fair-play).
 
 The launcher doesn't try a banned account again for 30 minutes.
 
@@ -157,7 +157,7 @@ Servers limit how often some things can be done, to keep them fair and safe. All
 
 ## When sign-ins are tried again
 
-From 0.4.8 the launcher and the game try a sign-in again only when that can help, so neither keeps asking a server that has already said no:
+From 0.5.0 the launcher and the game try a sign-in again only when that can help, so neither keeps asking a server that has already said no:
 
 | What went wrong | Tried again |
 |---|---|
