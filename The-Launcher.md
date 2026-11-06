@@ -2,9 +2,11 @@
 
 From 0.5.0 the launcher has a new look, the same on Windows, Linux and the Steam Deck: `launcher.exe` on Windows, `launcher-linux-x86_64` on Linux ([Linux and Steam Deck](Linux-and-Steam-Deck)).
 
-The screens are icons in the menu on the left (hover one for its name): **Play**, **Friends**, **Servers**, **Chat** (on the community network), **Intel** (news and the roadmap), and at the bottom **Support** (on the community network) and **Settings**. **Friends** shows a dot while friend requests wait for you, and **Chat** one for messages you haven't seen.
+The screens are in the menu on the left, each an icon with its name under it: **Play**, **Matches**, **Friends**, **Servers**, **Chat** (on the community network), **Intel** (news and the roadmap), and at the bottom **Support** (on the community network) and **Settings**. The 5th Echelon Enhanced mark at the top takes you back to Play. **Friends** shows a dot while friend requests wait for you, and **Chat** one for messages you haven't seen.
 
 At the very bottom is **the version**. Click it to see [what's new](#whats-new) again.
+
+**Dark or light:** the button in the title bar (beside minimise) goes from Dark to Light to *As the system* (Windows' or your desktop's own choice), and Settings › Display has the same choice. The game's art on Play stays a dark scene in both. The overlay in the game takes the launcher's look when you press Play.
 
 The window can be resized, maximised or made full screen with <kbd>F11</kbd>, and everything scales to fit. <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> − make everything bigger or smaller; <kbd>Ctrl</kbd> 0 resets it. Every screen works with the keyboard too: <kbd>Tab</kbd> moves between controls, the arrow keys move in menus, and <kbd>Esc</kbd> closes a menu or a window.
 
