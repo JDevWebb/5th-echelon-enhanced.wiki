@@ -1,6 +1,6 @@
 # Status Checks
 
-The **Status** tab on the Play screen (the Status card in the classic interface) is the launcher's checklist. It runs when the launcher starts, every 30 seconds, and when you press **Check again**.
+The **Status** tab on the Play screen is the launcher's checklist. It runs when the launcher starts, every 30 seconds, and when you press **Check again**.
 
 <p align="center"><img src="images/status-problem.png" width="720" alt="The Status card with an amber note, Unencrypted connection, and a red problem, No save game yet, with its Set up a save button"></p>
 

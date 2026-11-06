@@ -1,6 +1,6 @@
 # The Launcher
 
-From 0.5.0 the launcher has a new look. On Windows `launcher.exe` is the new launcher; on Linux and the Steam Deck the new look opens where it can, and the classic one (as before 0.5.0) everywhere else: see [Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface).
+From 0.5.0 the launcher has a new look, the same on Windows, Linux and the Steam Deck: `launcher.exe` on Windows, `launcher-linux-x86_64` on Linux ([Linux and Steam Deck](Linux-and-Steam-Deck)).
 
 The screens are icons in the menu on the left (hover one for its name): **Play**, **Friends**, **Servers**, **Chat** (on the community network), **Intel** (news and the roadmap), and at the bottom **Support** (on the community network) and **Settings**. **Friends** shows a dot while friend requests wait for you, and **Chat** one for messages you haven't seen.
 

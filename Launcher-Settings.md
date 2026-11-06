@@ -147,8 +147,6 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
 
-**Interface** (Linux and Steam Deck): **Use the classic interface** switches to the launcher as it was before 0.5.0, from then on. In the classic one, **Use the new interface (from the next start)** switches back. See [Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface).
-
 ## Feedback
 
 <p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, and Report a problem with Send feedback"></p>

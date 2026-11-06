@@ -17,7 +17,7 @@ Where 5th Echelon keeps everything, and how to undo it.
 | `launcher.log`, `launcher.prev.log` | The launcher's logs |
 | `Saves\` (Windows) | Your save game: `00000001.sav` and its backups (`*.bak`) |
 
-`launcher.exe` itself can live anywhere; it doesn't install itself. On Linux, the new interface `launcher-tauri` sits beside `launcher-linux-x86_64` ([Linux and Steam Deck](Linux-and-Steam-Deck#the-new-and-the-classic-interface)).
+`launcher.exe` itself can live anywhere; it doesn't install itself.
 
 ## The game folder
 

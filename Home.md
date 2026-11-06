@@ -39,7 +39,7 @@ This wiki is the help desk: how to get playing, what every screen and setting do
 - **[Playing Over the Internet](Playing-Over-the-Internet)**: how others reach you without a VPN, the relay, and the connection test.
 - **[Save Games](Save-Games)**: rank 5, importing from Ubisoft Connect, backups.
 - **[Updates](Updates)**: how the launcher keeps itself, the client and the servers on one version.
-- **[Linux and Steam Deck](Linux-and-Steam-Deck)**: Proton, Wine, the new and classic interfaces, and the many-core fix.
+- **[Linux and Steam Deck](Linux-and-Steam-Deck)**: Proton, Wine, the Steam Deck's Game Mode, and the many-core fix.
 - **[Coming from 5th Echelon](Coming-from-5th-Echelon)**: switching from the original launcher.
 
 ## When something goes wrong
