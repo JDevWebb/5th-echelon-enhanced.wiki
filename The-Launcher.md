@@ -89,7 +89,7 @@ The server's news, turning every 8 seconds; the arrows and dots step through it.
 
 ### The activity bar
 
-Anything that takes a while shows in one bar along the bottom: switching servers, creating your account, installing, the connection test, sending a report, updating. It shows the step it's on, and how many more tasks wait behind it (in the classic interface, **Steps** lists each step and how long it took).
+Anything that takes a while shows in one bar along the bottom: switching servers, creating your account, installing, the connection test, sending a report, updating. It shows the step it's on, and how many more tasks wait behind it (**Steps** lists each step and how long it took).
 
 When something fails, the bar turns red and stays until you close it:
 
