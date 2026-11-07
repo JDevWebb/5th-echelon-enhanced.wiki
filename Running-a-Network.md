@@ -1,8 +1,8 @@
 # Running a Network
 
-A **network** is a group of servers that share friends through a **coordinator**: a small service one person runs for the group. The community network (`scbl.jdevwebb.net`) is one; you can run your own for your community, completely independent of it.
+A **network** is a group of servers that share friends through a **coordinator**: a small service one person runs for the group. The community network is one; you can run your own for your community, completely independent of it.
 
-> **Note:** The community network takes no outside servers: it's run by the project's maintainers only. Run a network of your own instead; it gets everything below.
+> **Note:** The community network takes no outside servers: it's a service the project's maintainer runs with this software. Run a network of your own instead; it gets everything below.
 
 ## What a coordinator gives you
 
@@ -26,8 +26,13 @@ The full reference: [docs/friends.md](https://github.com/JDevWebb/5th-echelon-en
 | **Server and coordinator together** | 1 | The first server of a group; others can join later |
 | **Join a group** | 1 per server | Each further server |
 | **Coordinator on its own** | 1, plus the servers | A group with no "main" server |
+| **One matchmaking server with relays** (from 0.5.0) | A coordinator, the matchmaking server, a relay per region | Everyone finds everyone: the community network's shape |
 
-**Give the group one address.** Hand out the coordinator's name (`play.example.com`) and give each server a regional one (`eu.example.com`, `oceania.example.com`). The community network does exactly this.
+**Give the group one address.** Hand out the coordinator's name (`play.example.com`) and give each server a regional one (`eu.example.com`, `oceania.example.com`). With one matchmaking server, hand out its name instead.
+
+### One matchmaking server with relays
+
+Players on different servers can't play together, so a network whose players should all find each other can have one **matchmaking server** that everyone signs in to, and small **relays** near each region's players: a NAT helper and relay alone, with no game services. Matches still run between the players' games; the launcher pings the relays and the game uses the nearest. With the installer: `--matchmaking` on the matchmaking server, `--role relay --ticket-key <its relay-pass key>` on each relay, and `--matchmaking-server <its id>` on the coordinator. Each relay can stand by for the matchmaking server. The steps: [docs/deploying.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/deploying.md#one-matchmaking-server-with-relays); moving an existing network of regional servers onto one, accounts and friends included: [docs/cutover.md](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/cutover.md).
 
 ## Setting it up
 

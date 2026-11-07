@@ -103,7 +103,7 @@ Every server you have an account on, with its name and password (**Show password
 
 - **Your identity** and its short id. **Copy to move it to another PC** copies it as text. Anyone with that text can sign in as you on every server, so keep it private.
 - **Import:** paste an identity copied from another PC and press **Use this identity**. Do this **before** connecting to any server on the new PC. Full steps: [Moving to another PC](Your-Account-and-Identity#moving-to-another-pc).
-- **Server directory:** where the server menu's list comes from: the community network (`https://scbl.jdevwebb.net`; a launcher that saved the old `play.scbl.jdevwebb.net` moves over by itself) unless you joined another network. It must be an `https://` address. Most players never touch it; the **Servers** screen changes it for you.
+- **Server directory:** where the server menu's list comes from: the community network's unless you joined another network (a launcher that saved one of its older addresses moves over by itself). It must be an `https://` address. Most players never touch it; the **Servers** screen changes it for you.
 
 ## Notifications
 

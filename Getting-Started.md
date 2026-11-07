@@ -26,7 +26,7 @@ If it can't find the game, it says *"It wasn't in Steam, Ubisoft Connect or the 
 
 <p align="center"><img src="images/setup-server.png" width="720" alt="Step 2 of 4, Choose a server: the game found, three servers with their ping, the closest marked Best for you, an address box, Ping again, Find on my network and Connect"></p>
 
-The launcher pings every server in the [community network](Servers-and-Networks#the-community-network) and picks the closest for you, marked **Best for you**. Ping is how long a message takes to reach the server and back: lower is better.
+The [community server](Servers-and-Networks#the-community-network) is already picked for you: everyone plays on it, and your game uses the relay nearest you by itself. On a network of several servers the launcher pings each and picks the closest, marked **Best for you**. Ping is how long a message takes to reach the server and back: lower is better.
 
 - **Usually:** leave the pick as it is.
 - **Your group has its own server or network?** Type its address in **Or a server's address** instead.

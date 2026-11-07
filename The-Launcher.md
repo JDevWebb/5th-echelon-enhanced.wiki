@@ -56,7 +56,7 @@ The overlay's **Match** tab does the same in the game: [The In-Game Overlay › 
 
 <p align="center"><img src="images/play-menu.png" width="720" alt="The server menu open: the network's servers, best first, each with region, host, ping and players online; the current one ticked and marked Best for you; Ping again; and a link to the Servers screen"></p>
 
-The network's servers, best first, with your ping and how many players are on each. **Pick one and you're switched there at once**, signed in with the same name and with your friends. If you have no account there yet, one is made for you with your usual name. **Ping again** measures again. The arrow keys and <kbd>Enter</kbd> work too.
+On a network of several servers (on the community network there's one), the network's servers, best first, with your ping and how many players are on each. **Pick one and you're switched there at once**, signed in with the same name and with your friends. If you have no account there yet, one is made for you with your usual name. **Ping again** measures again. The arrow keys and <kbd>Enter</kbd> work too.
 
 For anything else (a server of your own, a LAN party, another group's network), use **Servers ›** at the bottom.
 
@@ -137,9 +137,9 @@ Straight after you block someone, **Undo** takes it back. More: [Friends and Inv
 
 <p align="center"><img src="images/servers.png" width="720" alt="The Servers screen: the network in use, Use another network, A server of your own with recent servers, and On your network with Find on my network"></p>
 
-The community network's servers are in the server menu on the Play screen. This screen is for the rest:
+The community server is set up for you, and a network's servers are in the server menu on the Play screen. This screen is for the rest:
 
-- **Network:** the network in use (`scbl.jdevwebb.net`, the community network, unless you changed it). **Use another network** takes another group's network address, e.g. `play.mygroup.org`, and **Look it up**; its servers then fill the server menu. **Back to the community network** switches back.
+- **Network:** the network in use (the community network, unless you changed it). **Use another network** takes another group's network address, e.g. `play.mygroup.org`, and **Look it up**; its servers then fill the server menu. **Back to the community network** switches back.
 - **A server of your own:** a private server for your group, outside the network. Type its name or IP address and press **Connect**. **Recent** keeps your last five, one click each.
 - **On your network:** **Find on my network** looks for a server running on your local network, e.g. at a LAN party.
 - **Host on this PC:** **Host a server** opens the [Host](#host) screen.

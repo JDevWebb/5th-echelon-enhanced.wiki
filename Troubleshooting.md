@@ -186,7 +186,7 @@ Players whose game **data** differs can't join each other. It's almost always a 
 
 ### Find Teammate or Quick Match finds nobody
 
-- Matchmaking only finds players **on the same server**. The server menu shows how many are online on each; pick a busier one, or arrange a time with friends.
+- Matchmaking only finds players **on the same server**. On the community network that's everyone (from 0.5.0); the launcher's **Matches** page shows what's open right now. Quiet hours are quiet: arrange a time with friends.
 - Private matches are never offered to matchmaking, by design.
 - For a game with a friend, use an invite instead.
 - **Each mode is its own search:** the game only finds matches of the mode you picked (Blacklist, Classic, Team Deathmatch…). From 0.4.6 the overlay says when nobody hosts yours but someone hosts another: *Nobody is hosting &lt;mode&gt; right now*, and which mode is open.
@@ -235,7 +235,7 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 ### Lag
 
 - **Check your ping:** the overlay's **Server** tab (<kbd>F5</kbd>) shows your game's round trip to the server, e.g. *44 ms to the server*.
-- **Pick the closest server** (lowest ping) in the server menu, unless your friends are elsewhere.
+- **The host matters most:** on the community network your game already uses the relay nearest you; in **Matches**, pick a match whose host has a low ping to you.
 - **A VPN on?** Turn it off while you play.
 - **Relayed?** The overlay's **Server** tab says *Through the server's relay*. That adds a little delay. Turning UPnP on in your router's settings usually makes it direct.
 - **Wi-Fi?** A cable helps.

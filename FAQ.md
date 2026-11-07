@@ -122,4 +122,4 @@ Yes, on Windows from the launcher, on a Linux VPS with one script, or in Docker.
 No: the community network is run by the project's maintainers only. Run a network of your own, with your own coordinator: [Running a Network](Running-a-Network). You can list a public server in the [community servers list](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/community-servers.md).
 
 ### The servers are down. What now?
-They restart briefly when they update, or go down for booked maintenance, and the launcher says when. If one server is down, switch to another in the server menu. Report outages in the [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues).
+They restart briefly when they update, or go down for booked maintenance, and the launcher says when. Report outages in the [issues](https://github.com/JDevWebb/5th-echelon-enhanced/issues).
