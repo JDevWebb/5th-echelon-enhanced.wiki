@@ -168,7 +168,7 @@ From 0.5.0, on servers that run 0.5.0. These checks only report: nothing happens
 - **Match recordings:** your game records each match (where every character was, faced and shot) to the game folder's `replays`, and each finished one also goes to your server, which keeps it a week for the admins to watch when a match is reported. See [Files and Folders › Match recordings](Files-and-Folders#match-recordings).
 - **Bans hold for the PC:** when the launcher and the game sign in, they send your server one-way hashes of this PC's hardware ids (never the ids themselves), and the server adds a hash of the network you're on (never your address). A banned player's PC is banned too, with any account, for as long as that ban runs. The network keeps these for 180 days after you last played, or while a ban runs, and deletes them with your account.
 
-Witness reports and recordings are on for everyone. To turn them off, add a line to `uplay.toml` in the game folder, with the game closed. Put it near the top, above the first line in square brackets (such as `[User]`), or it isn't read:
+Witness reports and recordings are on for everyone, and on the community network they're part of playing: they can't be turned off there. On a server of your own you can turn them off with a line in `uplay.toml` in the game folder, with the game closed. Put it near the top, above the first line in square brackets (such as `[User]`), or it isn't read:
 
 | Line | What it does |
 |---|---|
