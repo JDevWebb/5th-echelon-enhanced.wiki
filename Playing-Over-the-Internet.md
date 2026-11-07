@@ -32,7 +32,7 @@ All three need the server's NAT helper to hear from your game. If it doesn't, or
 
 ## The connection test
 
-<p align="center"><img src="images/settings-network-test.png" width="720" alt="The connection test with every step passing; How players reach this PC: Direct, reachable without any router set-up"></p>
+<p align="center"><img src="images/settings-network-test.png" width="720" alt="The connection test with every part passing; How players reach this PC: Direct, router port opened"></p>
 
 **Settings › Network › Run the test** (or **Connection test** in the Status tab). **Close the game first**: it holds ports the test needs.
 

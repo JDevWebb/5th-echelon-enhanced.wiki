@@ -10,7 +10,7 @@ For the red and amber items in the Status tab, see [Status Checks](Status-Checks
 
 These appear in the activity bar at the bottom, after *Couldn't connect to …* or *Couldn't switch to …*.
 
-<p align="center"><img src="images/account-dialog-no-answer.png" width="640" alt="Connecting to an address where no server answers: the dialog says no answer, and blacklist.example.invalid doesn't answer as a 5th Echelon server"></p>
+<p align="center"><img src="images/account-dialog-no-answer.png" width="640" alt="Connecting to an address where no server answers: the dialog says no answer, and scbl.jdevwebb.net doesn't answer as a 5th Echelon server (the screenshot was taken offline)"></p>
 
 | Message | Cause | What to do |
 |---|---|---|

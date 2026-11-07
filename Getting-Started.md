@@ -24,7 +24,7 @@ If it can't find the game, it says *"It wasn't in Steam, Ubisoft Connect or the 
 
 ## 3. Choose a server
 
-<p align="center"><img src="images/setup-server.png" width="720" alt="Step 2 of 4, Choose a server: the game found, three servers with their ping, the closest marked Best for you, an address box, Ping again, Find on my network and Connect"></p>
+<p align="center"><img src="images/setup-server.png" width="720" alt="Step 2 of 5, Choose a server: the game found, the 5th Echelon Community server (Beauharnois, Canada) chosen and marked Best for you, an address box, Ping again and Find on my network"></p>
 
 The [community server](Servers-and-Networks#the-community-network) is already picked for you: everyone plays on it, and your game uses the relay nearest you by itself. On a network of several servers the launcher pings each and picks the closest, marked **Best for you**. Ping is how long a message takes to reach the server and back: lower is better.
 
@@ -43,7 +43,7 @@ The bar along the bottom of the window shows each step as it happens. If somethi
 
 ## 4. Pick your name
 
-<p align="center"><img src="images/setup-name.png" width="720" alt="Step 3 of 4, Pick your name: You don't have an account on the server yet; a Your name box and a Create account button"></p>
+<p align="center"><img src="images/setup-name.png" width="720" alt="Step 3 of 5, Pick your name: You don't have an account on scbl.jdevwebb.net yet; a Your name box and a Create account button"></p>
 
 Choose the name other players will see and press **Create account**. You never need a password: your identity signs you in, on this server and on every other server of the network, with the same name.
 
@@ -73,7 +73,7 @@ The first time, the launcher asks whether the game may send the server a short d
 
 ## 7. Press Play
 
-<p align="center"><img src="images/play-ready.png" width="720" alt="The Play screen: Ready to play, 1 note, and the Play button"></p>
+<p align="center"><img src="images/play-ready.png" width="720" alt="The Play screen: the server card, and the Play button with Ready to play, everything checked"></p>
 
 When **Play** says **Ready to play** under its name, press it. A note (amber) never stops you; a problem (red) is explained in the **Status** tab with a button that fixes it, and the Play button offers the fix too. See [Status Checks](Status-Checks).
 

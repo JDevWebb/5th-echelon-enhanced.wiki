@@ -34,7 +34,7 @@ The first time you connect, you choose the name other players see.
 
 On a server where someone else already has your name (an account from before names were kept for each player), the launcher asks you to choose another for that server, and suggests free ones (`Kiwi_NZ`, from your country, or `Kiwi2`). It checks each name as you type: **Free**, **Taken on this server**, or why it isn't allowed. Your friends still see it's you.
 
-<p align="center"><img src="images/account-dialog.png" width="720" alt="The account dialog: Connect to a server, its ping, You don't have an account here yet, a Your name box with Kiwi marked Free, and Create account and connect"></p>
+<p align="center"><img src="images/account-dialog.png" width="720" alt="The account dialog: Choose your name on this server, the server (Beauharnois, Canada) and its ping, You don't have an account here yet, a Your name box with Nightshade marked Free, and Create account"></p>
 
 The same dialog appears when you connect to **a server of your own** (outside the network), with your usual name filled in.
 
@@ -48,17 +48,17 @@ If the overlay asks you to rename (*Another player has your name on the servers 
 
 A name the rules refuse is turned down when you choose it, with why:
 
-<p align="center"><img src="images/name-refused.png" width="720" alt="Step 3 of 4, Pick your name, with the name box cleared and, in the activity bar, Couldn't create your account: That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support."></p>
+<p align="center"><img src="images/name-refused.png" width="720" alt="Step 3 of 5, Pick your name, with the name box cleared and, in the activity bar, Couldn't create your account: That name isn't allowed (no slurs or hate). Try another one, or if it's a mistake, ask for a review in the launcher's Support."></p>
 
 Renaming checks the new name the same way (**Settings › Servers and accounts › Rename**):
 
-<p align="center"><img src="images/name-rename-refused.png" width="720" alt="Settings, Servers and accounts, with the account Kiwi and, in the activity bar, Renaming your account: That name isn't allowed (no slurs or hate)."></p>
+<p align="center"><img src="images/name-rename-refused.png" width="720" alt="Settings, Servers and accounts, with the account Nightshade and, in the activity bar, Renaming your account: That name isn't allowed (no slurs or hate)."></p>
 
 ### When you're asked to choose another name
 
 A name from before the rules that breaks them, or one the network's admins asked you to change, has to change before you play again. The launcher says so above the Play screen, with **Rename…** and, on the community network, **Ask for a review**:
 
-<p align="center"><img src="images/name-banner.png" width="720" alt="A red banner above the Play screen: Your name Kiwi breaks this network's rules (no slurs or hate). Choose another to play: friends and invites carry on. With Rename… and Ask for a review buttons."></p>
+<p align="center"><img src="images/name-banner.png" width="720" alt="A red banner above the Play screen: Your name Nightshade breaks this network's rules (no slurs or hate). Choose another to play: friends and invites carry on. With Rename… and Ask for a review buttons."></p>
 
 Until you rename, **Play** says what to do instead of starting the game, and the server keeps the game out under that name (the overlay says why if the game is started another way):
 
@@ -70,7 +70,7 @@ Renaming lifts it at once. Your friends, blocks and invites carry on under the n
 
 Word lists catch innocent names now and then. Press **Ask for a review**: the launcher's **Support** page opens with a message started for you, naming your account (no logs are attached unless you tick them). Say what the name means and send it.
 
-<p align="center"><img src="images/name-review.png" width="720" alt="The Support page with a message started: Please review my name Kiwi: I was asked to choose another, and I think that's a mistake. What it means:", with the game's log and the launcher's log unticked, and Send."></p>
+<p align="center"><img src="images/name-review.png" width="720" alt="The Support page with a message started: Please review my name Nightshade: I was asked to choose another, and I think that's a mistake. What it means:, with the game's log and the launcher's log, and Send", with the game's log and the launcher's log unticked, and Send."></p>
 
 The admins answer there (you're told in the launcher and the game). If they agree, they allow the name: the banner goes, and the name isn't flagged again. A name you were refused when you tried to take it can be given to you by the admins in the same way. On a server outside the community network, ask that server's own admins.
 

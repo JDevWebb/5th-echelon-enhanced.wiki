@@ -18,7 +18,7 @@ If another program set up your game (a community's own app, say, through `uplay.
 
 ## Game
 
-<p align="center"><img src="images/settings-game.png" width="720" alt="Settings, Game: the game folder with Choose folder and Open folder; Options with the renderer, the overlay, join invites automatically, client log detail and extra command line"></p>
+<p align="center"><img src="images/settings-game.png" width="720" alt="Settings, Game: the game folder with Choose folder and Open folder; Options with the renderer, the overlay and its key, joining invites automatically, and the game options"></p>
 
 **Game folder:** where the launcher found the game (the folder with the game's `.exe`, usually `…\src\SYSTEM`). **Choose folder…** picks another; **Open folder** opens it. With more than one copy installed, **Other installs found** lets you switch.
 
@@ -53,7 +53,7 @@ On Linux with Steam it notes *"Runs through Steam and Proton; Play asks Steam to
 
 ## Network
 
-<p align="center"><img src="images/settings-network-test.png" width="720" alt="Settings, Network: Internet play set to Automatic with the router port option ticked; the connection test with all five steps passing; and the Network adapter card"></p>
+<p align="center"><img src="images/settings-network-test.png" width="720" alt="Settings, Network: Internet play set to Automatic with the router port option on; the connection test with all five parts passing; and the Network adapter card"></p>
 
 ### Internet play
 
@@ -89,7 +89,7 @@ Pin an adapter only if your group plays over a VPN on purpose. Then **Don't star
 
 ## Servers and accounts
 
-<p align="center"><img src="images/settings-accounts.png" width="720" alt="Settings, Servers and accounts: one server with its username and a hidden password, and the Rename and Remove buttons"></p>
+<p align="center"><img src="images/settings-accounts.png" width="720" alt="Settings, Servers and accounts: the account on scbl.jdevwebb.net with its name and a hidden password, Show passwords, and Rename and Remove"></p>
 
 Every server you have an account on, with its name and password (**Show passwords** to see them; you never need to type them).
 
@@ -99,7 +99,7 @@ Every server you have an account on, with its name and password (**Show password
 
 ## Identity and friends
 
-<p align="center"><img src="images/settings-identity.png" width="720" alt="Settings, Identity and friends: your identity with Copy to move it to another PC, Import with Use this identity, and the server directory"></p>
+<p align="center"><img src="images/settings-identity.png" width="720" alt="Settings, Identity and friends: your identity with Copy to move it to another PC, Import with Use this identity, and the server directory (the community network)"></p>
 
 - **Your identity** and its short id. **Copy to move it to another PC** copies it as text. Anyone with that text can sign in as you on every server, so keep it private.
 - **Import:** paste an identity copied from another PC and press **Use this identity**. Do this **before** connecting to any server on the new PC. Full steps: [Moving to another PC](Your-Account-and-Identity#moving-to-another-pc).
@@ -111,7 +111,7 @@ When a [chat](Chat) message pops up in the corner of the game, for each room: **
 
 ## Save game
 
-<p align="center"><img src="images/settings-save.png" width="720" alt="Settings, Save game: the save file's path and its XP, with Back up now, Import a save file, New rank 5 save and Open folder"></p>
+<p align="center"><img src="images/settings-save.png" width="720" alt="Settings, Save game: when it was last saved, its progress and backups, its path, Back up now and Open folder; and Bring in another save: From Ubisoft Connect, A save file and New rank 5 save"></p>
 
 Where your save is and how much XP it has (rank 5 is 6,600 XP; it says when it's below rank 5).
 
@@ -134,7 +134,7 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 ## Advanced
 
-<p align="center"><img src="images/settings-advanced.png" width="720" alt="Settings, Advanced: the Hooks card with All hooks and a checkbox per hook, and Write the game's data version"></p>
+<p align="center"><img src="images/settings-advanced.png" width="720" alt="Settings, Advanced: the Hooks card with All hooks and a switch for each hook"></p>
 
 **Leave these alone unless you're debugging, or someone helping you asks.**
 
@@ -143,13 +143,13 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 ## Display
 
-<p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: Size, with minus and plus buttons, 100 %, and Full screen (F11)"></p>
+<p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: the Look (Dark, Light, As the system), and Size, with minus and plus buttons, 100 % and Full screen (F11)"></p>
 
 Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
 
 ## Feedback
 
-<p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, and Report a problem with Send feedback"></p>
+<p align="center"><img src="images/settings-feedback.png" width="720" alt="Settings, Feedback: While you play, After a game, Report a problem with Send feedback, and Your reports"></p>
 
 - **While you play: Send the game's diagnostics to the server.** The game sends the server its warnings, errors and network events, and what it's doing (a few lines a minute at most), so the server's admins can see why a join or a connection failed. When something goes wrong, the server can also ask for the 15 minutes of the game's log before it, at most once an hour (never the whole log). Turning this off stops all of it.
 - **After a game: Ask me how my games went.** After a game where something went wrong, and now and then otherwise, the launcher asks how it went.

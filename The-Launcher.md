@@ -54,7 +54,7 @@ The overlay's **Match** tab does the same in the game: [The In-Game Overlay › 
 
 ### The server menu
 
-<p align="center"><img src="images/play-menu.png" width="720" alt="The server menu open: the network's servers, best first, each with region, host, ping and players online; the current one ticked and marked Best for you; Ping again; and a link to the Servers screen"></p>
+<p align="center"><img src="images/play-menu.png" width="720" alt="The server menu open on a group's network: its three servers, best first, each with region, name, host, ping and players online; the closest marked Best for you; Ping again; and a link to the Servers screen"></p>
 
 On a network of several servers (on the community network there's one), the network's servers, best first, with your ping and how many players are on each. **Pick one and you're switched there at once**, signed in with the same name and with your friends. If you have no account there yet, one is made for you with your usual name. **Ping again** measures again. The arrow keys and <kbd>Enter</kbd> work too.
 
@@ -62,11 +62,11 @@ For anything else (a server of your own, a LAN party, another group's network), 
 
 ### The Status tab
 
-Beside the launch bar are three tabs: **Status**, **Squad** and **Intel**. Status opens first when something needs fixing (it then says **Status · fix**), Squad otherwise.
+Beside the launch bar are two tabs: **Status** and **Squad**. Status opens first when something needs fixing (it then says **Status · fix**), Squad otherwise.
 
 **Status** is the launcher's checklist. When everything is fine it shows a short summary; when something isn't, it shows only the problems, each with a button that fixes it.
 
-<p align="center"><img src="images/status-problem.png" width="720" alt="The Play screen with 1 thing to fix: the Status card lists an Unencrypted connection note and No save game yet, with a Set up a save button, Fix everything, All checks, Check again and Connection test"></p>
+<p align="center"><img src="images/status-problem.png" width="720" alt="The Play screen with 1 thing to fix: the Status tab lists a Playing through NordVPN note and No save game yet, with Set up a save, All checks, Check again, Connection test and Fix everything; the Play button has become Set up a save"></p>
 
 - **Fix everything** runs the whole setup again on the current server: client, account, network and save.
 - **All checks** lists every check, green ones too (**Show less** folds it back).
@@ -85,9 +85,9 @@ Under them:
 - **Global · latest** (on the community network): the newest message in [Chat](Chat), and **Open Chat**.
 - Friend requests waiting for you, and **Friends, requests and blocked players ›**, which opens the [Friends](#friends) screen.
 
-### The Intel tab
+### The server's news
 
-The server's news, turning every 8 seconds; the arrows and dots step through it. **View all** opens the [Intel](#intel) screen.
+Under the launch bar, **Intel** shows the server's news, a new item every 8 seconds. **All news** opens the [Intel](#intel) screen.
 
 ### The activity bar
 
@@ -95,7 +95,7 @@ Anything that takes a while shows in one bar along the bottom: switching servers
 
 When something fails, the bar turns red and stays until you close it:
 
-<p align="center"><img src="images/activity-error.png" width="720" alt="The activity bar along the bottom: Couldn't switch to blacklist.example.invalid, with the reason, and Steps, Try again, Copy details and a close button"></p>
+<p align="center"><img src="images/activity-error.png" width="720" alt="The activity bar along the bottom: Couldn't install the client, with the reason, Try again, Copy details and a close button"></p>
 
 - **Try again** repeats it.
 - **Copy details** copies the steps and the error, to paste into an issue or a chat.
@@ -135,7 +135,7 @@ Straight after you block someone, **Undo** takes it back. More: [Friends and Inv
 
 ## Servers
 
-<p align="center"><img src="images/servers.png" width="720" alt="The Servers screen: the network in use, Use another network, A server of your own with recent servers, and On your network with Find on my network"></p>
+<p align="center"><img src="images/servers.png" width="720" alt="The Servers screen: the network in use, Use another network, A server of your own with a recent server, and On your network with Find on my network"></p>
 
 The community server is set up for you, and a network's servers are in the server menu on the Play screen. This screen is for the rest:
 
@@ -152,7 +152,7 @@ On the community network: Global, your lobby, and messages with friends. See [Ch
 
 ## Intel
 
-<p align="center"><img src="images/news.png" width="720" alt="The News screen: the current server's news items, each with Read more"></p>
+<p align="center"><img src="images/news.png" width="720" alt="Intel, Briefings: the server's news, one open to read, each with Read"></p>
 
 Two tabs:
 
@@ -174,7 +174,7 @@ On the community network: write to its admins about anything, with the game's or
 
 ## Host
 
-<p align="center"><img src="images/host.png" width="720" alt="The Host screen: Run a server on this PC, with Listen on, Public address, Trusted subnet, the community API switches and Start server; and Manage a server, with an address, an admin key and Connect"></p>
+<p align="center"><img src="images/host.png" width="720" alt="The Host screen: Run a server on this PC, with Download the server, and Manage a server, with its address, an admin key and Connect"></p>
 
 Opened from **Servers › Host a server**. Run a 5th Echelon server on this PC for your group, or manage a server you run elsewhere. See [Hosting a Server](Hosting-a-Server#on-windows-from-the-launcher).
 

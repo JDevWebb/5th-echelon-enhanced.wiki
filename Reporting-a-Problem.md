@@ -8,7 +8,7 @@ A problem with another player (cheating, griefing, their name)? Use **Report** i
 
 **Settings › Feedback › Send feedback.** It goes to the admins of the server you play on, who see it next to what the server saw at that moment, with your logs if you agree.
 
-<p align="center"><img src="images/feedback-dialog.png" width="720" alt="How did that go? Good or Not great, What went wrong with tickboxes, Anything else, Send my logs too, and Send and Not now"></p>
+<p align="center"><img src="images/feedback-dialog.png" width="720" alt="How did that go? Good or Not great, What went wrong with switches, Anything else, and Send my logs too"></p>
 
 - **Good** or **Not great**.
 - **What went wrong?** Tick any: *Couldn't join a match or a friend*, *Lag, or things out of sync*, *Lost the connection*, *The game crashed or froze*, *"Different version of the game"*, *Couldn't sign in*, *Something else*.

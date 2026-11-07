@@ -9,7 +9,7 @@
 This wiki is the help desk: how to get playing, what every screen and setting does, and what to do when something goes wrong. It describes **version 0.5.0**.
 
 <p align="center">
-  <img src="images/play-ready.png" width="720" alt="The launcher's Play screen: the server card, Ready to play, the Play button, and the Status, Friends and Server news cards">
+  <img src="images/play-ready.png" width="720" alt="The launcher's Play screen: the server card, the Play button with Ready to play, the server's news, and the Squad tab with friends online and what's being played">
 </p>
 
 ## Start here
