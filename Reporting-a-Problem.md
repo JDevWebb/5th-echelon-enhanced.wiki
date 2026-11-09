@@ -32,9 +32,13 @@ After a game where something went wrong (a crash, a refused sign-in, a failed jo
 
 While a [beta feature](Launcher-Settings#beta-features) is on, the launcher sends the game's full log by itself each time the game closes, without asking, hidden as below. These go to the admins apart from your own reports (they don't count towards your reports a day). Turning the betas off stops it.
 
-### When the game crashes
+### When the game crashes or freezes
 
-From 0.4.5 the game writes what it crashed on to `bl-tracing.log`: a line from `hooks::crash` with the error, where in the game it happened, and what was on the stack. Send a report straight after a crash, so the log with that line goes with it.
+The game writes what it crashed on to `bl-tracing.log`: the error, where in the game's code it happened, and from 0.5.0 the details a fix needs (the processor's registers there, its callers, and what the game was doing: in a match or not, the mode and map, how long since its last save). A freeze writes where it was stuck.
+
+**From 0.5.0, crashes are reported by themselves.** The next time the game starts, it sends the server it signs in to the previous run's crashes and freezes: those details, and which of 5th Echelon's crash fixes went in and how often each kept the game going. That's how a crash gets fixed even when nobody sends a report, and how the admins see that a fix works. It's hidden the same way as a report (below), only the server's admins see it, and it's part of the game's diagnostics: **Settings › Feedback › Send the game's diagnostics to the server** turns it off.
+
+A report of your own still helps, sent straight after a crash: say what you were doing, and the log goes with it.
 
 ### The 15 minutes before a problem
 
