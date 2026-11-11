@@ -13,7 +13,7 @@ Blacklist runs under Proton (Steam) or Wine (Lutris, Heroic…), and 5th Echelon
    On a Steam Deck, do this in **Desktop Mode** (Steam button › Power › Switch to Desktop).
 2. **Never started the game on this PC? Start it once from Steam, then quit.** Proton creates the game's Wine files only on the first start, and your save goes in there. Until then the Status tab says **Start the game once first**.
 3. **Choose a server and press Connect**, as on Windows ([Getting Started](Getting-Started)).
-4. **Press Play.** Steam games start through Steam, with Proton. Other installs start with `wine` in their own prefix, or from the app you installed them with.
+4. **Press Play.** Steam games start through Steam, with Proton. A Proton prefix made outside Steam (`umu-run`, or Lutris and Heroic with a Proton runner) starts with `umu-run`, in the Proton that made it (from 0.5.0; install [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher) if the Status tab asks for it). Other installs start with `wine` in their own prefix, or from the app you installed them with.
 
 **On a Steam Deck** you need Desktop Mode only for the setup. The client is installed in the game's own folder, so afterwards just play from your library in **Game Mode**.
 
@@ -73,5 +73,7 @@ Saved passwords stay readable in `uplay.toml` on Linux (Wine prefixes can't shar
 | **"The Splinter Cell Blacklist service is not available"** | The 5th Echelon client isn't installed in this copy: press **Fix everything** in the launcher. Check **Settings › Game** shows the copy you actually play |
 | The game freezes at the start | [CPUs with more than 16 threads](#cpus-with-more-than-16-threads) |
 | **Start the game once first** won't go away | Start the game from Steam and quit it from its main menu, then **Check again**. Check the launcher found the right Steam library |
+| A Lutris or Heroic game with a Proton runner hangs at the start | Install umu-launcher, so the launcher starts it with `umu-run` in its own Proton rather than the system's Wine |
+| **"No save game yet"** with the game outside its Wine prefix | Update to 0.5.0: it finds the save where Wine keeps it (the prefix in `WINEPREFIX`, or `~/.wine`) |
 | **"Couldn't start the game: couldn't run wine"** | The copy isn't from Steam, and `wine` isn't installed: start the game from the app you installed it with (Lutris, Heroic) |
 | The launcher won't open its window | It needs working graphics (OpenGL). In a virtual machine, turn on 3D acceleration or install its graphics driver |

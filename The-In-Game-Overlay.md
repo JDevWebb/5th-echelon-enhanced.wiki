@@ -2,6 +2,20 @@
 
 Press <kbd>F5</kbd> in the game to open the 5th Echelon overlay; <kbd>F5</kbd> or <kbd>Esc</kbd> closes it. On most laptops and some keyboards the top row controls brightness or volume, so press <kbd>Fn</kbd>+<kbd>F5</kbd>, turn on Fn Lock (often <kbd>Fn</kbd>+<kbd>Esc</kbd>), or choose another key in [Settings › Game](Launcher-Settings#game). The key opens it only while the game is in front: switching to another window closes it and frees the mouse. While it's open it has its own mouse cursor, and the game gets no mouse or keys.
 
+### With the keyboard or a controller
+
+From 0.5.0 the overlay works without a mouse too:
+
+| | Keyboard | Controller |
+|---|---|---|
+| Open and close | <kbd>F5</kbd> (<kbd>Esc</kbd> closes) | **View + Menu** together (Back + Start) |
+| Move | Arrow keys, or <kbd>Tab</kbd> | D-pad or left stick |
+| Press the button you're on | <kbd>Enter</kbd> or <kbd>Space</kbd> | **A** |
+| Back | <kbd>Esc</kbd> closes | **B** closes a menu or question, then the overlay |
+| Next or previous tab | | **RB** / **LB** |
+
+A green ring shows where you are. From the list of tabs, <kbd>→</kbd> (or right on the d-pad) goes into the tab's page. While the overlay is open the game sees the controller at rest, so you don't move or shoot behind it. On a Steam Deck the controller works as an Xbox controller; type in Chat or Find players with the Deck's keyboard (**Steam + X**).
+
 The header shows the version, and on the right **Connected · &lt;ping&gt; ms · &lt;server&gt;**, or **Not connected**.
 
 The overlay is drawn at your screen's own size, so its text stays sharp below 1080p too. It's on by default; turn it off, or choose its key, in [Settings › Game](Launcher-Settings#game) (**In-game overlay, opened with**).

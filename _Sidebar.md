@@ -31,5 +31,6 @@
 
 **Links**
 - [Latest release](https://github.com/JDevWebb/5th-echelon-enhanced/releases/latest)
+- [Ask a question](https://github.com/JDevWebb/5th-echelon-enhanced/discussions/categories/help)
 - [Report a problem](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose)
 - [README](https://github.com/JDevWebb/5th-echelon-enhanced#readme)

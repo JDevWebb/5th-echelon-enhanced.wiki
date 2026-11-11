@@ -23,7 +23,7 @@ For people running a server. Player-side problems are on [Troubleshooting](Troub
 | "ports already in use" | Another program holds a port (often a web server on 80). Stop it, or put the server [behind a reverse proxy](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/reverse-proxy.md); `--force` overrides the check |
 | "this release isn't signed" | An older release; `--allow-unsigned` installs it on its checksum alone |
 | The installer refuses the domain name | A game server's name can be at most 27 characters |
-| `--status` shows the server delisted, or the updater failed | See **Updates** in the admin UI, or `cat /var/lib/5th-echelon-update/update-status.json`. The previous release is kept in `/opt/5th-echelon/previous/` |
+| `--status` shows the server delisted, or the updater failed | See **Releases** in the admin UI, or `cat /var/lib/5th-echelon-update/update-status.json`. The previous release is kept in `/opt/5th-echelon/previous/` |
 | `--status` says *Programs: not checked yet* after updating to 0.4.2 | Run the installer once more (`sudo bash install-server.sh`): it turns the check on, and keeps settings, accounts and keys |
 | The program check says a program doesn't match the release | The program isn't the one the release key signed. A build of your own (`--binary`) shows as unverified instead. Otherwise, find out what changed it, and run the installer again to put the signed release back |
 | SSH stopped answering after `harden-host.sh` | Wait 10 minutes (the change undoes itself unless confirmed), or use your provider's console. After moving SSH, connect with `-p` and the new port |

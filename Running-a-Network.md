@@ -94,7 +94,7 @@ Servers in a network update themselves:
 
 Players' launchers show when their server updates, in their own time zone. Admins can pause, pin, halt or roll back in the admin UI. A server that doesn't install updates (`--no-auto-update`), or still runs an old release a day after a rollout, leaves the directory. No update starts on a server during its [maintenance window](#maintenance-windows).
 
-**Each server checks its own programs** against the release's signed checksums before it starts. The result is in the admin UI's **Updates** page (the **Program** column) and in `install-server.sh --status`, and a program that doesn't match the signed release raises an alert. It never stops a server starting.
+**Each server checks its own programs** against the release's signed checksums before it starts. The result is in the admin UI's **Releases** page (the **Program** column) and in `install-server.sh --status`, and a program that doesn't match the signed release raises an alert. It never stops a server starting.
 
 > **Note:** **After each server has updated to 0.4.2, run the installer on it once more** (`sudo bash install-server.sh`; it keeps settings, accounts and keys). The update only replaces the programs; the installer turns on the program check, larger uploads for players' reports (8 MB, 3 minutes), BBR for TCP and the admin UI's compression, and backups if `/etc/5th-echelon/backup.env` exists.
 
@@ -121,7 +121,11 @@ A replaced server stands down when it's back; moving the coordinator home is you
 
 ## The admin UI
 
-In the launcher's look: an icon rail on the left, and each page opens with its key numbers and actions. **Bandwidth** and **Activity** are tabs under **Network**, the audit log is under **Security**. Light or dark: the button at the foot of the rail switches between the system's choice, light and dark. **Live** shows every game open now on every server: the map and mode, public or private, the host, and everyone in it with their ping and whether the relay carries them.
+In the launcher's look, redrawn for 0.5.0: a side menu in groups (**Support**: Support, Reports, Chat and names; **Network**: Overview, Servers, Live matches, Sessions, Traffic; **Game health**: Crashes; **Operations**: Releases, Roadmap, Alerts, Admins and security), and a top bar with **Find a player** (by name, account number or identity; <kbd>/</kbd> jumps to it), who's playing now, and light or dark.
+- **Inbox** (the first page) gathers everything waiting on an admin: support conversations, players' reports, reported chat messages, new crashes and open alerts, newest first. Pick one to deal with it beside the list (<kbd>j</kbd> and <kbd>k</kbd> step through, <kbd>o</kbd> opens it on its own page); the side menu counts what's waiting.
+- **A player's page** (from Find a player, or any name): who they are and their state at a glance, what you can do (kick, ban, rename or ask them to, reset their password, allow other builds, delete the account), and tabs for their last 5 days of activity, their sessions, moderation, fair play and loadouts.
+- **Live matches** shows every game open now on every server: the map and mode, public or private, the host, and everyone in it with their ping and whether the relay carries them.
+- **Traffic** has Live traffic, Bandwidth and Activity as tabs; **Admins and security** has the audit log.
 
 Turned on with `--metrics-domain`, served only through Cloudflare, with an Origin CA certificate:
 
@@ -141,7 +145,7 @@ Step by step: [docs/operations.md › The admin UI](https://github.com/JDevWebb/
 
 ### Maintenance windows
 
-On the **Updates** page, book a time a server, several, or the whole network (the coordinator itself) will be down: the start in your own time (with UTC beside it), how long, and a note for players, e.g. "Moving to a faster machine". A preview shows what players will read. Booking only warns players; the work is yours to do.
+On the **Releases** page, book a time a server, several, or the whole network (the coordinator itself) will be down: the start in your own time (with UTC beside it), how long, and a note for players, e.g. "Moving to a faster machine". A preview shows what players will read. Booking only warns players; the work is yours to do.
 
 - **Launchers** show it under **Play** on the day, or from 12 hours before, in each player's own time, and tag the server in the server menu. From 30 minutes before they offer a server that stays up, and while the server is down, **Play** waits.
 - **The game's overlay** warns 10 minutes before, with the note.
@@ -166,10 +170,17 @@ From 0.5.0, with every server on 0.5.0. None of the players' checks acts on its 
 - **Report a player:** players report someone from their overlay's **Match** tab (who's in their match, or was in the last 30 minutes), with why and what happened. Reports arrive in **Reports** with the server's log of the reporter's session, the room and the player, and show on **Sessions**. One report of a player every 6 hours from each reporter.
 - **What the game checks:** a game whose clocks run faster than real time (a speed hack), or whose code isn't as it shipped, tells its server; it shows on **Sessions**.
 - **The game's files:** a game signs in with one-way hashes of the game's own files that change play (executables, DLLs, Ubisoft's DLL, script and data packages) and the names of other such files beside them. **Sessions** shows *Game files differ* for a player whose copy of a file fewer than 3 others share, once 10 players or more said that file (an edited file, or a crack's DLL; Steam and Ubisoft Connect copies each have their own common hashes), and notes a rare file beside the game (a loose `.ini` override). A modified add-on can send anything: evidence, not proof.
-- **Stats far from normal:** the admin UI's **Leaderboards** tab lists stat gains far past what the network's players make in a minute of play, and records far past everyone's, each named in the game's own words (*Kills · SvM Classic · Spies vs Mercs, per game mode*), with **Remove stats**. Its mode list names the five Spies vs Mercs modes.
+- **Stats far from normal:** **Players › Leaderboards** lists stat gains far past what the network's players make in a minute of play, and records far past everyone's, each named in the game's own words (*Kills · SvM Classic · Spies vs Mercs, per game mode*), with **Remove stats**. Its mode list names the five Spies vs Mercs modes.
 - **Hosts whose matches end early:** **Sessions** flags a host who ended three matches, with players in them, within two minutes of the round starting.
 - **Witness reports:** players' games tell their server of other players moving faster than the game allows. **Sessions** shows a player as a problem only once two witnesses on different PCs and networks saw it, in two matches.
 - **Bans hold for the PC:** the launcher and the game send one-way hashes of the PC's hardware ids when they sign in, and the server adds a hash of the player's network (never the address). Servers keep them in memory only; the coordinator keys them again with a secret of its own, for 180 days after a player was last seen or while a ban runs. A player whose PC shares two ids with a banned player's is banned too, for as long as that ban runs: *Banned for their PC* on their player page. One id in common, a new account on a virtual machine, or a new account that looks like a banned player back (the same network, mostly the same friends) is only flagged there for you. The page says what a PC shares, never the ids.
+
+### Crashes
+
+From 0.5.0, players' games send the previous run's crashes and freezes when they next start (with the diagnostics agreement, redacted on the PC), so a crash that closed the game is seen even when nobody sends a report. **Crashes** groups them by where in the game's code they happened, with the players hit, how often each ended the game, the releases, and the latest one's details: what the game was doing (match, mode, map, time since its last save), the registers and the code there, and its callers.
+- Mark a group **fixed** in a release (it shows if it comes back), **known** or **watching**.
+- A new crash that hits three players in a day raises an alert, as does a fixed one coming back.
+- The page also shows how often each of the add-on's crash fixes kept a game going, and the game builds where one didn't go in.
 
 ### Match recordings and replays
 

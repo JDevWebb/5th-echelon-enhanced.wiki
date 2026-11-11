@@ -27,6 +27,8 @@ Private matches (co-op and Spies vs Mercs) stay private: only invited players ge
 
 > **Tip:** **Join invites automatically** (Settings › Game) accepts invites as soon as they arrive.
 
+**In a party?** From 0.5.0, a party leader who accepts an invitation into a friend's private match keeps the party: the members who are the host's friends come along, and the others still need the host's own invitation. After the match the party comes back together.
+
 ### "Couldn't invite &lt;name&gt;"
 
 *Host or join a match first, then try again.* Invites need a lobby or match to invite into.

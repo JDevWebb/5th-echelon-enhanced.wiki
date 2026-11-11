@@ -78,6 +78,8 @@ The game isn't using the 5th Echelon client. Check:
 - **Settings › Game** shows the copy you actually play, if you have more than one;
 - your antivirus didn't remove the DLL ([Antivirus Warnings](Antivirus-Warnings)).
 
+**Only on the second PC behind the same router, after signing in?** Before 0.5.0 the game always reached the servers from port 3074, and some routers drop the second PC's connection when another already holds that port to the same server. 0.5.0 uses a port the system picks: update the launcher and press **Play**. (`FixedServerPort = true` under `[Networking]` in `uplay.toml` keeps 3074, for a router forwarded to it by hand.)
+
 ### The game freezes at the start (Linux, Steam Deck)
 
 On a CPU with more than 16 threads, add the Steam launch option: [CPUs with more than 16 threads](Linux-and-Steam-Deck#cpus-with-more-than-16-threads).
@@ -101,6 +103,19 @@ An update brought new game options: choose them in the **New game options** wind
 | *The server address is too long for the game* | Use the server's IP address, or a name of at most 27 characters |
 | *Original library not found* / *uplay_r1_loader.orig.dll is invalid* | The game's original DLL is missing or wrong. Verify the game's files in Steam or Ubisoft Connect, then **Fix everything** |
 | *Config couldn't be loaded* | `uplay.toml` in the game folder is damaged. Press **Fix everything**; the launcher keeps a damaged file as `uplay.toml.broken` and writes a new one |
+
+### The game crashes
+
+0.5.0 patches five crashes in the game's own code as the game starts (its files are never changed), on DirectX 9 and 11:
+- destroying mercs' tagging devices with EMP or the overcharge suit;
+- going back to the lobby after a match, most often after Play SvM;
+- co-op, a minute or two after a mission ends;
+- opening **Customize Gear**, or loading the hub;
+- a player's navigation disrupted (a jammer, an EMP) while they hold no item.
+
+Update the launcher and press **Play**. A crash that still happens is sent to the server's admins the next time the game starts, with where it happened ([Reporting a Problem › When the game crashes or freezes](Reporting-a-Problem#when-the-game-crashes-or-freezes)); a report of your own saying what you were doing helps most.
+
+Should a crash fix ever be the problem itself: `DisableCrashFixes = true` in the game folder's `uplay.toml` (near the top, above the first line in square brackets, with the game closed) turns them all off, and `DisableUmdReadFix = true` only the lobby-return one.
 
 ### The game closes at once with 0xC0000142
 

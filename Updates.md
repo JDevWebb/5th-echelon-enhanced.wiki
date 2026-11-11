@@ -28,6 +28,8 @@ Press **Update**. If it says *"… is the latest: the server needs one that hasn
 
 Servers in a network update themselves: one server first, watched for a while, then the rest when they're quiet. While a release goes out, a notice under the launch bar says when **your** server updates and is back, in your own time zone, and that you can keep playing until then. If your server is already on a newer version than your launcher, it offers **Update and restart**.
 
+**0.5.0 and the community network:** in 0.5.0's update window the community network moves to one matchmaking server (in Canada) that everyone signs in to, and the servers in Europe and Oceania become relays your game picks the nearest of. Your account, name, friends, blocks and stats move with you, and the launcher moves you over by itself the first time it starts after the move. More: [Servers and Networks](Servers-and-Networks).
+
 Booked maintenance shows the same way, on the day or from 12 hours before: see [The Launcher › Maintenance](The-Launcher#maintenance).
 
 ## Development builds

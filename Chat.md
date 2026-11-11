@@ -24,6 +24,12 @@ Press <kbd>F5</kbd> (or your overlay key) › **Chat**: the same rooms, with a b
 
 New messages pop up at the top right as [Settings › Notifications](Launcher-Settings#notifications) says, for each room: **Never**, **Only mentions**, **Outside matches** or **Always**. Unless you change it, Global pops up outside matches, and Lobby and your friends always. Several messages close together show as one ("3 new messages").
 
+### The game's own chat in a match
+
+The game has its own chat in a match too, on every server: <kbd>Y</kbd> for everyone, <kbd>T</kbd> for your team (Options › Controls changes them). The game sends a player's lines only to the host, and before 0.5.0 the host showed them but passed them on to nobody: with three or more players, only the host read anyone else's. From 0.5.0 the host's game passes each line on, team chat to the team only (thanks to mpw). Only the host needs 0.5.0. `ChatRelay = false` near the top of `uplay.toml` (above the first line in square brackets) turns it off.
+
+This chat stays inside the match: it isn't kept, and the rooms above, their rules and their reporting don't apply to it.
+
 ## On a message
 
 Right-click the name:

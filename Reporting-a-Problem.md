@@ -66,6 +66,8 @@ Only the admins of the server you send it to can read it.
 
 ## 2. Open an issue
 
+**Just a question?** Ask in [Discussions › Help](https://github.com/JDevWebb/5th-echelon-enhanced/discussions/categories/help) (or [Hosting a server](https://github.com/JDevWebb/5th-echelon-enhanced/discussions/categories/hosting-a-server) for your own server). Issues are for something that's broken.
+
 [Open an issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) and pick the form that fits:
 
 | Form | For |
