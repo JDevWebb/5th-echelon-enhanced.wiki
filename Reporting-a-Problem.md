@@ -22,7 +22,7 @@ The activity bar shows the upload; *Thanks! Your report is with the server's adm
 
 ### Support (community network)
 
-On the community network, the launcher's **Support** page writes to its admins about anything, not just one game: a question, a problem that keeps happening, something about your account. Tick the game's or the launcher's log to send it too (hidden as below first). The admins answer on the same page; the launcher shows a notice, and the game's overlay tells you, when they do. Your messages are signed with your identity, so only you can read the conversation.
+On the community network, the launcher's **Support** page writes to its admins about anything, not just one game: a question, a problem that keeps happening, something about your account. Tick the game's or the launcher's log to send it too (hidden as below first). The admins answer on the same page; when they do, the launcher shows a notice and a dot on **Support** until you've read it, and the game's overlay tells you. Your messages are signed with your identity, so only you can read the conversation.
 
 ### The launcher asks by itself
 

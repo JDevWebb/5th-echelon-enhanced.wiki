@@ -12,7 +12,7 @@ Blacklist's matches run **peer to peer**: your game talks straight to the other 
 2. **A router port.** The client asks your router to forward the match port (UDP 13000) while the game runs, using UPnP or NAT-PMP, when your router allows it. It's removed when the game closes.
 3. **The relay.** When neither works (mobile hotspots, carrier-grade NAT from some ISPs, strict routers, some VPNs), your match goes **through the server's relay**. It adds a little delay; nothing else changes. The relay carries only your game's players: the players in your party or match, a public match's host you're joining, and players you invited or who invited you. Nobody else can send anything to your game through it.
 
-On the community network, the NAT helper and relay are the ones nearest you (Europe, North America or Oceania): the launcher pings each and the game uses the nearest, by itself.
+On the community network, the NAT helper and relay are the ones nearest you (Europe, North America, South America, Asia or Oceania): the launcher pings each and the game uses the nearest, by itself.
 
 The overlay's **Server** tab (<kbd>F5</kbd>) shows which one you got, under **Other players reach you**.
 

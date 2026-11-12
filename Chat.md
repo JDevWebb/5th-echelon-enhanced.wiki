@@ -16,7 +16,7 @@ From 0.4.6, the community network has text chat, in the launcher and in the game
 
 ## In the launcher
 
-The **Chat** page on the left: Global, with who's online beside it, Lobby while you're in one, and **Messages**, your conversations with unread counts and your friends to start one with. The rail shows how many direct messages and mentions you haven't seen, and the taskbar flashes for them when the launcher is behind other windows.
+The **Chat** page on the left (from 0.5.0, Comms): the rooms across the top as frequencies, **// Global** with how many are on, **// Lobby** while you're in one, then each friend you're writing to with their unread, and **+ Message** to start one. A sender's lines sit together under their name, with a line for each day and one where the messages you haven't seen start. **Lobby** says who joined and left, and tags a line typed in the game **IN GAME**. Beside Global, the **Roster** lists who's on (behind a Roster button in a narrower window). The side menu shows a dot for direct messages and mentions you haven't seen, and the taskbar flashes for them when the launcher is behind other windows.
 
 ## In the game
 
@@ -32,8 +32,8 @@ This chat stays inside the match: it isn't kept, and the rooms above, their rule
 
 ## On a message
 
-Right-click the name:
-- **Add friend**, **Block**, or (in the launcher, for a friend) **Message**.
+In the launcher, point at a line (or move to it with the keyboard) and its actions show as words; in the overlay, right-click the name:
+- **Add friend**, **Invite**, **Block**, or for a friend **Message**. Blocking takes their messages away at once.
 - **Report** the message, with a reason: the network's admins see it, and what came before it.
 - **Delete** a message of your own: it goes for everyone.
 
