@@ -106,12 +106,13 @@ An update brought new game options: choose them in the **New game options** wind
 
 ### The game crashes
 
-0.5.0 patches five crashes in the game's own code as the game starts (its files are never changed), on DirectX 9 and 11:
+0.5.0 patches six crashes in the game's own code as the game starts (its files are never changed), on DirectX 9 and 11:
 - destroying mercs' tagging devices with EMP or the overcharge suit;
 - going back to the lobby after a match, most often after Play SvM;
 - co-op, a minute or two after a mission ends;
 - opening **Customize Gear**, or loading the hub;
-- a player's navigation disrupted (a jammer, an EMP) while they hold no item.
+- a player's navigation disrupted (a jammer, an EMP) while they hold no item;
+- DirectX 11, when the game's window loses the focus or is covered while a video plays (seen on Intel graphics).
 
 Update the launcher and press **Play**. A crash that still happens is sent to the server's admins the next time the game starts, with where it happened ([Reporting a Problem › When the game crashes or freezes](Reporting-a-Problem#when-the-game-crashes-or-freezes)); a report of your own saying what you were doing helps most.
 
