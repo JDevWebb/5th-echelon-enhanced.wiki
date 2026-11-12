@@ -183,6 +183,6 @@ Witness reports and recordings work with DirectX 9 and 11.
 
 The launcher's version and whether it's up to date, with **Check for updates**, **What's new** (the latest release's highlights again), the source on GitHub and the release notes. Below that, who makes it:
 - **Developed by** JDevWebb, who builds the launcher, the servers and the game client, and runs the community network.
-- **Support the community servers:** 5th Echelon Enhanced is free, and always will be. If you'd like to, you can chip in towards hosting the community servers (a matchmaking server in Canada, and relays in Germany, Canada, California, Chile, Singapore and Australia: about US$40 a month) on [Ko-fi](https://ko-fi.com/jdevwebb). It's entirely optional, and there are no perks: everyone plays the same either way.
+- **Support the community servers:** 5th Echelon Enhanced is free, and always will be. If you'd like to, you can chip in towards hosting the community servers (a matchmaking server in Canada, and relays in Germany, Canada, California, Chile, Singapore and Australia: about US$50 a month) on [Ko-fi](https://ko-fi.com/jdevwebb). It's entirely optional, and there are no perks: everyone plays the same either way.
 - **Built on 5th Echelon:** unixoide created 5th Echelon, reverse-engineered the game's online services and wrote the original server, launcher and game hook.
 - **Contributors**, and every player who reports a problem, sends a log or tests a release.
