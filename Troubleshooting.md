@@ -116,6 +116,8 @@ An update brought new game options: choose them in the **New game options** wind
 
 0.5.2 adds one more: on **Silo**, an hour or more into a session, when the game couldn't open part of the map it was loading in the background (DirectX 9 and 11). It now tries again on the next frames.
 
+**With Fusion Fix installed, the game crashed a few seconds after it started** (0.5.0 to 0.5.3), started from **Play SvM**, **Play Co-op** or **Join**, or with the mouse turning beta on: Fusion Fix and 5th Echelon both change the same parts of the game, and Fusion Fix crashed when 5th Echelon's change went in first. From 0.5.4 Fusion Fix goes first, and both work with its default settings. On an older launcher, update it; or start with plain **Play**, or set `SkipIntro`, `SkipPressAnyKeyScreen` and `DisableNegativeMouseAcceleration` to 0 in `SplinterCellBlacklist.FusionFix.ini`.
+
 Update the launcher and press **Play**. A crash that still happens is sent to the server's admins the next time the game starts, with where it happened ([Reporting a Problem › When the game crashes or freezes](Reporting-a-Problem#when-the-game-crashes-or-freezes)); a report of your own saying what you were doing helps most.
 
 Should a crash fix ever be the problem itself: `DisableCrashFixes = true` in the game folder's `uplay.toml` (near the top, above the first line in square brackets, with the game closed) turns them all off, and `DisableUmdReadFix = true` only the lobby-return one.
@@ -188,6 +190,8 @@ Go through these in order:
 7. **Joins keep failing with different hosts?** From 0.5.2 your games move to the relay for the rest of the session after two hosts in ten minutes (while others got in), and the overlay says so.
 8. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
 9. **Try the other way round:** let the other player host.
+
+From 0.5.4, joining a host on another relay works when the host plays directly (their router forwards the game's port): before, the joiner's relay dropped the game's first packets, and the joiner's game opened a lobby of its own instead. And a lobby nobody can get into on a quiet night goes through the relay after three players fail to join it.
 
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
 
