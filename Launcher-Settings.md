@@ -53,7 +53,7 @@ On Linux with Steam it notes *"Runs through Steam and Proton; Play asks Steam to
 
 ## Network
 
-<p align="center"><img src="images/settings-network-test.png" width="720" alt="Settings, Network: Internet play set to Automatic with the router port option on; the connection test with all five parts passing; and the Network adapter card"></p>
+<p align="center"><img src="images/settings-network-test.png" width="720" alt="Settings, Network: Internet play set to Automatic with the router port option on; Check this network; the connection test with all eight parts passing; and the Network adapter card"></p>
 
 ### Internet play
 
@@ -152,7 +152,7 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 ## Display
 
-<p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: the Look (Dark, Light, As the system), and Size, with minus and plus buttons, 100 % and Full screen (F11)"></p>
+<p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: the Look (Dark, Light, As the system); Starting, with Start with Windows on and In the tray chosen; and Size, with minus and plus buttons, 100 % and Full screen (F11)"></p>
 
 **Look:** dark, light, or as your system is.
 
