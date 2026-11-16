@@ -94,6 +94,10 @@ Servers in a network update themselves:
 
 Players' launchers show when their server updates, in their own time zone. Admins can pause, pin, halt or roll back in the admin UI. A server that doesn't install updates (`--no-auto-update`), or still runs an old release a day after a rollout, leaves the directory. No update starts on a server during its [maintenance window](#maintenance-windows).
 
+**After a rollout that changes the server's settings** (0.5.2 does), run `install-server.sh` once on each machine, as for any change of settings: for 0.5.2 it adds the HTTPS tunnel's route to Caddy, keeps Ubuntu's needrestart from restarting the services after a library update (that dropped every game on a server), and hands the system's reboots to the server (below). The updater installs the programs but doesn't re-run the installer.
+
+**The system's reboots** (from 0.5.2) happen only when nobody is on the server: in its quiet hours (set on the server's page, or learned from four weeks of play), or in a booked window. The server drains for 20 seconds, checks again, and has its updater reboot it. A reboot pending over three days is flagged on the server's page, with **Reboot when empty, any hour**.
+
 **Each server checks its own programs** against the release's signed checksums before it starts. The result is in the admin UI's **Releases** page (the **Program** column) and in `install-server.sh --status`, and a program that doesn't match the signed release raises an alert. It never stops a server starting.
 
 > **Note:** **After each server has updated to 0.4.2, run the installer on it once more** (`sudo bash install-server.sh`; it keeps settings, accounts and keys). The update only replaces the programs; the installer turns on the program check, larger uploads for players' reports (8 MB, 3 minutes), BBR for TCP and the admin UI's compression, and backups if `/etc/5th-echelon/backup.env` exists.
@@ -143,12 +147,19 @@ sudo bash install-server.sh --add-admin yourname    # prints a one-time setup li
 
 Step by step: [docs/operations.md › The admin UI](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#the-admin-ui).
 
+### Notices to every player
+
+**Updates › Notices to every player:** post a one-line notice (**Known issue**, **Fixed** or **News**: a known problem, a fix, news of a hotfix), edit it or end it; it can end by itself after a few hours or days. Three can be live at once. Every launcher shows them above **Play** within a minute, and each server passes them to its games' overlay to show once. Each post, edit and end is in the audit log.
+
 ### Maintenance windows
 
-On the **Releases** page, book a time a server, several, or the whole network (the coordinator itself) will be down: the start in your own time (with UTC beside it), how long, and a note for players, e.g. "Moving to a faster machine". A preview shows what players will read. Booking only warns players; the work is yours to do.
+On the **Releases** page, book a time a server, several, or the whole network (the coordinator itself) will be down: the start in your own time (with UTC beside it), how long, and a note for players, e.g. "Moving to a faster machine". A preview shows what players will read. The work is yours to do.
+
+**Who can play** (from 0.5.2): **Only testers** (ticked by default for new windows) closes the server, or the whole network, to everyone but testers while the window is under way: sign-ins and the API are refused, and the players on are signed out as it starts. Make a player a tester on their page (**Moderation › During maintenance**). Untick it for a window that only warns, as before. The server keeps the windows on disk, so the closure holds through a restart while the coordinator is down.
 
 - **Launchers** show it under **Play** on the day, or from 12 hours before, in each player's own time, and tag the server in the server menu. From 30 minutes before they offer a server that stays up, and while the server is down, **Play** waits.
-- **The game's overlay** warns 10 minutes before, with the note.
+- **The game's overlay** warns 10 minutes before, with the note (*Closing for maintenance* when it keeps all but testers out), and says *Closed for maintenance* once it has.
+- **A closed server's launchers** say *Closed for maintenance until …* in the player's time, wait, and sign in again every minute; Support still works.
 - **No update starts** on a server during its window, or the network's.
 
 Cancelling a window takes it off launchers within a minute. More: [docs/operations.md › Maintenance windows](https://github.com/JDevWebb/5th-echelon-enhanced/blob/main/docs/operations.md#maintenance-windows).

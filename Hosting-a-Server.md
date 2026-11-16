@@ -22,7 +22,7 @@ Players need to reach these on the server:
 | Port | Protocol | What |
 |---|---|---|
 | 80 | TCP | The game's online configuration, and the community API. **The game always uses port 80** |
-| 443 | TCP | The launcher's API over HTTPS (with the Linux installer's Caddy) |
+| 443 | TCP | The launcher's API over HTTPS (with the Linux installer's Caddy), and from 0.5.2 the game's traffic for players whose network blocks UDP (`/tunnel`) |
 | 8000 | TCP | Content (multiplayer balancing) |
 | 21126 | UDP | Game login |
 | 21127 | UDP | Game service |

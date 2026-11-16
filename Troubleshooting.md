@@ -114,6 +114,8 @@ An update brought new game options: choose them in the **New game options** wind
 - a player's navigation disrupted (a jammer, an EMP) while they hold no item;
 - DirectX 11, when the game's window loses the focus or is covered while a video plays (seen on Intel graphics).
 
+0.5.2 adds one more: on **Silo**, an hour or more into a session, when the game couldn't open part of the map it was loading in the background (DirectX 9 and 11). It now tries again on the next frames.
+
 Update the launcher and press **Play**. A crash that still happens is sent to the server's admins the next time the game starts, with where it happened ([Reporting a Problem › When the game crashes or freezes](Reporting-a-Problem#when-the-game-crashes-or-freezes)); a report of your own saying what you were doing helps most.
 
 Should a crash fix ever be the problem itself: `DisableCrashFixes = true` in the game folder's `uplay.toml` (near the top, above the first line in square brackets, with the game closed) turns them all off, and `DisableUmdReadFix = true` only the lobby-return one.
@@ -179,11 +181,13 @@ Go through these in order:
 3. **Same launcher version?** Both press **Check for updates** in Settings › About.
 4. **Is the host reachable?** On the **host's** PC, close the game and run the connection test. Look at **How players reach this PC**:
    - **Direct** or **Through the server's relay**: fine.
-   - **Direct, router port opened …, but the server's packet still didn't arrive**: set **Settings › Network › Internet play** to **Always through the server**, then try again.
+   - **Direct, router port opened …, but the server's packet still didn't arrive**: from 0.5.2 the server notices this by itself and relays the host. On an older release, set **Settings › Network › Internet play** to **Always through the server**, then try again.
+   - **Windows Firewall** warns: press **Allow the game**.
 5. **A VPN on?** A VPN that sends all traffic through it (NordVPN and the like) works but goes through the relay. Turn it off while you play if you can, and **Check again**.
-6. **Two PCs on one home connection?** Before 0.4.5 the server could give the second game the first one's address, and joins between the two failed. 0.4.5 (on the server too) gives each game its own; until then, turning on UPnP on the router helps.
-7. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
-8. **Try the other way round:** let the other player host.
+6. **Two PCs on one home connection?** From 0.5.2 both play on the same relay: the second PC is told to forward another port, and if the router still lets nothing through, its game goes over HTTPS by itself. Turning on UPnP on the router helps either way.
+7. **Joins keep failing with different hosts?** From 0.5.2 your games move to the relay for the rest of the session after two hosts in ten minutes (while others got in), and the overlay says so.
+8. **Firewall software** other than Windows' own (in a security suite, say) may block the game's UDP traffic. Allow `Blacklist_DX11_game.exe` (or `Blacklist_game.exe`), or test with **Always through the server**.
+9. **Try the other way round:** let the other player host.
 
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
 
@@ -207,6 +211,8 @@ Players whose game **data** differs can't join each other. It's almost always a 
 - For a game with a friend, use an invite instead.
 - **Each mode is its own search:** the game only finds matches of the mode you picked (Blacklist, Classic, Team Deathmatch…). From 0.4.6 the overlay says when nobody hosts yours but someone hosts another: *Nobody is hosting &lt;mode&gt; right now*, and which mode is open.
 - **Nobody joins the lobby you're hosting:** others find it when they search; wait a few minutes, or invite friends.
+- **Every match is under way:** a round can't be joined once it's started. From 0.5.2 the overlay says *the match is under way*; pick it in the overlay's **Matches** tab to be taken in when its round ends.
+- **Quick match keeps putting you in someone's lobby:** before 0.5.2, an invitation you hadn't accepted answered your searches for five minutes, even after **New match**. 0.5.2 drops waiting invitations when you ask for a new match or join a room.
 
 ### "Searching" never ends
 

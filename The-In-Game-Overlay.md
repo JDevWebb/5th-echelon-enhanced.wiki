@@ -97,6 +97,7 @@ From 0.5.0, on a 0.5.0 server: who's in your match, and who was in your matches 
 | **Direct, router port opened** | Your router forwards the game's port: the best case |
 | **Direct, local network** | Players on your own network reach you directly |
 | **Through the server's relay** | Your router can't be reached from outside, so your matches go through the server. Works fine, with a little more delay |
+| **Through the relay (…), over HTTPS (slower than usual)** | Your network blocks the game's traffic (or you chose **Always go through HTTPS**), so it goes through the server over HTTPS. See [Playing Over the Internet](Playing-Over-the-Internet#where-the-games-traffic-is-blocked-https) |
 | **Direct, no router port open … others may not be able to join you** | Nothing forwards the port, and the relay isn't in use. If friends can't join you, set Internet play to **Always through the server** ([Settings › Network](Launcher-Settings#internet-play)) |
 | **Local address only (NAT traversal is off)** | Internet play is set to **LAN or VPN only** |
 | **Asking the server for this PC's public address...** | Still finding out; it settles in a few seconds |
@@ -117,6 +118,7 @@ Short notices appear at the bottom of the screen for a few seconds:
 
 A card above them says what just went wrong, and why, for 15 seconds:
 - **Couldn't join: …**: a full lobby, a locked or closed one, or different game data (and whose game has the mod).
+- **The match is under way**: your search found nothing because every open match's round has started, and a round can't be joined. Pick it in the **Matches** tab and you're taken in when its round ends.
 - **Nobody is hosting &lt;mode&gt; right now**: your search found nothing, but matches of another Spies vs Mercs mode are open; the game only finds the mode you search for. Pick that mode, or host yours and wait.
 - **The host migration didn't finish**: the host left and nobody could take over within 15 seconds, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
 
@@ -124,9 +126,14 @@ A card above them says what just went wrong, and why, for 15 seconds:
 
 From 10 minutes before your server (or the whole network) goes down for booked maintenance, a notice in the corner says how long is left, for how long, and the admins' note:
 - **Server maintenance in &lt;n&gt; min**: *This server goes down for about 1 hour … Finish your match before then.*
+- **Closing for maintenance in &lt;n&gt; min**: *Only testers can play for about 1 hour … You'll be signed out when it starts.* Once it has, the overlay says **Closed for maintenance**, until when.
 - **Network maintenance in &lt;n&gt; min**: *Friends and invites pause for about 1 hour … Your match carries on.*
 
 The launcher warns earlier, under **Play**: see [The Launcher › Maintenance](The-Launcher#maintenance).
+
+### Notices from the admins
+
+A notice the admins post to every player (**Known issue**, **Fixed** or **News**) shows once in the corner for 20 seconds if you're in the game when it's posted or changed. The launcher shows it above **Play** too.
 
 ## Other players can't reach you
 

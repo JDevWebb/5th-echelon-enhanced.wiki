@@ -98,6 +98,8 @@ The launcher doesn't try a banned account again for 30 minutes.
 | **5th Echelon isn't set up**: *No server is set for the game.* | Choose a server in the launcher and press **Connect** |
 | **Couldn't sign in to the server**: *Your account or password was refused.* | Quit, then **Fix everything** in the launcher |
 | **Signed out by the server**: *Signing in again didn't work.* | Quit, then **Fix everything** in the launcher |
+| **Closed for maintenance**: *Closed for maintenance (…) until &lt;time&gt; UTC. Only testers can play until then; Support in the launcher still works.* | Wait until then: the admins closed the server for maintenance. The launcher says so above **Play** and signs in again by itself |
+| **Closing for maintenance in &lt;n&gt; min** | Finish your match: you'll be signed out when the window starts |
 | **Lost the 5th Echelon server**: *Reconnecting now. Invites are paused until it's back.* | Wait: usually a server restart. If it lasts, check the server in the launcher |
 | **The server refused this game**: *This server needs 5th Echelon &lt;x&gt; or newer, and this is version &lt;y&gt;. Start the game with Play in the 5th Echelon launcher to update it: started from Steam or Ubisoft Connect, the game keeps its old add-on.* | Quit the game and press **Play** in the launcher once: that updates the game's add-on. The game doesn't try again until it's restarted |
 | **The server refused this game**: *Your 5th Echelon launcher is up to date, but this game was started without it (from Steam or Ubisoft Connect), so its add-on is the old one …* | The same: close the game and press **Play** in the launcher once. To keep starting from Steam, turn on **Start the game through Steam** in [Settings › Game](Launcher-Settings#game) |

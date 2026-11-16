@@ -65,7 +65,9 @@ How other players reach this PC. See [Playing Over the Internet](Playing-Over-th
 | **Always through the server** | When direct connections fail for you even though the test passes (a firewall or a second router in front of you). All match traffic goes through the server, with a little more delay |
 | **LAN or VPN only** | Everyone is on one LAN or one VPN, and you want the game's original behaviour: it advertises only your local address |
 
-**Open the game's port on the router (UPnP / NAT-PMP)** (on by default) asks your router to forward UDP 13000 to this PC while the game runs, and removes it afterwards.
+**Open the game's port on the router (UPnP / NAT-PMP)** (on by default) asks your router to forward UDP 13000 to this PC while the game runs (with PCP too, for routers that offer only that), and removes it afterwards.
+
+On **Automatic**, the launcher remembers what each network you play on allows, and says so here (*"On this network, other players reach you directly"*, or *"through the relay: …"*). **Check this network** checks it again now; it's also checked the first time on a network, then weekly. Where you can't be reached directly, your games start on the relay at once.
 
 ### Connection test
 
@@ -78,6 +80,9 @@ How other players reach this PC. See [Playing Over the Internet](Playing-Over-th
 | **Game service sign-in** | Signing in to the game service, the way the game does (UDP 21126) |
 | **How players reach this PC** | Whether other players can reach you: **Direct**, **Direct, router port opened**, or **Through the server's relay** |
 | **Internet play helper** | The server's NAT helper answers (UDP 21128–21129) |
+| **VPN adapters** | A VPN adapter that's on and may carry your matches (Radmin VPN, Hamachi, ZeroTier, Tailscale, WireGuard…) |
+| **Game's match port (UDP 13000)** | Another program holding the game's match port |
+| **Windows Firewall** | A rule keeping the game out. **Allow the game** fixes it, after one Windows permission prompt |
 
 Every result, and what to do about it: [Playing Over the Internet › The connection test](Playing-Over-the-Internet#the-connection-test).
 
@@ -86,6 +91,10 @@ Every result, and what to do about it: [Playing Over the Internet › The connec
 The game uses one network adapter for matches. **Automatic (the one that reaches the server)**, the default, picks the adapter that reaches your server each time the game starts, so switching between Wi-Fi and Ethernet doesn't matter, and a VPN adapter isn't used by mistake.
 
 Pin an adapter only if your group plays over a VPN on purpose. Then **Don't start the game without this adapter** stops the game playing over the wrong network when the VPN is off.
+
+### Through HTTPS
+
+Where the game's traffic (UDP) is blocked, as on some mobile data, the game goes through the server over HTTPS instead; the launcher checks each time you press Play, and says so when it does. **Always go through HTTPS** (off by default) turns it on for a connection that loses most of the game's traffic without blocking it. It's slower than usual. See [Playing Over the Internet](Playing-Over-the-Internet#where-the-games-traffic-is-blocked-https).
 
 ## Servers and accounts
 
@@ -145,7 +154,11 @@ Whether the client (the game's `uplay_r1_loader.dll`) is installed, and the vers
 
 <p align="center"><img src="images/settings-display.png" width="720" alt="Settings, Display: the Look (Dark, Light, As the system), and Size, with minus and plus buttons, 100 % and Full screen (F11)"></p>
 
-Make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
+**Look:** dark, light, or as your system is.
+
+**Starting:** **Start with Windows** (off by default; on Linux, **Start when I sign in**) starts the launcher when you sign in, so friends and invitations reach you. On Windows, choose **Minimised** (in the taskbar) or **In the tray** (no window until you click its icon in the notification area; its right-click menu opens the launcher or quits it). Windows' Startup apps can turn it off too.
+
+**Size:** make everything bigger or smaller (70 % to 160 %; also <kbd>Ctrl</kbd> + and <kbd>Ctrl</kbd> −, and <kbd>Ctrl</kbd> 0 to reset), and **Full screen (F11)**.
 
 ## Feedback
 

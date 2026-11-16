@@ -9,8 +9,21 @@ Blacklist's matches run **peer to peer**: your game talks straight to the other 
 5th Echelon Enhanced fixes that in three steps, all automatic:
 
 1. **Your public address.** When a match starts, the client asks the server's *NAT helper* what your public address looks like from outside, and tells the game to advertise that instead. The game's own NAT probing then gets through most home routers.
-2. **A router port.** The client asks your router to forward the match port (UDP 13000) while the game runs, using UPnP or NAT-PMP, when your router allows it. It's removed when the game closes.
+2. **A router port.** The client asks your router to forward the match port (UDP 13000) while the game runs, using UPnP, PCP or NAT-PMP, when your router allows it. It's removed when the game closes.
 3. **The relay.** When neither works (mobile hotspots, carrier-grade NAT from some ISPs, strict routers, some VPNs), your match goes **through the server's relay**. It adds a little delay; nothing else changes. The relay carries only your game's players: the players in your party or match, a public match's host you're joining, and players you invited or who invited you. Nobody else can send anything to your game through it.
+
+### When the automatic choice is wrong (0.5.2)
+
+The server doesn't take your router's word for it any more:
+
+- **A forwarded port that lets nothing in.** Before trusting your router's forward, the server sends a packet to it from another address. If nothing arrives within about a second (a firewall on your PC, a second router in front of yours), your matches go through the relay from the start. It checks again every half hour, and when your router's forwarding changes.
+- **Joins that keep failing.** If your joins fail with two different hosts within ten minutes while other players got in, your games go through the relay for the rest of the session, and the overlay says so. A host that two players couldn't join, who got in elsewhere, moves the same way.
+- **The launcher learns each network.** On **Automatic**, the launcher checks each network you play on (the first time, then weekly, or **Settings › Network › Check this network**) and remembers whether other players reach you directly, together with what your game found there. Where they can't, your games ask for the relay as they start. It's kept on your PC only.
+- **Two PCs behind one router** can both play: the second PC is told to forward another port, and if the router still lets nothing through, its game uses HTTPS (below).
+
+### Where the game's traffic is blocked: HTTPS
+
+Some networks (some mobile data, some workplaces) block the game's traffic (UDP) entirely. Each time you press Play, the launcher checks: if the server answers over HTTPS but the game's traffic gets nowhere, **the game sends it through the server over HTTPS (port 443) instead**, and the launcher says so. The game also switches by itself if the relay stops hearing it. It's slower than usual, so it's only used when nothing else works; the overlay's **Server** tab says *over HTTPS* when it is. **Settings › Network › Always go through HTTPS** turns it on for a connection that loses most of the game's traffic without blocking it.
 
 On the community network, the NAT helper and relay are the ones nearest you (Europe, North America, South America, Asia or Oceania): the launcher pings each and the game uses the nearest, by itself.
 
@@ -30,6 +43,10 @@ All three need the server's NAT helper to hear from your game. If it doesn't, or
 
 **Open the game's port on the router (UPnP / NAT-PMP)** is on by default. Turning UPnP on in your router's settings, if it's off, is the easiest way to get direct connections.
 
+On **Automatic**, the line under it says what the launcher knows about the network you're on (*"On this network, other players reach you directly"*, or *"through the relay: …, your games ask for it at once"*), with **Check this network** to check it again now.
+
+**Through HTTPS › Always go through HTTPS**: off by default; see [above](#where-the-games-traffic-is-blocked-https).
+
 ## The connection test
 
 <p align="center"><img src="images/settings-network-test.png" width="720" alt="The connection test with every part passing; How players reach this PC: Direct, router port opened"></p>
@@ -40,9 +57,12 @@ All three need the server's NAT helper to hear from your game. If it doesn't, or
 |---|---|---|
 | **Config server (port 80)** | The server answers | The server is down, or something blocks outgoing port 80 (a work or school network, say). Try another server |
 | **API and account** | Your account signs in | Press **Fix everything** on the Play screen |
-| **Game service sign-in** | The game service lets you in (UDP 21126) | Something blocks outgoing UDP: a strict firewall or network. Try another network (a phone hotspot) to confirm |
+| **Game service sign-in** | The game service answers (UDP 21126). If you haven't played today, it may say the game itself signs in once it starts: that's fine | Something blocks outgoing UDP: a strict firewall or network. Try another network (a phone hotspot) to confirm; the game will use HTTPS there |
 | **How players reach this PC** | See below | |
-| **Internet play helper** | The server's helper answers (UDP 21128–21129) | Only LAN or VPN play works. Something blocks outgoing UDP to those ports, or the server doesn't have them open (tell its operator) |
+| **Internet play helper** | The server's helper answers (UDP 21128–21129) | Something blocks outgoing UDP to those ports: the game will go through HTTPS. Or the server doesn't have them open (tell its operator) |
+| **VPN adapters** | None that could carry your matches | Names one that's on (Radmin VPN, Hamachi, ZeroTier, Tailscale, WireGuard…): turn it off while you play, or pin your network adapter (below) |
+| **Game's match port (UDP 13000)** | Free | Another program holds it (or the game is running): close it |
+| **Windows Firewall** | No rule keeps the game out | A rule blocks the game coming in (Windows writes one when its *Allow access* prompt is dismissed). Press **Allow the game**: after Windows asks for your permission once, the game is let in and the rules blocking it are turned off |
 
 **How players reach this PC** can say:
 
@@ -53,6 +73,7 @@ All three need the server's NAT helper to hear from your game. If it doesn't, or
 | **Through the server's relay: no router port open** | Your router didn't forward a port (UPnP off, or another PC on your network already has port 13000), so matches go through the server | No: it works, with a little more delay. Turning UPnP on in your router makes it direct |
 | ⚠️ **Direct, router port opened …, but the server's packet still didn't arrive** | A firewall on this PC, or a second router in front of yours, blocks it. **Others may not be able to join you** | Set Internet play to **Always through the server** |
 | ⚠️ **Direct, no router port open …: Internet play is set to LAN or VPN only** | | Only if you meant to play over a LAN or VPN |
+| ⚠️ **Not tested: another program holds the game's match port** | | Close it (see **Game's match port** below) and test again |
 
 And **Internet play helper** can say *"the router changes ports per destination, so matches go through the server's relay"*: your router has a strict (symmetric) NAT. It works, through the relay.
 
@@ -74,7 +95,7 @@ You don't need to forward anything. For reference:
 
 | The server (outgoing from your PC) | |
 |---|---|
-| TCP 80, 443 | The game's configuration, the launcher's API |
+| TCP 80, 443 | The game's configuration, the launcher's API, and the game's traffic over HTTPS where UDP is blocked |
 | TCP 8000 | Content |
 | UDP 21126, 21127 | Game sign-in and service |
 | UDP 21128–21129 | Internet play: your public address, and the relay |

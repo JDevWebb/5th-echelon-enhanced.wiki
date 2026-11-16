@@ -103,6 +103,10 @@ When something fails, the bar turns red and stays until you close it:
 
 The message itself usually says what to do. [Error Messages](Error-Messages) lists them.
 
+### Notices from the admins
+
+When something's wrong across the network, or a fix or news is on its way, the admins post a one-line notice. It shows **above Play** in every launcher within a minute: **Known issue**, **Fixed** or **News**, with when it was posted, in your own time. **Close** hides it until it's changed. If you're in a match, the game's overlay shows it once too.
+
 ### Notices under the launch bar
 
 - **An update for the launcher:** a banner at the top, *Version x is available*, with **Update now**, **What's new** and **Later**. See [Updates](Updates).
@@ -120,6 +124,7 @@ When the admins book maintenance for your server, a notice under the launch bar 
 | **Your server is down for maintenance** | **Play** waits. The launcher checks every 15 seconds and says when it's back, or **Play on &lt;city&gt;** moves you now |
 | **Maintenance under way** | The server still answers, so you can play, but it may restart and cut a match short |
 | **Taking longer than planned** | It should be back by now; the launcher keeps checking |
+| **Closed for maintenance** | The admins closed the server (or the whole network) to everyone but testers: **Play** waits, says until when, in your time, and the launcher signs in again every minute. Support still works. Testers see **Maintenance: testers only** and play as usual |
 | **Network maintenance** | The whole network: friends on other servers, the server list and new names pause for a while. Your games carry on, and **Play** works as usual |
 
 ## Friends
