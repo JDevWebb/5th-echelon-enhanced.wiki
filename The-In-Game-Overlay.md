@@ -70,7 +70,7 @@ For example, co-op with more than two players, or Spies vs Mercs with fewer than
 
 From 0.5.0, on a 0.5.0 server, in or out of a lobby:
 - **Start a new match** with **New match**: quick match then skips every open match and you host your own. **Cancel** takes it back.
-- Below it, the open public matches on your server, each with **Join**. One marked *Under way* can be joined once it's over; *Full* has no seat left.
+- Below it, the open public matches on your server, each with **Join**. From 0.5.5 one marked *Under way* is joined mid-round (before, once it was over); *Full* has no seat left.
 
 The launcher's Matches tab shows the same in full, with who's in each match: [The Launcher › Matches](The-Launcher#matches).
 
@@ -118,7 +118,7 @@ Short notices appear at the bottom of the screen for a few seconds:
 
 A card above them says what just went wrong, and why, for 15 seconds:
 - **Couldn't join: …**: a full lobby, a locked or closed one, or different game data (and whose game has the mod).
-- **The match is under way**: your search found nothing because every open match's round has started, and a round can't be joined. Pick it in the **Matches** tab and you're taken in when its round ends.
+- **The match isn't taking players** (0.5.5; before, *The match is under way*): your search found nothing because every open match's host is turning joiners away for now. Try again in a few minutes, or host and wait for others. A match whose round has started is found and joined mid-round from 0.5.5.
 - **Nobody is hosting &lt;mode&gt; right now**: your search found nothing, but matches of another Spies vs Mercs mode are open; the game only finds the mode you search for. Pick that mode, or host yours and wait.
 - **The host migration didn't finish**: the host left and nobody could take over within 15 seconds, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
 

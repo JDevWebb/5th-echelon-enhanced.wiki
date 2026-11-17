@@ -156,6 +156,10 @@ The server stopped answering. Usually it's restarting for an update, and the gam
 
 On a busy server running 0.4.6, it could also come and go with **Couldn't load friends** and chat that never arrived: the server kept everyone's calls waiting behind chat. 0.4.7 fixed it, and servers update by themselves.
 
+### The game can't go online, or the launcher says "Server not answering", only from your connection
+
+On the community network everyone signs in to one server, in Canada, and on some providers' routes its answers get lost. From 0.5.5 the game notices and signs in through the relay near you from the next start, and the launcher does it at once when the server doesn't answer but the relay does. To do it every time: **Settings › Network › Always sign in through the relay near you**. See [Playing Over the Internet](Playing-Over-the-Internet#signing-in-through-the-relay-near-you).
+
 ### "Update the launcher"
 
 The server needs a newer version: press **Update**. See [Updates](Updates).
@@ -193,6 +197,8 @@ Go through these in order:
 
 From 0.5.4, joining a host on another relay works when the host plays directly (their router forwards the game's port): before, the joiner's relay dropped the game's first packets, and the joiner's game opened a lobby of its own instead. And a lobby nobody can get into on a quiet night goes through the relay after three players fail to join it.
 
+From 0.5.5: if you fail twice to join a host others got into, your games go through the relay, and stay there for a week on that network; a router that forwards a different port from the one the game uses is checked and relayed if need be; and the game tells the server which player it couldn't reach, so that player goes through the relay. See [Playing Over the Internet](Playing-Over-the-Internet#when-the-automatic-choice-is-wrong-052).
+
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
 
 ### The overlay says "Other players can't reach you"
@@ -215,7 +221,7 @@ Players whose game **data** differs can't join each other. It's almost always a 
 - For a game with a friend, use an invite instead.
 - **Each mode is its own search:** the game only finds matches of the mode you picked (Blacklist, Classic, Team Deathmatch…). From 0.4.6 the overlay says when nobody hosts yours but someone hosts another: *Nobody is hosting &lt;mode&gt; right now*, and which mode is open.
 - **Nobody joins the lobby you're hosting:** others find it when they search; wait a few minutes, or invite friends.
-- **Every match is under way:** a round can't be joined once it's started. From 0.5.2 the overlay says *the match is under way*; pick it in the overlay's **Matches** tab to be taken in when its round ends.
+- **Every match is under way:** from 0.5.5 (on a 0.5.5 server) a match whose round has started is found and joined mid-round. Before, a round couldn't be joined once started, and from 0.5.2 the overlay said *the match is under way*. From 0.5.5 it says *isn't taking players* only when the host's game is turning joiners away for now.
 - **Quick match keeps putting you in someone's lobby:** before 0.5.2, an invitation you hadn't accepted answered your searches for five minutes, even after **New match**. 0.5.2 drops waiting invitations when you ask for a new match or join a room.
 
 ### "Searching" never ends
@@ -224,7 +230,7 @@ Before 0.4.6, a search could be handed a match that was already being played. Th
 
 On an older server: close the game, then host a match yourself from the menu.
 
-From 0.5.0 the host's game tells the server when its round has started, so searches skip it from the start. To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
+From 0.5.0 the host's game tells the server when its round has started, so searches skipped it from the start; from 0.5.5 searches find it again and you join mid-round (only a host turning joiners away is skipped). To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
 
 ### I want more (or fewer) players in a lobby
 

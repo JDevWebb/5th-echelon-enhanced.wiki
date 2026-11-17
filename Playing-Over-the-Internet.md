@@ -21,9 +21,26 @@ The server doesn't take your router's word for it any more:
 - **The launcher learns each network.** On **Automatic**, the launcher checks each network you play on (the first time, then weekly, or **Settings › Network › Check this network**) and remembers whether other players reach you directly, together with what your game found there. Where they can't, your games ask for the relay as they start. It's kept on your PC only.
 - **Two PCs behind one router** can both play: the second PC is told to forward another port, and if the router still lets nothing through, its game uses HTTPS (below).
 
+From 0.5.5:
+
+- **Joins into one host keep failing.** If you fail twice to join a host that other players got into, your games go through the relay. So does a host three players failed to join in half an hour more often than anyone got in.
+- **A move to the relay lasts.** Once your games are moved to the relay, they start there for a week on that network, instead of trying directly and failing again each session.
+- **A router that forwards another port.** Some routers forward a different port from the one the game's packets leave from (a new one each session). The server checks the port the game actually uses, and relays you if that doesn't let others in.
+- **The player nobody can reach.** Everyone in a match connects to everyone else, so a join can fail because of a player other than the host. The game now tells the server who it couldn't reach, and that player goes through the relay.
+
 ### Where the game's traffic is blocked: HTTPS
 
 Some networks (some mobile data, some workplaces) block the game's traffic (UDP) entirely. Each time you press Play, the launcher checks: if the server answers over HTTPS but the game's traffic gets nowhere, **the game sends it through the server over HTTPS (port 443) instead**, and the launcher says so. The game also switches by itself if the relay stops hearing it. It's slower than usual, so it's only used when nothing else works; the overlay's **Server** tab says *over HTTPS* when it is. **Settings › Network › Always go through HTTPS** turns it on for a connection that loses most of the game's traffic without blocking it.
+
+### Signing in through the relay near you
+
+On the community network everyone signs in to one matchmaking server, in Canada. On some players' routes to it the answers get lost: the game can't go online, or the launcher can't check your account. From 0.5.5, on a network with relays:
+
+- **When the game's calls keep losing their answers**, it notices, and from the next start that network signs in through the relay near you, for a week.
+- **When the server doesn't answer the launcher at all**, but the relay near you does, the launcher and the game go through the relay straight away. The launcher says *The server doesn't answer from here, but the relay near you does*.
+- **Settings › Network › Always sign in through the relay near you** does it on every network.
+
+Only the short hop to the relay crosses your provider's route; the relay passes your sign-in, the game's online services and the launcher's calls on to the matchmaking server. The overlay's **Server** tab says when the game signed in through the relay.
 
 On the community network, the NAT helper and relay are the ones nearest you (Europe, North America, South America, Asia or Oceania): the launcher pings each and the game uses the nearest, by itself.
 

@@ -96,6 +96,10 @@ Pin an adapter only if your group plays over a VPN on purpose. Then **Don't star
 
 Where the game's traffic (UDP) is blocked, as on some mobile data, the game goes through the server over HTTPS instead; the launcher checks each time you press Play, and says so when it does. **Always go through HTTPS** (off by default) turns it on for a connection that loses most of the game's traffic without blocking it. It's slower than usual. See [Playing Over the Internet](Playing-Over-the-Internet#where-the-games-traffic-is-blocked-https).
 
+### Signing in
+
+Where your connection to the server keeps losing its answers, the game signs in through the relay near you instead (from 0.5.5, on a network with relays): the game notices, and from the next start that network signs in through the relay for a week. If the server doesn't answer the launcher at all but the relay near you does, the launcher and the game go through the relay straight away, for as long as the launcher runs. **Always sign in through the relay near you** (off by default) does it on every network. Slower to sign in than directly when the direct way works. See [Playing Over the Internet](Playing-Over-the-Internet#signing-in-through-the-relay-near-you).
+
 ## Servers and accounts
 
 <p align="center"><img src="images/settings-accounts.png" width="720" alt="Settings, Servers and accounts: the account on scbl.jdevwebb.net with its name and a hidden password, Show passwords, and Rename and Remove"></p>

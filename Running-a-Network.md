@@ -98,6 +98,8 @@ Players' launchers show when their server updates, in their own time zone. Admin
 
 **After a rollout that changes the server's settings** (0.5.2 does), run `install-server.sh` once on each machine, as for any change of settings: for 0.5.2 it adds the HTTPS tunnel's route to Caddy, keeps Ubuntu's needrestart from restarting the services after a library update (that dropped every game on a server), and hands the system's reboots to the server (below). The updater installs the programs but doesn't re-run the installer.
 
+**0.5.5: run `install-server.sh` once more on each relay** (with its usual settings) after it runs 0.5.5. It adds the Caddy routes that pass a player's sign-in, the game's online services and the launcher's calls on to the matchmaking server (signing in through a relay), and marks the relay as able to (`[role] sign_in`). Until then the relay doesn't offer it, so nothing changes for players.
+
 **The system's reboots** (from 0.5.2) happen only when nobody is on the server: in its quiet hours (set on the server's page, or learned from four weeks of play), or in a booked window. The server drains for 20 seconds, checks again, and has its updater reboot it. A reboot pending over three days is flagged on the server's page, with **Reboot when empty, any hour**.
 
 **Each server checks its own programs** against the release's signed checksums before it starts. The result is in the admin UI's **Releases** page (the **Program** column) and in `install-server.sh --status`, and a program that doesn't match the signed release raises an alert. It never stops a server starting.
@@ -173,6 +175,7 @@ Reports players send from their launcher (**Settings › Feedback**) arrive in t
 From 0.4.6:
 - **Beta logs:** a player with a [beta feature](Launcher-Settings#beta-features) on sends the game's whole log each time the game closes. These arrive under **Reports › Automatic**, tagged `beta` and the beta's name, up to 12 a day a player, apart from the player's own reports.
 - **The game's sessions:** a game's Sessions row shows each change of its match and lobby sessions (*Online sessions: match open, lobby locked, in a match*). These are there to find what marks a Spies vs Mercs round under way.
+- **The match queue** (0.5.5): each step of a player's wait for a full match (*Queued for match 12: place 1 of 2 (full)*, *Let in from the queue*, *Left the queue*), so a report that the queue didn't work can be followed. And the players a game couldn't reach in a failed join (*unreachable*), and moves to the relay that last a week.
 
 Two things in 0.4.5 make these readings truer: a game that quits normally tells the server, so its connection going isn't counted as a drop or a restart and no log is asked for; and a room closing as a player joins it counts as one failed join, not two. A report's server lines leave out the packet traces, so they reach back to when the problem happened.
 

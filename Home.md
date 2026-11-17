@@ -6,7 +6,7 @@
 
 **Community servers for *Tom Clancy's Splinter Cell: Blacklist*, and a launcher that sets the game up for you.** Co-op and Spies vs Mercs, years after the official servers went dark.
 
-This wiki is the help desk: how to get playing, what every screen and setting does, and what to do when something goes wrong. It describes **version 0.5.4**.
+This wiki is the help desk: how to get playing, what every screen and setting does, and what to do when something goes wrong. It describes **version 0.5.5**.
 
 <p align="center">
   <img src="images/play-ready.png" width="720" alt="The launcher's Play screen: the server card, the Play button with Ready to play, the server's news, and the Squad tab with friends online and what's being played">
