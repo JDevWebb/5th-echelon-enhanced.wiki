@@ -135,6 +135,12 @@ Before 0.5.0, the game could close as it started when Windows couldn't read the 
 - **Still nothing:** check **In-game overlay, opened with** is on in [Settings › Game](Launcher-Settings#game), then restart the game. A notice in the corner when the game signs in (*Press F5 for friends, invites and match settings*) shows the overlay is running.
 - **No notice at all, whatever key:** the overlay didn't start. On some PCs DirectX 11 refuses the small test device the overlay hooks in with; from 0.4.6 it's asked for in four ways, so update first. If it still doesn't come up, the game's log says why (*DirectX 11 wouldn't make the device the overlay hooks through*): [send a report](Reporting-a-Problem) while the game is running.
 
+### The menus keep changing after the quick start (DirectX 9)
+
+With the quick start on, the launcher takes the game through its menus into the lobby, and your keys and controller are held back while it does. On DirectX 9 its last step into the lobby can take a few seconds. Before 0.5.5, keys pressed in that time went through to the online menu afterwards: Enter there starts **Quick match**, and when nobody else is searching the game hosts a match, the next Enter leaves it, and it searches again, so the screens keep changing. From 0.5.5 your keys stay held until the quick start is in the lobby, and **Esc** stops it at once.
+
+If it happens anyway, stop pressing for a moment: the game settles on the screen it's on. Then [report it](Reporting-a-Problem) straight away from the launcher, so the report carries that run's log.
+
 ### The overlay vanishes when I click in it (DirectX 9)
 
 Before 0.4.5, on DirectX 9 a busy panel (a 4K screen, a high scale) could overrun the overlay's drawing buffer: it vanished while still open and holding your keys (<kbd>F5</kbd> or <kbd>Esc</kbd> closes it). 0.4.5 fixes it; on an older version, switch to DirectX 11 in [Settings › Game](Launcher-Settings#game).

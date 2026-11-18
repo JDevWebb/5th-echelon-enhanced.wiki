@@ -66,6 +66,7 @@ The launcher doesn't try a banned account again for 30 minutes.
 | Message | Cause | What to do |
 |---|---|---|
 | *Close Splinter Cell: Blacklist first; the client can't be installed while it runs.* / *The game is running. Close Splinter Cell: Blacklist and try again.* | | Quit the game, then **Try again** |
+| *Windows didn't let uplay_r1_loader.dll in the game folder be replaced (…).* | No game is running, but something else has the file open or it can't be written: an antivirus scan, a game update or file check in Steam or Ubisoft Connect, or a read-only file (before 0.5.5 this said *The game is running*) | Wait for the scan or update to finish, or close it; clear **Read-only** in the file's Properties; then **Try again**. See [Antivirus Warnings](Antivirus-Warnings) |
 | *uplay_r1_loader.dll is missing from the game folder.* | The game's online DLL is gone, often removed by an antivirus | Verify the game's files in Steam or Ubisoft Connect, then **Fix everything**. See [Antivirus Warnings](Antivirus-Warnings) |
 | *The game's own uplay_r1_loader.dll was replaced before and no copy of it was kept.* | Another tool replaced the game's DLL without keeping the original | Verify the game's files, then **Fix everything** |
 | *&lt;folder&gt; doesn't contain Splinter Cell: Blacklist.* | The wrong folder | Pick the one with `Blacklist_game.exe` (`src\SYSTEM`) |
