@@ -104,6 +104,11 @@ Your save (unlocks, campaign) is on your PC, so yes. Your name and friends follo
 - To GitHub: update checks.
 Before any log leaves your PC, your PC's name, user folder, Windows account name and internet address are removed. See [Reporting a Problem](Reporting-a-Problem).
 
+### How long is it kept?
+Match data, including replays and play time, is kept only for fair play reviews and to improve the community network. It is deleted when it is no longer needed for these purposes. The network's admins review what is kept every three months and delete what is no longer needed.
+
+Your match hours (shown beside your name) are kept while your account exists and deleted with it. To have your account and its data deleted, ask the admins through **Support** in the launcher. A recording another player's game made of a match you were in stays, with your name as it was then, for reviewing the other players.
+
 ### Can other players see my IP address?
 Matches run peer to peer, as in the original game, so the players in your match exchange network addresses. That's how the game has always worked. Through the relay, they see the server's address instead.
 
