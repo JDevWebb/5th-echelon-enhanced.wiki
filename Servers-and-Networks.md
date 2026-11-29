@@ -15,7 +15,7 @@ A free public server anyone can play on. It's the launcher's default: you don't 
 |---|---|
 | **Address** | `scbl.jdevwebb.net` |
 | **Matchmaking** | One server for everyone, in Beauharnois, Canada: accounts, friends, invites and every search, so players from every region find each other |
-| **Relays** | Europe (Falkenstein, Germany), North America (Beauharnois, Canada, and Silicon Valley, United States), South America (Santiago, Chile), Asia (Singapore) and Oceania (Sydney, Australia); the game uses the nearest |
+| **Relays** | Europe (Falkenstein, Germany), North America (Beauharnois, Canada), South America (Santiago, Chile), and Asia and Oceania (Singapore); the game uses the nearest |
 | **Friend lists** | Friends only |
 
 Matches still run between the players' games, so a match between players in the same region stays as quick as before; the matchmaking server only introduces you, which doesn't need a low ping.
