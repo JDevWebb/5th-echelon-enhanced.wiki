@@ -72,6 +72,7 @@ Saved passwords stay readable in `uplay.toml` on Linux (Wine prefixes can't shar
 |---|---|
 | **"The Splinter Cell Blacklist service is not available"** | The 5th Echelon client isn't installed in this copy: press **Fix everything** in the launcher. Check **Settings › Game** shows the copy you actually play |
 | The game freezes at the start | [CPUs with more than 16 threads](#cpus-with-more-than-16-threads) |
+| **The spies' sonar goggles show a flat white or pale blue screen** on DirectX 11 (AMD graphics) | AMD's Linux driver (RADV) needs a setting for this game. In Steam: right-click Splinter Cell: Blacklist › **Properties** › **Launch options**, and add `RADV_DEBUG=invariantgeom` before `%command%` (with nothing else there: `RADV_DEBUG=invariantgeom %command%`). Or play on DirectX 9. From 0.5.8 the launcher's Status card shows the line to paste |
 | The title screen ("press any key") and the SMI table show green textures with purple stripes (Proton) | Update to 0.5.5: a crash fix for a Windows graphics driver misread Proton's textures and cut the videos' frames short. It's off under Wine and Proton from 0.5.5 |
 | **Start the game once first** won't go away | Start the game from Steam and quit it from its main menu, then **Check again**. Check the launcher found the right Steam library |
 | A Lutris or Heroic game with a Proton runner hangs at the start | Install umu-launcher, so the launcher starts it with `umu-run` in its own Proton rather than the system's Wine |
