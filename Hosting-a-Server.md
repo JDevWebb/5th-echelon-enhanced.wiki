@@ -166,5 +166,6 @@ All in `service.toml` ([docs/server-settings.md](https://github.com/JDevWebb/5th
 | `[community_api]` | Server info, who's online, sign-up for tools |
 | `[admin]` | The admin API for Manage a server |
 | `[federation]` | Joining a coordinator ([Running a Network](Running-a-Network)) |
+| `[content]` | `unlock_lost` (on by default from 0.5.8): the game's pre-order, DLC and Uplay-reward weapons, suits, skins and missions for every player |
 
 When something goes wrong: [Server Troubleshooting](Server-Troubleshooting).

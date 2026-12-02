@@ -298,6 +298,10 @@ Still on 0.4.6 or 0.4.7? Until you can update, add `DisableCrashFixes = true` to
 
 They need **rank 5**. Press **Raise to rank 5** (or **Set up a save**) in the Status tab, or **Settings › Save game › New rank 5 save…**. See [Save Games](Save-Games).
 
+### The pre-order or DLC weapons, suits or missions are locked
+
+From 0.5.8 the server hands every player the game's lost content (the pre-order, DLC and Uplay-reward packages: the tactical crossbow, USP45, G36C, MP5-10, ACS-12, PP-19, the Upper Echelon, 4E Eclipse and Raven suits, the suit lights, the exclusive skins, the Dead Coast and Billionaire's Yacht missions) and the 75-SP1 pistol, unlocked with the USP45. If they're locked, your server is older than 0.5.8 or has turned it off (`[content] unlock_lost`). What play gives (the early-access items, the black-market ARX160 and SA58, the Revenant suit) stays earned.
+
 ### My Ubisoft Connect progress didn't come over
 
 The setup imports your Ubisoft Connect save only if you have no 5th Echelon save yet. Use **Settings › Save game › Import from Ubisoft Connect** (or **Import a save file…** and pick its `1.save`). Your current save is backed up first.
