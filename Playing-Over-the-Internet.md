@@ -42,6 +42,8 @@ On the community network everyone signs in to one matchmaking server, in Canada.
 
 Only the short hop to the relay crosses your provider's route; the relay passes your sign-in, the game's online services and the launcher's calls on to the matchmaking server. The overlay's **Server** tab says when the game signed in through the relay.
 
+From 0.5.8 this goes over UDP to the relay, on the port relayed games already use, with HTTPS (port 443) kept as the fallback. Before, it went over an HTTPS connection, which some providers cut every few minutes, and each cut could cost a host their match. If UDP stops getting through, the game moves to HTTPS within a few seconds and back to UDP a minute later; an HTTPS connection that goes quiet is replaced within seconds. 0.5.8 also fixes going online through a relay failing at random (the game sat at the start for a minute, then went on without online play).
+
 On the community network, the NAT helper and relay are the ones nearest you (Europe, North America, South America, Asia or Oceania): the launcher pings each and the game uses the nearest, by itself.
 
 The overlay's **Server** tab (<kbd>F5</kbd>) shows which one you got, under **Other players reach you**.

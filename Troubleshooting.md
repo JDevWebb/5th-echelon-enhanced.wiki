@@ -168,6 +168,8 @@ On a busy server running 0.4.6, it could also come and go with **Couldn't load f
 
 On the community network everyone signs in to one server, in Canada, and on some providers' routes its answers get lost. From 0.5.5 the game notices and signs in through the relay near you from the next start, and the launcher does it at once when the server doesn't answer but the relay does. To do it every time: **Settings › Network › Always sign in through the relay near you**. See [Playing Over the Internet](Playing-Over-the-Internet#signing-in-through-the-relay-near-you).
 
+From 0.5.8 the launcher tests its connection at each start and says what's in the way (a DNS that blocks the name, something answering in the server's place, a wrong PC clock, a provider cutting the connection): see [Error Messages](Error-Messages#when-the-launcher-cant-reach-the-network). 0.5.8 also fixes the game sometimes sitting at the start for a minute and then going on without online play when it signs in through a relay.
+
 ### "Update the launcher"
 
 The server needs a newer version: press **Update**. See [Updates](Updates).
@@ -286,6 +288,10 @@ The overlay marks them **Not your friend &lt;name&gt; from &lt;server&gt;**: ano
 On 0.4.6 and 0.4.7, after the game had been running for a long time, a crash fix lost track of which of the game's packets had arrived: you jumped back for the other players, hits went late or not at all, hosts waited on joins that had come through, and the game's log grew huge, which made the game stutter too. 0.5.0 fixes it: update the launcher and press **Play**.
 
 Still on 0.4.6 or 0.4.7? Until you can update, add `DisableCrashFixes = true` to `uplay.toml` in the game folder, near the top (above the first line in square brackets), with the game closed. It also turns off that release's other crash fixes, so take it out once you've updated.
+
+### The game shows as "not responding" at a checkpoint or the start of a round
+
+At co-op checkpoints and at the start of a Spies vs Mercs round the game waits, up to a minute, for every player's game, and before 0.5.8 it didn't answer its window meanwhile, so Windows showed it as "not responding". Leave it: it carries on when the wait is over. From 0.5.8 the window keeps answering during the wait; the close button and Alt+F4 take effect once it's over.
 
 ### Dropped from a match
 

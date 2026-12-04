@@ -6,6 +6,24 @@ For the red and amber items in the Status tab, see [Status Checks](Status-Checks
 
 **Jump to:** [Connecting](#connecting-and-switching-servers) · [Accounts and names](#accounts-and-names) · [The client and the game folder](#the-client-and-the-game-folder) · [Starting the game](#starting-the-game) · [In the game](#in-the-game) · [Updates](#updates) · [Reports](#reports) · [Suggestions](#suggestions) · [Rate limits](#rate-limits) · [When sign-ins are tried again](#when-sign-ins-are-tried-again)
 
+## When the launcher can't reach the network
+
+From 0.5.8 the launcher tests its connection every time it starts (and on **Check again**), with a real secure request to the network's directory and to your server. When it can't get through, it says what's in the way and what to do. The Servers page says the same.
+
+| Message | Cause | What to do |
+|---|---|---|
+| *Your DNS can't find &lt;host&gt;* | The DNS your PC uses doesn't know the name: your provider's, or a filter on your PC or router has blocked it (some wrongly flag game servers as malware) | Set your PC's DNS to Cloudflare's (1.1.1.1 and 1.0.0.1; not 1.1.1.2 or 1.1.1.3, which filter) or your router's, turn off any DNS filter such as NextDNS for this, then restart the launcher |
+| *Your DNS is blocking &lt;host&gt;* | Your DNS sent the name to an address that isn't on the internet, which is how a DNS filter or a provider blocks a name | The same |
+| *Something is answering in &lt;host&gt;'s place* | The connection reached a machine whose certificate isn't the server's: a DNS filter or your provider is sending you to its own page, or your antivirus is scanning secure connections | Set your DNS as above. If it stays, turn off HTTPS or web scanning in your antivirus (or allow `jdevwebb.net`). Don't click through |
+| *&lt;host&gt; answered with a page that isn't ours* | A filter, your provider or a sign-in page (a hotel's or school's Wi-Fi) is answering in the server's place | Set your DNS as above; on a hotel's or school's Wi-Fi, sign in to it in a browser first |
+| *Your PC's date or time is wrong* | The server's certificate looks out of date from where your PC's clock stands, so secure connections are refused | Set the date and time automatically (Windows Settings › Time & language), then restart the launcher |
+| *The connection to &lt;host&gt; is being cut* | It started, then was closed before anything came back: a provider, firewall or filter that blocks a server by its name. A DNS change may not help | Try another connection (a phone's hotspot) or a VPN to see if it's your provider, and tell the support team on Discord |
+| *&lt;host&gt; refused the connection* | Nothing accepts connections there from your PC: the server may be down for a moment, or a firewall or filter refuses it | Try again in a few minutes. If other sites work and it stays, set your DNS to 1.1.1.1 and 1.0.0.1, and check your firewall and antivirus |
+| *&lt;host&gt; didn't answer in time* | Nothing came back: the server may be down for a moment, or a firewall or your provider is dropping the traffic | The same |
+| *Couldn't reach &lt;host&gt;* | Something else on the way stopped it; the message gives the cause | Check your internet connection, firewall and antivirus, or change your DNS; if it stays, tell the support team on Discord |
+
+The launcher's log gives the cause too, with every address the server's name resolves to on your PC.
+
 ## Connecting and switching servers
 
 These appear in the activity bar at the bottom, after *Couldn't connect to …* or *Couldn't switch to …*.
