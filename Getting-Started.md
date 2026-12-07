@@ -58,6 +58,8 @@ Once your account is made, the setup lists the options that change how the game 
 - **Mouse moves 1:1** (recommended): no negative mouse acceleration, so fast flicks turn as far as slow ones.
 - **Brighten the picture** (off): a brighter picture, for a game that looks too dark.
 - **No automatic climbing** (off): Sam climbs and vaults only when you tell him to.
+- **Holographic sight fix (Spies vs Mercs mercs)** (off, from 0.5.9): the holographic sight and the red dot swap sight models.
+- **Quick-drop EMP on the whistle key (Spies vs Mercs spies)** (off, from 0.5.9): one press of the whistle key drops a spy's EMP; your key bindings stay as they are.
 
 Tick or untick any, then **Continue**. Change them any time in [Settings › Game](Launcher-Settings#game).
 
