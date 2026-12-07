@@ -207,7 +207,7 @@ Go through these in order:
 
 From 0.5.4, joining a host on another relay works when the host plays directly (their router forwards the game's port): before, the joiner's relay dropped the game's first packets, and the joiner's game opened a lobby of its own instead. And a lobby nobody can get into on a quiet night goes through the relay after three players fail to join it.
 
-From 0.5.5: if you fail twice to join a host others got into, your games go through the relay, and stay there for a week on that network; a router that forwards a different port from the one the game uses is checked and relayed if need be; and the game tells the server which player it couldn't reach, so that player goes through the relay. See [Playing Over the Internet](Playing-Over-the-Internet#when-the-automatic-choice-is-wrong-052).
+From 0.5.5: if you fail twice to join a host others got into, your games go through the relay, and stay there for a week on that network; a router that forwards a different port from the one the game uses is checked and relayed if need be; and the game tells the server which player it couldn't reach, so that player goes through the relay. From 0.5.9 your game can reach players at every relay even when the launcher picked no relay for you, and if you play directly with no relay pings, one failed join into a player at another relay is enough to move you to the relay. See [Playing Over the Internet](Playing-Over-the-Internet#when-the-automatic-choice-is-wrong-052).
 
 Still failing? Both of you send a report straight away (**Settings › Feedback › Send feedback**), and give the time with your time zone in the [issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose).
 
@@ -241,6 +241,10 @@ Before 0.4.6, a search could be handed a match that was already being played. Th
 On an older server: close the game, then host a match yourself from the menu.
 
 From 0.5.0 the host's game tells the server when its round has started, so searches skipped it from the start; from 0.5.5 searches find it again and you join mid-round (only a host turning joiners away is skipped). To avoid open matches altogether, start a new one of your own: [Matches](The-Launcher#matches).
+
+### A lobby shows full, but a seat is empty
+
+Before 0.5.9, a player who pressed Join on a match but whose game never got in stayed counted in it until they signed out, even while they played in another match (where they were listed too). The lobby read 8/8 with seven players, and the host's later lobbies after a host change carried them along. 0.5.9 takes them out. On an older server, raise **Most players** by one (<kbd>F5</kbd> › **Match**) to let the next player in.
 
 ### I want more (or fewer) players in a lobby
 

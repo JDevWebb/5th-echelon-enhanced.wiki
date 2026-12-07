@@ -120,6 +120,7 @@ A card above them says what just went wrong, and why, for 15 seconds:
 - **Couldn't join: …**: a full lobby, a locked or closed one, or different game data (and whose game has the mod).
 - **The match isn't taking players** (0.5.5; before, *The match is under way*): your search found nothing because every open match's host is turning joiners away for now. Try again in a few minutes, or host and wait for others. A match whose round has started is found and joined mid-round from 0.5.5.
 - **Nobody is hosting &lt;mode&gt; right now**: your search found nothing, but matches of another Spies vs Mercs mode are open; the game only finds the mode you search for. Pick that mode, or host yours and wait.
+- **Your games now go through the server**: a join didn't work (or other players' games couldn't reach yours), so your games go through the relay, sometimes for a week on that network. If it keeps happening, choose **Always through the server** in the launcher's **Settings › Network**. See [Playing Over the Internet](Playing-Over-the-Internet#when-the-automatic-choice-is-wrong-052).
 - **The host migration didn't finish**: the host left and nobody could take over within 15 seconds, so you've left the match (the game would otherwise wait on *Host has changed. Migrating match...* for ever).
 
 ### Before maintenance

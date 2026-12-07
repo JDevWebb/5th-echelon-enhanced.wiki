@@ -28,6 +28,11 @@ From 0.5.5:
 - **A router that forwards another port.** Some routers forward a different port from the one the game's packets leave from (a new one each session). The server checks the port the game actually uses, and relays you if that doesn't let others in.
 - **The player nobody can reach.** Everyone in a match connects to everyone else, so a join can fail because of a player other than the host. The game now tells the server who it couldn't reach, and that player goes through the relay.
 
+From 0.5.9:
+
+- **Players at every relay, without the launcher's pick.** Your game can reach a player relayed at another relay only if it knows the network's relays. Before, it knew them only when the launcher picked a relay for you; when none answered the launcher's pings (or the game was started without the launcher), its packets to such a player were dropped and the join failed. The game now asks the server for the relays itself.
+- **Moved at the first failure.** If you play directly and your game had no relays to ping when it signed in, a failed join into a player at another relay (or not being able to reach one) moves your games to the relay at once, for a week on that network, instead of after more failures. The overlay says *A join didn't work, so your games now go through the server*. If it keeps happening, choose **Always through the server** in **Settings › Network**.
+
 ### Where the game's traffic is blocked: HTTPS
 
 Some networks (some mobile data, some workplaces) block the game's traffic (UDP) entirely. Each time you press Play, the launcher checks: if the server answers over HTTPS but the game's traffic gets nowhere, **the game sends it through the server over HTTPS (port 443) instead**, and the launcher says so. The game also switches by itself if the relay stops hearing it. It's slower than usual, so it's only used when nothing else works; the overlay's **Server** tab says *over HTTPS* when it is. **Settings › Network › Always go through HTTPS** turns it on for a connection that loses most of the game's traffic without blocking it.
