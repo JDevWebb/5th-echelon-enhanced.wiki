@@ -30,13 +30,15 @@ After a game where something went wrong (a crash, a refused sign-in, a failed jo
 
 ### With beta features on
 
-While a [beta feature](Launcher-Settings#beta-features) is on, the launcher sends the game's full log by itself each time the game closes, without asking, hidden as below. These go to the admins apart from your own reports (they don't count towards your reports a day). Turning the betas off stops it.
+Before 0.5.10, while a beta feature was on, the launcher sent the game's full log by itself each time the game closed, without asking, hidden as below. These went to the admins apart from your own reports (they don't count towards your reports a day). No beta features remain in 0.5.10; the options that were beta are now standard game options with no automatic log.
 
 ### When the game crashes or freezes
 
 The game writes what it crashed on to `bl-tracing.log`: the error, where in the game's code it happened, and from 0.5.0 the details a fix needs (the processor's registers there, its callers, and what the game was doing: in a match or not, the mode and map, how long since its last save). A freeze writes where it was stuck.
 
 **From 0.5.0, crashes are reported by themselves.** The next time the game starts, it sends the server it signs in to the previous run's crashes and freezes: those details, and which of 5th Echelon's crash fixes went in and how often each kept the game going. That's how a crash gets fixed even when nobody sends a report, and how the admins see that a fix works. It's hidden the same way as a report (below), only the server's admins see it, and it's part of the game's diagnostics: **Settings › Feedback › Send the game's diagnostics to the server** turns it off.
+
+**A game that just stops (0.5.9).** Some games end with no crash and no freeze in the log. The launcher (when the game closes) or the add-on (at the next start) sends such an end as a *silent end*: the game's exit code, how long it ran, where the log's last line came from, and which overlays were in the game (RivaTuner/MSI Afterburner, Steam's, Discord's). No chat text or names. The same diagnostics setting turns it off, and the admins' Crashes page keeps these out of its crash counts. From 0.5.10 a normal exit is sent as a closing sign-out before the game closes, so it is no longer a silent end, and an exit code is called a crash only when it is one.
 
 A report of your own still helps, sent straight after a crash: say what you were doing, and the log goes with it.
 

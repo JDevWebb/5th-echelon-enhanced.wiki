@@ -39,7 +39,7 @@ The folder with the game's `.exe`, usually `…\Splinter Cell Blacklist\src\SYST
 | `replays\` | [Match recordings](#match-recordings), from 0.5.0 |
 | `bl-last-run.txt` | Which of the game's `.exe`s ran last (so which DirectX), and whether Steam started it: what **Settings › Game** shows under Renderer |
 | `bl-ubisoft-connect.txt` | Written once the game has started through Ubisoft Connect and signed in, so the launcher offers **Start without Ubisoft Connect** |
-| `bl-tracing.sent` | Notes which game log already went to the admins while a [beta feature](Launcher-Settings#beta-features) is on, so it isn't sent twice |
+| `bl-tracing.sent` | Notes which game log already went to the admins while a beta feature was on (before 0.5.10), so it isn't sent twice |
 
 ## Match recordings
 

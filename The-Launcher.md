@@ -35,7 +35,6 @@ While the game runs, the button says **In game**. Before the setup is done it sa
 
 - **The arrow beside Play** offers **Play SvM** and **Play Coop** (from 0.4.6): they start the game straight into the Spies vs Mercs or Co-op online lobby, with no intro videos, no title screen and no key to press. The launcher remembers your choice, and so does the game: started from Steam afterwards, it goes to the same lobby until you choose plain **Play** again. A start for a friend's **Join** goes to the join instead. A game that can't get online shows its own message and goes on to the menu as usual. On an install another tool manages, only plain Play is offered.
 - **Choosing your match** (from 0.5.0, on a 0.5.0 server): the same menu has **Choose a match…** (it opens the [Matches](#matches) tab), **New SvM match** and **New Co-op match**.
-- **Beta features on:** while any [beta feature](Launcher-Settings#beta-features) is on, a line under the launch bar says so, and that the game's log goes to the server's admins after each game.
 
 ### Matches
 

@@ -16,7 +16,7 @@ From 0.5.0 the overlay works without a mouse too:
 
 A green ring shows where you are. From the list of tabs, <kbd>→</kbd> (or right on the d-pad) goes into the tab's page. While the overlay is open the game sees the controller at rest, so you don't move or shoot behind it. On a Steam Deck the controller works as an Xbox controller; type in Chat or Find players with the Deck's keyboard (**Steam + X**).
 
-The header shows the version, and on the right **Connected · &lt;ping&gt; ms · &lt;server&gt;**, or **Not connected**.
+The header shows the version, and on the right **Connected · relay &lt;ping&gt; ms · &lt;your name&gt;**, or **Not connected**. The ping is your game's round trip to its relay; until the relay has answered it shows **server &lt;time&gt; ms**, the server's response time, instead. On a narrow screen your name is left out.
 
 The overlay is drawn at your screen's own size, so its text stays sharp below 1080p too. It's on by default; turn it off, or choose its key, in [Settings › Game](Launcher-Settings#game) (**In-game overlay, opened with**).
 
@@ -78,15 +78,18 @@ The launcher's Matches tab shows the same in full, with who's in each match: [Th
 
 From 0.5.0, on a 0.5.0 server: who's in your match, and who was in your matches of the last 30 minutes, each with **Report**. Choose why (**Cheating**, **Griefing**, **Their name** or **Something else**), say what happened if you like, and **Send report**. The admins get it with the match and the server's log of it. Reports are for the admins only: the player isn't told who reported them. A player you've reported shows *Reported: the admins have it*.
 
+From 0.5.9, on a 0.5.9 server, each player in your match also shows your estimated ping to them, e.g. *In your match · ping about 85 ms*. So does a friend on the Friends tab when they're in your match or party. It's worked out, not measured: your game's round trip to its relay, plus theirs to their relay, plus the round trip between the two relays when they're on different ones. It shows only when your traffic to that player goes through the relays and every part is known. If you're both connected directly, or one of you is direct and the other is relayed elsewhere, the path doesn't go through the relays the same way, so no ping is shown.
+
 ### Server
 
 | Row | Shows |
 |---|---|
-| **Address** | The server you're on |
-| **Signed in as** | Your name there |
-| **Response time** | Your ping to it |
+| **Address** | The server you're on, and whether it answers |
 | **Server** | Its version |
-| **Other players reach you** | How other games reach yours (below), and your ping to the server, e.g. *· 44 ms to the server*, measured every 20 seconds |
+| **Server response time** | How long the server takes to answer the overlay, its own work included: not a ping |
+| **Ping to your relay** | Your game's own round trip to its relay (the server's own helper on a server without relays), measured every 20 seconds |
+| **Other players reach you** | How other games reach yours (below), and the same ping, e.g. *· 44 ms to the relay* |
+| **Signed in as** | Your name there |
 | **Your identity** | Your identity's short id |
 | **Game add-on** | The client's version |
 
@@ -102,7 +105,7 @@ From 0.5.0, on a 0.5.0 server: who's in your match, and who was in your matches 
 | **Local address only (NAT traversal is off)** | Internet play is set to **LAN or VPN only** |
 | **Asking the server for this PC's public address...** | Still finding out; it settles in a few seconds |
 
-The ping is your game's own round trip to the server, so it's the number to quote when you report lag.
+**Ping to your relay** is your game's own round trip, so it's the number to quote when you report lag.
 
 **Sign in again** signs the game in to the server again, e.g. after the server restarted. It usually does this by itself.
 
@@ -113,7 +116,8 @@ More on how this works: [Playing Over the Internet](Playing-Over-the-Internet).
 Short notices appear at the bottom of the screen for a few seconds:
 - *&lt;name&gt; wants to be friends. Press F5 to answer.*
 - *&lt;name&gt; accepted your friend request.*
-- *Invite sent to &lt;name&gt;*, or *Couldn't invite &lt;name&gt;. Host or join a match first, then try again.*
+- *Invite sent to &lt;name&gt;*, or *Couldn't invite &lt;name&gt;.* with the reason: *The server's answer didn't come; try again.*, the server's own refusal (*Too many invitations; try again in a minute*), or, before 0.5.9, always *Host or join a match first, then try again.*
+- *Your network changed* (0.5.9): this PC moved to another network (Wi-Fi, a hotspot or a VPN), so a match you were in was lost. Host or join again; if others can't reach you, restart the game so the launcher picks the new network.
 - *Blocked &lt;name&gt;. They can't see you or invite you.*
 
 A card above them says what just went wrong, and why, for 15 seconds:

@@ -31,7 +31,7 @@ Private matches (co-op and Spies vs Mercs) stay private: only invited players ge
 
 ### "Couldn't invite &lt;name&gt;"
 
-*Host or join a match first, then try again.* Invites need a lobby or match to invite into.
+*Couldn't invite &lt;name&gt;.* is followed by why (from 0.5.9): the server's answer didn't come (try again), or it refused (*Too many invitations; try again in a minute*: about 20 a minute are taken).
 
 ### Invites that never arrive
 

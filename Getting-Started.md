@@ -59,7 +59,11 @@ Once your account is made, the setup lists the options that change how the game 
 - **Brighten the picture** (off): a brighter picture, for a game that looks too dark.
 - **No automatic climbing** (off): Sam climbs and vaults only when you tell him to.
 - **Holographic sight fix (Spies vs Mercs mercs)** (off, from 0.5.9): the holographic sight and the red dot swap sight models.
-- **Quick-drop EMP on the whistle key (Spies vs Mercs spies)** (off, from 0.5.9): one press of the whistle key drops a spy's EMP; your key bindings stay as they are.
+- **Quick-drop EMP on the whistle key (Spies vs Mercs Classic)** (off, from 0.5.9): one press of the whistle key drops a Classic spy's EMP (not the Blacklist rules' EMP grenade); your key bindings stay as they are.
+- **Mouse turning the same at any frame rate** (recommended, from 0.5.10): above 60 fps the game turns less for the same mouse movement; this scales the mouse's turn to match 60 fps. Controllers are left alone.
+- **No camera shake** (off, from 0.5.10): the camera no longer shakes from explosions, hits and the like. Only your view changes.
+- **Wider field of view** (off, from 0.5.10): you see 10 degrees more to each side than the game's own view. Only your view changes.
+- **Fix slow Spy turns at high FPS** (off, from 0.5.10; written by Avraham33333): above 60 FPS, restores normal turning while moving upright, crouching or sprinting with a keyboard or controller, in the campaign, co-op and as a Spy in every Spies vs Mercs mode.
 
 Tick or untick any, then **Continue**. Change them any time in [Settings › Game](Launcher-Settings#game).
 

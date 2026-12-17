@@ -47,7 +47,7 @@ GOG and Epic copies aren't detected automatically; choose their folder by hand.
 
 ### "This game version isn't supported yet"
 
-The game's `.exe` isn't one the client recognises, usually because it was modified. Press **Try to identify**. If that fails:
+The game's `.exe` isn't one the client recognises, usually because it was modified. From 0.5.9 the client recognises two more builds of version 1.03, so a copy whose `.exe` differs from the known ones by a few bytes works after the update. Press **Try to identify**. If that fails:
 1. Verify the game's files: Steam › right-click the game › Properties › Installed Files › **Verify integrity of game files** (or the same in Ubisoft Connect).
 2. Check again. Still unsupported? [Open an issue](https://github.com/JDevWebb/5th-echelon-enhanced/issues/new/choose) with the hash the launcher shows.
 
@@ -117,6 +117,8 @@ An update brought new game options: choose them in the **New game options** wind
 0.5.2 adds one more: on **Silo**, an hour or more into a session, when the game couldn't open part of the map it was loading in the background (DirectX 9 and 11). It now tries again on the next frames.
 
 0.5.8 adds three more, on DirectX 9 and 11: a character hit by something the game had already lost track of, a noise reaching a computer-controlled character with nothing left controlling it, and the game asking what a player holds when they hold nothing. It also stops a crash in the game's audio as the game started (set off by 0.5.6's own audio fix as it went in), and a crash or hang now and then at the very end of quitting the game.
+
+0.5.10 guards a co-op Extraction result row whose lookup finds nothing. It also fixes the game add-on's first code check, about two minutes into a DirectX 9 game: the check copied the game's whole 39 MB code section, which could exhaust the 32-bit process's address space and close the game with `0xC0000409`. It now compares 4 KiB fingerprints and reads the executable in pieces, finding the same 35 known cheat sites. An error while the overlay draws no longer closes the game, and a normal exit is no longer mistaken for a crash.
 
 **With Fusion Fix installed, the game crashed a few seconds after it started** (0.5.0 to 0.5.3), started from **Play SvM**, **Play Co-op** or **Join**, or with the mouse turning beta on: Fusion Fix and 5th Echelon both change the same parts of the game, and Fusion Fix crashed when 5th Echelon's change went in first. From 0.5.4 Fusion Fix goes first, and both work with its default settings. FusionMod (`SplinterCellBlacklist.FusionMod.asi`, Fusion Fix's older releases) crashed the same way until 0.5.8, which treats it as Fusion Fix. On an older launcher, update it; or start with plain **Play**, or set `SkipIntro`, `SkipPressAnyKeyScreen` and `DisableNegativeMouseAcceleration` to 0 in `SplinterCellBlacklist.FusionFix.ini`.
 
@@ -259,7 +261,7 @@ Press <kbd>F5</kbd> › **Match**, while you're in the lobby, before the match s
 - Both on the **same server**?
 - On friends-only servers (all community servers), only **friends** can invite: add each other first.
 - Invites last 30 seconds; send another.
-- *"Couldn't invite …. Host or join a match first"*: the inviter must be in a lobby or match.
+- *"Couldn't invite …"*: the words after it say why (from 0.5.9): the server's answer didn't come, so try again; or it refused (too many invitations in a minute, wait a minute). Games before 0.5.9 always said *Host or join a match first*, which was rarely the reason.
 - A block (either way) stops invites.
 
 ### I can't find my friend in Find players

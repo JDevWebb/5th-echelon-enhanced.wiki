@@ -35,21 +35,19 @@ If another program set up your game (a community's own app, say, through `uplay.
 | **Brighten the picture** | The game caps its brightness low, which looks dark (under Proton especially). This lifts the cap and sets a brighter picture by editing `Blacklist.ini` while the game is closed; **Brightness** sets how bright (0.60 to 1.00). Turning it off puts the original values back. Locked while the game runs | Off |
 | **Disable automatic climbing (Active Sprint)** | Sam stops climbing and vaulting over edges by himself when you sprint into them: climbing is only ever manual. Takes effect the next time the game starts; locked while it runs | Off |
 | **Holographic sight fix (Spies vs Mercs mercs)** | From 0.5.9. The holographic sight and the red dot swap sight models, as the community's holographic sight fix does: the holographic gets the red dot's, the red dot the holographic's (pick the red dot for the old holographic look). Only the sight models change. Takes effect the next time the game starts; locked while it runs | Off |
-| **Quick-drop EMP on the whistle key (Spies vs Mercs spies)** | From 0.5.9. A spy drops their EMP with one press of the whistle key, as well as the game's double tap. Your key bindings stay as they are. Takes effect the next time the game starts; locked while it runs | Off |
+| **Quick-drop EMP on the whistle key (Spies vs Mercs Classic)** | From 0.5.9. A spy in Spies vs Mercs Classic drops their EMP with one press of the whistle key (Z by default), as well as the game's double tap. The Blacklist rules' EMP grenade isn't changed. Your key bindings stay as they are. Takes effect the next time the game starts; locked while it runs | Off |
+| **Mouse turning the same at any frame rate** | From 0.5.10. Above 60 fps the game turns less for the same mouse movement, so turning feels slow and many players cap their frame rate. This scales the mouse's turn so it turns as it does at 60 fps, whatever the frame rate. Only the mouse: controllers are left alone. Takes effect the next time the game starts; locked while it runs | Recommended on (you choose, see below) |
+| **No camera shake** | From 0.5.10. The camera no longer shakes from explosions, hits and the like. Only your view: nothing changes for other players. Takes effect the next time the game starts; locked while it runs | Off |
+| **Wider field of view** | From 0.5.10. You see 10 degrees more to each side than the game's own view. Only your view: nothing changes for other players. Takes effect the next time the game starts; locked while it runs | Off |
+| **Fix slow Spy turns at high FPS** | From 0.5.10, by [Avraham33333](https://github.com/Avraham33333). Above 60 FPS, turning can slow down while moving upright, crouching or sprinting with a keyboard or controller. It restores normal turning for your character in the campaign and co-op, and for Spies in every Spies vs Mercs mode; mercs keep their usual movement. Takes effect the next time the game starts; locked while it runs | Off |
 | **Client log detail** | How much the client writes to `bl-tracing.log`: Error, Warning, Info, Debug or Trace. Raise it only when asked to, for a bug report | Info |
 | **Extra command line** | Unreal Engine options passed to the game | Empty |
 
-**New game options:** options that change how the game plays (mouse acceleration, brightness and automatic climbing from 0.4.5, the holographic sight fix and the quick-drop EMP from 0.5.9) are offered once: in the setup on a first run ([Getting Started](Getting-Started#5-choose-your-game-options)), and in a **New game options** window after the update that brings them, with what we recommend already chosen. Until you've chosen, they're off, and Play waits for your answer. Change them here any time.
+**New game options:** options that change how the game plays (mouse acceleration, brightness and automatic climbing from 0.4.5; the holographic sight fix and the quick-drop EMP from 0.5.9; the three former Beta options and the high-FPS Spy turning fix from 0.5.10) are offered once: in the setup on a first run ([Getting Started](Getting-Started#5-choose-your-game-options)), and in a **New game options** window after the update that brings them, with what we recommend already chosen. Until you've chosen, they're off, and Play waits for your answer. Change them here any time.
 
 ### Beta features
 
-From 0.4.6: changes still being tried out. **Each is off unless you turn it on here, and you're never asked about them.** They may feel wrong, stutter or crash the game; turn one off if it gives you trouble. Each takes effect the next time the game starts.
-
-**While any beta feature is on, the launcher sends the game's full log to your server's admins each time the game closes**, with names, folders and addresses on your PC hidden (as in a [report](Reporting-a-Problem#whats-in-the-logs-and-whats-removed)). That's how the admins see how a beta does in real games. The launch bar on Play says so for as long as one is on.
-
-| Beta | What it does |
-|---|---|
-| **Mouse turning the same at any frame rate** | Above 60 fps the game turns less for the same mouse movement, so turning feels slow and many players cap their frame rate. This scales the mouse's turn so it turns as it does at 60 fps, whatever the frame rate. Only the mouse: controllers are left alone. If turning gets *faster* above 60 fps with it on, turn it off and send a report |
+From 0.4.6 to 0.5.9 there was a **Settings › Game › Beta features** section. It is gone in 0.5.10: mouse turning, no camera shake and the wider field of view are now standard **Game** options above, and no beta features remain.
 
 On Linux with Steam it notes *"Runs through Steam and Proton; Play asks Steam to start it."*, and on a CPU with more than 16 threads it shows the Steam launch options the game needs, with **Copy** (see [Linux and Steam Deck](Linux-and-Steam-Deck#cpus-with-more-than-16-threads)).
 
@@ -87,6 +85,18 @@ On **Automatic**, the launcher remembers what each network you play on allows, a
 | **Windows Firewall** | A rule keeping the game out. **Allow the game** fixes it, after one Windows permission prompt |
 
 Every result, and what to do about it: [Playing Over the Internet › The connection test](Playing-Over-the-Internet#the-connection-test).
+
+### Relays
+
+From 0.5.9, on a network with relays (like the community network), **Relays** lists each relay your server offers: its name, its region and your ping to it, nearest first. A relay that didn't answer shows *no answer* and comes last. The relay the next start uses is marked *picked*, or *in use* while the game runs; relays within 15 ms of the best are marked *tied*.
+
+The list is to look at only: you can't choose a relay. The nearest is chosen automatically at each start, and among relays within 15 ms of the best, the server's order (busiest first) decides. The list is measured when the game starts, or with **Test again**, which picks the same way a start does.
+
+- **This server has its own relay only:** the server offers no other relays (a server of your own, or one before the matchmaking server), and the game always uses its own.
+- **The server didn't answer:** the list it gave last, saved on this PC, is shown, and said to be.
+- **Not measured: you're using the tunnel:** the game goes through the server over HTTPS (see [Through HTTPS](#through-https)), and the relays can only be pinged over UDP.
+
+A report sent from the launcher carries the list (relay ids, regions and pings).
 
 ### Network adapter
 
@@ -186,6 +196,7 @@ From 0.5.0, on servers that run 0.5.0. These checks only report: nothing happens
 - **Known cheats and cheat tools** (0.5.8): a change to the game's code at a place a public cheat table or trainer changes is reported with the cheat's name. While Blacklist runs, the game also looks for known cheat tools running beside it (Cheat Engine, game trainers) and tells the admins only the names of those it finds, never a list of your programs: trainers that change the game's memory from outside can't be seen any other way. The launcher tells you this once. Tools that only unlock items and maps aren't counted.
 - **Values a trainer holds** (0.5.8): your game notices on your own character ammo that doesn't go down as you fire, health put back right after a hit, an execute meter that stays full, a gadget listed twice, and a move further at once than running could take you.
 - **Less noise** (0.5.9): the weapon check reads only your own weapons (0.5.8 read every character's, and reported other players' guns), and health counts as held only when a real hit is put back (a tenth of your health or more, nine tenths of it back within half a second), not the game's own small rises. 0.5.8's reports of that kind aren't counted against anyone.
+- **Less noise** (0.5.10): the code check reports a change only when a byte differs (it no longer says "0 bytes changed"), a character is no longer reported with another player's name, unlimited ammo the game itself gives a weapon is ignored, and a gap of more than three minutes between a game's match-state messages is no longer taken for stopped checks.
 - **Witness reports:** your game watches how fast the other players' characters move, and tells your server of any faster than the game allows. One player's word counts for nothing: the admins see it only once two players on different PCs and networks saw it, in two matches.
 - **Match recordings:** your game records each match (where every character was, faced and shot) to the game folder's `replays`, and each finished one also goes to your server, which keeps it for the admins to watch when a match is reported. Recordings are kept for fair play reviews and deleted when they're no longer needed (see [How long is it kept?](FAQ#how-long-is-it-kept)). See [Files and Folders › Match recordings](Files-and-Folders#match-recordings).
 - **Bans hold for the PC:** when the launcher and the game sign in, they send your server one-way hashes of this PC's hardware ids (never the ids themselves), and the server adds a hash of the network you're on (never your address). A banned player's PC is banned too, with any account, for as long as that ban runs. The network keeps these for 180 days after you last played, or while a ban runs, and deletes them with your account.
